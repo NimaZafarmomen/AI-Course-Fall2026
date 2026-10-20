@@ -1,0 +1,326 @@
+WILDFIRE BASELINE: COMPLETE ONE-CELL CODE + SLURM
+Revision 4, prepared for Nima, 12 October 2026
+
+REVISION 4: FIGLIB ANNOTATION BOUNDARY FIX
+
+The original label for 20180605_FIRE_rm-w-mobo-c/1528232946_+01740 has
+xmax=2049, while the source JPEG is 2048x1536. The importer now clips only
+out-of-bounds coordinates whose overflow is at most ONE original-image pixel.
+Every change retains the original box in boxes_raw and records its before/after
+coordinates in bbox_boundary_corrections and manifests/figlib.bbox_audit.json.
+The data report counts corrected images and boxes. Larger overflow, malformed,
+nonfinite, reversed, and zero-area boxes still block the import, with an audit
+of all offending images. Source metadata and source JPEGs are not modified.
+Manifest validation remains strict. Corrected in-image areas determine smoke
+size bins and IoU; declare this preprocessing in the methods, since SmokeBench
+does not establish that it used this same boundary policy.
+
+To recover from the boundary error after downloads completed:
+  Replace wildfire_one_cell.py with this revision in your EXISTING project.
+  cd /home/nzafarm/results2/AgenticAI
+  .venv/bin/python wildfire_one_cell.py --project-dir "$PWD" --action tests
+  .venv/bin/python wildfire_one_cell.py --project-dir "$PWD" --action prepare_figlib
+  .venv/bin/python wildfire_one_cell.py --project-dir "$PWD" --action download_models
+No reinstall, dataset re-download, or change to run_wildfire.sh is required.
+The matching notebook is updated too. Do not run an older notebook cell over
+this corrected launcher. Review the event map before freezing/submitting jobs.
+If the audit reports larger errors, review those entries; do not raise the
+one-pixel tolerance merely to bypass validation.
+
+FILES TO PUT IN YOUR DIRECTORY
+
+Required for Slurm:
+  wildfire_one_cell.py     Full Python implementation, requirements, and tests.
+  run_wildfire.sh          Submission driver and GPU worker in one file.
+Optional for Jupyter:
+  wildfire_one_cell.ipynb  Exactly one code cell, identical to the Python file.
+
+Download the actual files. Do not concatenate the Python file with the notebook
+cell: they contain the SAME implementation. Each should be run on its own.
+The code automatically writes its included modules under _wildfire_code/.
+The .sh is provided separately; the Python cell does not write a scheduler file.
+No old ZIP, wildfire/ folder, separate requirements file, or Ollama is needed.
+
+Verify the downloaded bytes BEFORE editing settings:
+  sha256sum -c SHA256SUMS.txt
+  python3 -m py_compile wildfire_one_cell.py
+  bash -n run_wildfire.sh
+
+The Python file has one top-level launcher and a completion comment on its last
+line. Embedded modules have their own entry points inside source strings; those
+are written as files and executed only when their stage is selected. The build
+checks that the outer launcher is not duplicated. The notebook has one code cell.
+
+1. SET UP
+
+Put the .py and .sh files here (or change PROJECT_DIR in the notebook):
+  /home/nzafarm/results2/WildfireBaseline
+
+On a node that allows installation and downloads:
+  cd /home/nzafarm/results2/WildfireBaseline
+  BOOTSTRAP_PY=/home/nzafarm/.conda/envs/rl_env/bin/python
+  "$BOOTSTRAP_PY" --version
+  "$BOOTSTRAP_PY" wildfire_one_cell.py --project-dir "$PWD" --action setup
+
+The bootstrap interpreter must be Python 3.11. If rl_env uses another version,
+point BOOTSTRAP_PY to your Python 3.11 executable. Setup creates a separate .venv,
+installs the pinned packages, runs the CPU tests, and records installed versions.
+Your existing environment is only used to create .venv; its packages are not
+changed. The full PyTorch/CUDA environment still needs validation on Palmetto.
+
+In Jupyter, edit PROJECT_DIR and BASE_PYTHON, set ACTION="setup", and run the
+entire cell. Change ACTION for each later stage and rerun the same cell. Heavy
+work executes in a subprocess using .venv, not inside the notebook kernel.
+
+2. PREPARE THE FROZEN SAMPLE AND CACHE MODELS
+
+  .venv/bin/python wildfire_one_cell.py --project-dir "$PWD" --action prepare
+
+This extracts SmokeBench's two prompts from PDF page 5, downloads the 145
+originally box-annotated FIgLib camera sequences including pre-plume frames,
+imports their frames/labels, and generates the pilot data report. Keep
+FIGLIB_SCOPE="annotated" for the pilot; full_figlib_report covers the full release.
+Downloads and model snapshots require substantial disk space and internet.
+
+Open manifests/figlib.event_map.csv. Check that sequences/cameras/dates showing
+the SAME physical fire have the same event_id. Set reviewed=1 only for checked
+rows. Same-date grouping is an unverified proposal, not proof of event identity.
+Never split images randomly. Then run:
+
+  .venv/bin/python wildfire_one_cell.py --project-dir "$PWD" --action freeze
+  .venv/bin/python wildfire_one_cell.py --project-dir "$PWD" --action download_models
+
+The default held-out pilot contains 250 annotated smoke frames (50 per size bin)
+and 250 smoke-free frames. Event groups are split before image selection. If a
+bin has fewer than 50 eligible held-out images, the code stops. Before inference,
+you may declare a larger --test-fraction or --no-stratify-size and document the
+choice. Do not resample based on model results. Preserve the frozen manifest,
+all_splits manifest, and protocol JSON. Image paths are absolute; moving images
+requires rebuilding/freezing at their final location before any inference.
+
+prepare and freeze are separate because event identity needs human review.
+Do not rerun prepare over a reviewed event map unless you intend to recheck it.
+
+Prompt hashes remain fixed. If extraction fails, compare the extracted text
+with PDF page 5 manually and investigate the extractor/version. Do not edit
+hashes merely to bypass verification. The pinned pypdf version is recorded.
+The native bbox_2d prompt is our project wording, not an official smoke prompt.
+Original SmokeyNet metadata supplies annotations. Unused auxiliary HPWREN CSVs
+are no longer downloaded by default; the module exposes --auxiliary-csv.
+
+3. SUBMIT THE JOBS
+
+After setup/data/model preparation:
+
+  bash run_wildfire.sh submit
+
+This command submits four jobs and prints their IDs:
+  1) One GPU job checks FIVE images with 3B and FIVE with 7B (30 requests).
+  2) A 3B GPU job starts only after the smoke test succeeds.
+  3) A 7B GPU job also starts after the smoke test; it is independent of 3B.
+  4) A CPU evaluation job starts only after BOTH model jobs succeed.
+
+The two full model jobs can run concurrently when the scheduler allocates two
+GPUs. Each requests one A100, 2 CPUs, 48 GB host RAM, and 4 hours in work1.
+Evaluation requests 2 CPUs, 8 GB host RAM, and 30 minutes, with no GPU request.
+EVAL_PARTITION defaults to work1; set it to your CPU partition if needed.
+Apply your site's account/QOS settings if required. The Slurm logic has been
+checked using simulated submissions, not an actual Palmetto queue.
+
+For just the two-model smoke check:
+  sbatch run_wildfire.sh
+
+Inspect wildfire-JOBID.out/.err and:
+  reports/baseline_native/smoke_test_boxes_3b/
+  reports/baseline_native/smoke_test_boxes_7b/
+
+For individual model submissions after the check:
+  sbatch --export=ALL,RUN_ACTION=run_3b run_wildfire.sh
+  sbatch --export=ALL,RUN_ACTION=run_7b run_wildfire.sh
+
+After both complete, you can evaluate directly on a CPU node:
+  .venv/bin/python wildfire_one_cell.py --project-dir "$PWD" --action evaluate
+
+The GPU job defaults to offline loading from PROJECT_DIR/.cache/huggingface.
+Keep any HF_HOME override consistent between downloads and batch jobs. If your
+GPU nodes have internet, OFFLINE=0 bash run_wildfire.sh submit permits online
+loading. The default pipeline does not download datasets/weights in GPU jobs.
+
+Four hours is a per-job wall-time request, not a completion estimate. Each
+response is immediately checkpointed. After a timeout or other failure, failed
+dependents are cancelled. Fix the issue and rerun the same submission command;
+completed responses resume from stable model-specific directories. Do not launch
+a duplicate pipeline while its earlier model jobs are still running.
+
+4. IMAGE RESOLUTION AND DECLARED FALLBACK
+
+Primary defaults now match the published Qwen2.5-VL processor pixel limits:
+  MIN_PIXELS = 3,136
+  MAX_PIXELS = 12,845,056
+
+A 3072x2048 (6.29 MP) frame is below this cap. It is processed near its original
+resolution, with dimensions rounded to the processor's multiples of 28. It is
+roughly 8,000 merged visual tokens. Actual input dimensions and token counts are
+logged. Both models undergo the five-image check before full inference. A100
+memory capacity and generation length still affect fit; successful GPU inference
+has not been demonstrated in the preparation environment.
+
+SmokeBench reports temperature 0.5 but does not specify this image-resolution
+cap. Native-size input is a declared primary setting, not a claim that the
+paper definitely used identical preprocessing. The former 3.2 MP cap was a
+substantial downsampling choice and should not be treated as an exact replication.
+
+If the 7B check runs out of GPU memory, consider a larger-memory GPU first. If
+that is unavailable, explicitly declare the lower-resolution fallback for BOTH
+models and start fresh output directories:
+
+  MAX_PIXELS=3211264 RUN_DIR=runs/baseline_3mp REPORT_DIR=reports/baseline_3mp bash run_wildfire.sh submit
+
+The code never silently lowers resolution. Do not mix native and fallback
+results. At 3.2 MP, a 6.29 MP frame keeps about 51% of its area and 71% of its
+linear dimensions, subject to rounding. This can change small-smoke detection.
+If using the notebook instead, set MAX_PIXELS and BOTH output directories before
+running the fallback smoke test and full runs.
+
+5. DECODING CONFIGURATION AND PARSING
+
+Primary settings: BF16, SDPA, batch size 1, temperature 0.5, top_p=1, top_k=0,
+repetition_penalty=1.05, one beam, 8 classification tokens, 384 box-output tokens.
+REPETITION_PENALTY is configurable in the cell/CLI/Slurm environment and logged.
+
+The published 3B/7B generation configs contain repetition_penalty=1.05 and a
+very small temperature. Our settings explicitly override temperature and other
+decoding choices. top_k=0 disables top-k filtering; Transformers 4.51.3 otherwise
+defaults to 50 when absent from the model config. SmokeBench does not specify
+these controls, so report our choices. Do not claim every inference backend
+would apply identical defaults.
+
+Each run.json records model.generation_config.to_dict() before overrides,
+explicit per-task overrides, the complete per-task GenerationConfig supplied
+to generate(), semantic decoding signatures, and model/package/code versions.
+Each response logs its generation-config hash and per-request seed. Effective
+settings participate in resume checks and cross-model comparison checks.
+Model-native stopping/padding token IDs are preserved. Output length is also
+bounded by the declared max_new_tokens for the task.
+
+The two box prompts use the same per-image grounding seed. This controls the
+random stream but does not guarantee bitwise reproducibility across hardware,
+CUDA, or library versions. One draw at temperature 0.5 still has sampling noise.
+
+Classification accepts only True/False with an optional SINGLE trailing period,
+after the existing whitespace/case/fence normalization. It rejects prose, multiple
+answers, extra periods, and exclamation marks. True. therefore scores as True.
+Separate strict-parser accuracy/invalid rates retain the original formatting
+behavior; classification_period_recovered_rate isolates the newly recovered cases.
+Invalid replies are never converted into negative predictions.
+
+6. PLANNED GREEDY-DECODING COMPARISON
+
+After the primary experiment, submit the planned secondary condition:
+  bash run_wildfire.sh submit_t0
+
+This repeats the two-model check and split model jobs at temperature 0, saving
+runs/baseline_native_t0/{3b,7b} and reports/baseline_native_t0/. The actual generation
+config uses do_sample=False; temperature=1 and top_k=50 are neutral inactive
+values in greedy mode, avoiding misleading sampling warnings. Repetition penalty
+remains 1.05. The reported requested temperature is 0. This tests sensitivity to
+decoding choice; it does not supply confidence intervals over images or fires.
+
+Jupyter ACTION="run_t0" is a sequential convenience for the same secondary
+condition. ACTION="run_all" remains available for sequential primary inference,
+but split Slurm jobs are the recommended full-run workflow.
+
+There are 3,000 requests per full condition (500 images x 3 tasks x 2 models),
+plus 30 requests for its two-model smoke check. Running both temperatures requires
+6,000 full-run requests plus the checks. Model loading adds runtime to each job.
+
+7. OUTPUTS AND METRICS
+
+  runs/baseline_native/3b/run.json
+  runs/baseline_native/3b/predictions.jsonl
+  runs/baseline_native/7b/run.json
+  runs/baseline_native/7b/predictions.jsonl
+  reports/baseline_native/results_by_size.csv
+  reports/baseline_native/results.md
+  reports/baseline_native/per_image_metrics.csv
+  reports/baseline_native/paired_prompt_differences.csv
+  reports/baseline_native/metric_definitions.json
+
+The new output directories separate this revision from any earlier 3.2 MP runs.
+Code/config changes also make resume reject incompatible output directories.
+
+Classification is asked once per image/model using the exact paper prompt, so
+its accuracy is shared across both localization-prompt rows. Box-presence
+accuracy is reported separately for each box prompt. mIoU uses annotated smoke
+positives, with invalid/missing boxes scoring zero; smoke-free images are excluded.
+The CSV includes relaxed and strict classification diagnostics, box parsing and
+schema metrics, strict-schema mIoU, and coordinate clipping rates.
+
+Bounding boxes use absolute pixels in the actual processed image, mapped back
+to the original dimensions. No 0-1000 normalization is applied. Smoke-size bins
+use original-image ground-truth area. These are single-image baselines before
+future temporal-contrast experiments.
+
+8. FULL DATA REPORTS AND OTHER ACTIONS
+
+  .venv/bin/python wildfire_one_cell.py --project-dir "$PWD" --action full_figlib_report
+  .venv/bin/python wildfire_one_cell.py --project-dir "$PWD" --action download_pyronear
+  .venv/bin/python wildfire_one_cell.py --project-dir "$PWD" --action prepare_pyronear
+  .venv/bin/python wildfire_one_cell.py --project-dir "$PWD" --action setup_llamafactory
+
+full_figlib_report uses paper315 and a separate data/figlib_full/ download,
+manifests/figlib_full.jsonl, and reports/figlib_full_data/. This needs disk for a
+second copy of the 145 overlapping sequences and protects the pilot manifests.
+Report measured sequence/frame counts, spacing, and annotation coverage. Camera
+sequence count is not the number of independently verified physical fire events.
+
+PyroNear import creates a data report for the cross-dataset subset, excluding
+recognized FIgLib/HPWREN sources. Its event identities must also be reviewed
+before freezing a separate test set; its data-import action does not run models.
+LLaMA-Factory installs separately into .venv-llamafactory for later fine-tuning.
+Other actions: status, preview, tests. To use advanced module commands, set
+PYTHONPATH to the exact Sources path printed by the runner, then use
+.venv/bin/python -m wildfire.data --help (or wildfire.download --help).
+
+9. COUNTS, SAMPLE SCOPE, AND SOURCES
+
+SmokeBench section 3.1 lists 5,046 annotated positives plus 1,000 non-smoke
+negatives, totaling 6,046. Its negative selection protocol is not fully specified;
+this pilot does not claim the same negative IDs or class balance. The pinned
+SmokeyNet metadata contains 24,758 listed frames across 315 sequences versus the
+paper's 24,800 images, and boxes for 5,046 frames across 145 sequences. Reports
+should use actual imported counts.
+
+Pilot positives are annotated, quality-filtered frames; positive accuracy does
+not describe every post-plume frame. Default negatives are pre-plume frames from
+the annotated-sequence collection, not arbitrary smoke-free imagery or guaranteed
+one-to-one camera matches. The pilot uses 250/250 class balance. Size-bin accuracy
+is sensitivity on positives; with 50 images, one decision changes it by 2 points.
+Effective sample size is constrained by the number of independent fire groups.
+Filename offsets measure minutes since first visible plume, not confirmed ignition.
+
+Sources:
+  https://arxiv.org/html/2512.11215v1 (sections 3.1 and 4.2)
+  https://arxiv.org/abs/2112.08598
+  https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct/blob/main/generation_config.json
+  https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct/raw/main/generation_config.json
+  https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct/raw/main/preprocessor_config.json
+  https://slurm.schedmd.com/sbatch.html (afterok dependencies)
+Original metadata is fetched from the pinned author-repository commit and SHA-256
+checked before its restricted numeric deserialization. Prompt text, hashes, image
+hashes, model revisions, config, seeds, and raw responses are retained for auditing.
+
+10. VALIDATION STATUS
+
+The original pipeline was updated for explicit decoding configuration, native-size
+input limits, optional trailing-period classification, dual-model checks, and split
+Slurm jobs. Seventeen CPU tests pass, including actual Transformers 4.51.3
+GenerationConfig serialization/overrides, strict-versus-relaxed parsing metrics,
+event-disjoint splits, coordinate mapping, and a synthetic data/evaluation workflow.
+Boundary regressions verify raw-label preservation, audit/report counts, rejection
+of overflow above one pixel, and rejection of invalid or empty boxes. The actual
+2048x1536 JPEG that triggered the error also imports with xmax corrected to 2048.
+Python compilation, one-cell/source identity, and single-launcher checks pass.
+Slurm argument routing and dependencies are checked with a local sbatch stub.
+No real cluster jobs were submitted here. The validation environment has no CUDA
+GPU; real model inference, memory fit, and accuracy/mIoU are still unmeasured.
