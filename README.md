@@ -6,7 +6,7 @@
 
 | Project team | Role |
 | --- | --- |
-| Nima Zafarmomen | Team leader |
+| Nima Zafarmomen | Team member |
 | Archer Lee Pergande | Team member |
 | Max Engelhorn | Team member |
 | Sayedpedram (Pedram) Haeri Boroujeni | Project advisor |
