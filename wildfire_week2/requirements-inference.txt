@@ -1,0 +1,7 @@
+-r requirements-data.txt
+torch==2.6.0
+torchvision==0.21.0
+transformers==4.51.3
+accelerate==1.6.0
+ipykernel==6.29.5
+jupyterlab==4.4.2

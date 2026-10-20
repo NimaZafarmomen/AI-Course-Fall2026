@@ -1,0 +1,38 @@
+{
+  "prepared_date": "2026-10-13",
+  "inference_bundle_id": "693683369ce387af",
+  "inference_code_changed_for_packaging": false,
+  "original_uploaded_launcher_matches_packaged_launcher": true,
+  "completed_primary_jobs": {
+    "3b": "17164125",
+    "7b": "17164126",
+    "evaluation": "17164127"
+  },
+  "observed_python": "3.11.5",
+  "observed_torch": "2.6.0+cu124",
+  "observed_transformers": "4.51.3",
+  "observed_gpu": "NVIDIA A100 80GB PCIe",
+  "local_cpu_validation": {
+    "tests_passed": 17,
+    "gpu_inference_performed_locally": false,
+    "note": "CPU tests exercised Transformers 4.51.3 configuration code using local Python 3.12; cluster inference used Python 3.11.5."
+  },
+  "baseline_results_source": "User-uploaded completed metric CSVs and Slurm logs",
+  "review_map_source": "User upload figlib.event_map.reviewed(2).csv; 145 reviewed rows and 71 groups; agrees with all 500 result IDs.",
+  "selected_ids_source": "Derived from per_image_metrics.csv; not a replacement for the original frozen manifest with dimensions, boxes, paths and image hashes.",
+  "prompts_reference_source": "Local verified extraction from SmokeBench v1; actual cluster run.json and prompts.json must be exported for full run provenance.",
+  "not_in_current_package": [
+    "original frozen figlib500.jsonl and all_splits.jsonl",
+    "original figlib500.protocol.json",
+    "raw baseline predictions.jsonl",
+    "baseline run.json and completion.json",
+    "complete installed environment snapshots"
+  ],
+  "pending_assignment_items": [
+    "full original 315-sequence FIgLib inventory/download confirmation",
+    "LLaMA-Factory installation confirmation",
+    "private GitHub repository and collaborator invitations"
+  ],
+  "pyronear_evaluation_ready": false,
+  "secondary_temperature_zero_run_completed": false
+}
