@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "images": 500,
+  "held_out_groups": 21,
+  "aggregate_rows_checked": 28,
+  "per_image_rows_checked": 2000,
+  "models": {
+    "Qwen/Qwen2.5-VL-3B-Instruct": {
+      "TP": 171,
+      "FN": 79,
+      "TN": 203,
+      "FP": 47
+    },
+    "Qwen/Qwen2.5-VL-7B-Instruct": {
+      "TP": 127,
+      "FN": 123,
+      "TN": 250,
+      "FP": 0
+    }
+  }
+}
