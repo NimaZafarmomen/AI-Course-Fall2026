@@ -1,0 +1,123 @@
+{
+  "created_utc": "2026-10-13T17:52:27.074635+00:00",
+  "scope": "All image files in the downloaded author video archive; no source filtering",
+  "paper_version": "arXiv:2402.05349v3",
+  "paper_url": "https://arxiv.org/html/2402.05349v3",
+  "author_repository": "https://github.com/joseg20/wildfires2025",
+  "download_url": "https://drive.google.com/file/d/1ME7H-HTyy9buRxOoNZrPtkw9yXbxVR5r/view",
+  "archive": {
+    "path": "/home/nzafarm/results2/AgenticAI/data/pyronear/pyronear2025.zip",
+    "exists": true,
+    "bytes": 9309000338,
+    "sha256": "7991d471d359edae9834d3df6aa5c1c53bef81815815534bf30454a1d0999ba7",
+    "member_files": 145657,
+    "uncompressed_bytes": 9372525247,
+    "image_files": 80828,
+    "missing_or_size_mismatched_count": 0,
+    "missing_or_size_mismatched_examples": []
+  },
+  "images": 80828,
+  "sequence_folders": 1055,
+  "unique_source_video_ids": 1055,
+  "physical_fire_count": null,
+  "physical_fire_count_note": "Not inferred from folders or dates; published paper reports 640.",
+  "explicit_author_event_ids_by_source": 0,
+  "sequence_folders_with_author_event_id": 0,
+  "frames_per_sequence": {
+    "n": 1055,
+    "min": 1,
+    "median": 20,
+    "max": 4971
+  },
+  "observed_positive_frame_intervals_seconds": {
+    "n": 78750,
+    "min": 1.0,
+    "median": 30.0,
+    "max": 52773158.0
+  },
+  "timestamped_images": 79801,
+  "sequences_with_spacing": 1010,
+  "signed_filename_offsets_minutes": {
+    "n": 0,
+    "min": null,
+    "median": null,
+    "max": null
+  },
+  "time_label_note": "Camera timestamps do not establish physical ignition time. Signed offsets, if present, are reported separately; do not infer minutes since ignition from the first frame or first bounding box.",
+  "label_status_counts": {
+    "bbox_present": 55068,
+    "missing_unknown": 16033,
+    "empty_negative": 9682,
+    "invalid_unknown": 45
+  },
+  "valid_boxes": 60842,
+  "valid_label_class_counts": {
+    "0": 28733,
+    "1": 32109
+  },
+  "unreadable_image_headers": 0,
+  "sources": [
+    {
+      "source": "unknown",
+      "images": 80828,
+      "sequence_folders": 1055,
+      "bbox_frames": 55068,
+      "empty_negative_frames": 9682,
+      "missing_label_frames": 16033,
+      "invalid_label_frames": 45
+    }
+  ],
+  "original_split_images": {
+    "test": 9238,
+    "train": 59283,
+    "val": 12206,
+    "unknown": 101
+  },
+  "cross_dataset_status_images": {
+    "exclude_figlib_hpwren": 24690,
+    "unidentified_source": 56138
+  },
+  "video_ids_repeated_across_original_splits": [],
+  "orphan_label_files": [
+    "pyronear2025/data/test/20160711_FIRE_ml-n-mobo-c/labels/hpwren_figlib_mlnmobocX01000_2016_07_11T21_42_11.txt",
+    "pyronear2025/data/test/20160711_FIRE_ml-n-mobo-c/labels/hpwren_figlib_mlnmobocX01000_2016_07_11T21_43_11.txt",
+    "pyronear2025/data/test/20160711_FIRE_ml-n-mobo-c/labels/hpwren_figlib_mlnmobocX01000_2016_07_11T21_44_11.txt",
+    "pyronear2025/data/test/20160711_FIRE_ml-n-mobo-c/labels/hpwren_figlib_mlnmobocX01000_2016_07_11T21_45_11.txt",
+    "pyronear2025/data/test/20160711_FIRE_ml-n-mobo-c/labels/hpwren_figlib_mlnmobocX01000_2016_07_11T21_46_11.txt",
+    "pyronear2025/data/test/20160711_FIRE_ml-n-mobo-c/labels/hpwren_figlib_mlnmobocX01000_2016_07_11T21_47_11.txt",
+    "pyronear2025/data/test/20160711_FIRE_ml-n-mobo-c/labels/hpwren_figlib_mlnmobocX01000_2016_07_11T21_48_11.txt",
+    "pyronear2025/data/test/20160711_FIRE_ml-n-mobo-c/labels/hpwren_figlib_mlnmobocX01000_2016_07_11T21_49_11.txt",
+    "pyronear2025/data/test/20160711_FIRE_ml-n-mobo-c/labels/hpwren_figlib_mlnmobocX01000_2016_07_11T21_50_11.txt",
+    "pyronear2025/data/test/20160711_FIRE_ml-n-mobo-c/labels/hpwren_figlib_mlnmobocX01000_2016_07_11T21_51_11.txt",
+    "pyronear2025/data/test/20160711_FIRE_ml-n-mobo-c/labels/hpwren_figlib_mlnmobocX01000_2016_07_11T21_52_11.txt",
+    "pyronear2025/data/test/20160711_FIRE_ml-n-mobo-c/labels/hpwren_figlib_mlnmobocX01000_2016_07_11T21_53_11.txt",
+    "pyronear2025/data/test/20160711_FIRE_ml-n-mobo-c/labels/hpwren_figlib_mlnmobocX01000_2016_07_11T21_54_11.txt",
+    "pyronear2025/data/test/20160711_FIRE_ml-n-mobo-c/labels/hpwren_figlib_mlnmobocX01000_2016_07_11T21_55_11.txt",
+    "pyronear2025/data/test/20160711_FIRE_ml-n-mobo-c/labels/hpwren_figlib_mlnmobocX01000_2016_07_11T21_56_11.txt",
+    "pyronear2025/data/test/20160711_FIRE_ml-n-mobo-c/labels/hpwren_figlib_mlnmobocX01000_2016_07_11T21_57_11.txt",
+    "pyronear2025/data/test/20160711_FIRE_ml-n-mobo-c/labels/hpwren_figlib_mlnmobocX01000_2016_07_11T21_58_11.txt",
+    "pyronear2025/data/test/20160711_FIRE_ml-n-mobo-c/labels/hpwren_figlib_mlnmobocX01000_2016_07_11T21_59_11.txt",
+    "pyronear2025/data/test/20160711_FIRE_ml-n-mobo-c/labels/hpwren_figlib_mlnmobocX01000_2016_07_11T22_00_11.txt",
+    "pyronear2025/data/test/20160711_FIRE_ml-n-mobo-c/labels/hpwren_figlib_mlnmobocX01000_2016_07_11T22_01_11.txt",
+    "pyronear2025/data/test/20160711_FIRE_ml-n-mobo-c/labels/hpwren_figlib_mlnmobocX01000_2016_07_11T22_02_11.txt",
+    "pyronear2025/data/test/20160711_FIRE_ml-n-mobo-c/labels/hpwren_figlib_mlnmobocX01000_2016_07_11T22_03_11.txt",
+    "pyronear2025/data/test/20160711_FIRE_ml-n-mobo-c/labels/hpwren_figlib_mlnmobocX01000_2016_07_11T22_04_11.txt",
+    "pyronear2025/data/test/20160711_FIRE_ml-n-mobo-c/labels/hpwren_figlib_mlnmobocX01000_2016_07_11T22_05_11.txt",
+    "pyronear2025/data/test/20160711_FIRE_ml-n-mobo-c/labels/hpwren_figlib_mlnmobocX01000_2016_07_11T22_06_11.txt",
+    "pyronear2025/data/test/20160711_FIRE_ml-n-mobo-c/labels/hpwren_figlib_mlnmobocX01000_2016_07_11T22_07_11.txt",
+    "pyronear2025/data/test/20160711_FIRE_ml-n-mobo-c/labels/hpwren_figlib_mlnmobocX01000_2016_07_11T22_08_11.txt"
+  ],
+  "issues_count": 838,
+  "integrity_scope": "Archive member existence and size when archive is present; image headers and YOLO label syntax/geometry. Image pixels are not fully decoded and archive SHA-256 is a recorded fingerprint, not an author-supplied checksum.",
+  "paper_reported_counts": {
+    "video_sequences": 1049,
+    "physical_fires": 640,
+    "video_images": 80727,
+    "video_smoke_images": 55088,
+    "image_subset_images": 4228,
+    "image_subset_smoke_images": 4041
+  },
+  "observed_minus_paper_video_images": 101,
+  "observed_minus_paper_video_sequences": 6,
+  "split_policy": "Existing author split recorded, not independently certified. No new split created; future evaluation must group all camera sequences from a physical fire and check overlap with FIgLib."
+}
