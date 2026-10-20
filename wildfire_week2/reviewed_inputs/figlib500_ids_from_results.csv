@@ -1,0 +1,501 @@
+image_id,event_id,bin,smoke
+figlib:20180919_FIRE_rm-e-mobo-c/1537395122_-00360.jpg,date:2018-09-19,No smoke,False
+figlib:20200521_VEGMGMT_wc-e-mobo-c/1590080960_+00000.jpg,date:2020-05-21,Very Small,True
+figlib:20160722_FIRE_mg-s-iqeye/1469226378_-00120.jpg,date:2016-07-22,No smoke,False
+figlib:20190716_FIRE_so-w-mobo-c/1563310283_+01740.jpg,date:2019-07-16,Medium,True
+figlib:20171207_FIRE_smer-tcs8-mobo-c/1512680695_-00480.jpg,date:2017-12-07,No smoke,False
+figlib:20171207_FIRE_smer-tcs8-mobo-c/1512683395_+02220.jpg,date:2017-12-07,Very Large,True
+figlib:20170807_FIRE_bh-n-mobo-c/1502141590_+00660.jpg,date:2017-08-07,Very Small,True
+figlib:20180919_FIRE_rm-e-mobo-c/1537395842_+00360.jpg,date:2018-09-19,Small,True
+figlib:20190620_FIRE_rm-w-mobo-c/1561065906_+00480.jpg,date:2019-06-20,Very Small,True
+figlib:20180919_FIRE_rm-e-mobo-c/1537397462_+01980.jpg,date:2018-09-19,Large,True
+figlib:20180603_FIRE_smer-tcs8-mobo-c/1528059535_+02280.jpg,date:2018-06-03,Medium,True
+figlib:20170927_FIRE_smer-tcs9-mobo-c/1506546537_-02160.jpg,date:2017-09-27,No smoke,False
+figlib:20200521_FIRE_om-s-mobo-c/1590079719_+00480.jpg,date:2020-05-21,Very Large,True
+figlib:20190620_FIRE_rm-w-mobo-c/1561067106_+01680.jpg,date:2019-06-20,Very Small,True
+figlib:20170927_FIRE_smer-tcs9-mobo-c/1506546957_-01740.jpg,date:2017-09-27,No smoke,False
+figlib:20180813_FIRE_bl-n-mobo-c/1534197049_-00180.jpg,date:2018-08-13,No smoke,False
+figlib:20180704_Benton_hp-n-mobo-c/1530739585_+00540.jpg,date:2018-07-04,Medium,True
+figlib:20170520_FIRE_lp-s-iqeye/1495305254_+00900.jpg,date:2017-05-20,Large,True
+figlib:20190810_SantaFire_rm-w-mobo/1565466066_-00060.jpg,date:2019-08-10,No smoke,False
+figlib:20190716_FIRE_so-w-mobo-c/1563309743_+01200.jpg,date:2019-07-16,Large,True
+figlib:20170722_FIRE_mg-n-iqeye/1500762320_+00960.jpg,date:2017-07-22,Large,True
+figlib:20181112_house_wc-n-mobo-c/1542059058_+02220.jpg,date:2018-11-12,Very Large,True
+figlib:20190620_FIRE_smer-tcs9-mobo-c/1561067757_+02160.jpg,date:2019-06-20,Large,True
+figlib:20171207_FIRE_smer-tcs8-mobo-c/1512679555_-01620.jpg,date:2017-12-07,No smoke,False
+figlib:20171017_FIRE_smer-tcs3-mobo-c/1508273228_-02100.jpg,date:2017-10-17,No smoke,False
+figlib:20180704_Benton_hp-n-mobo-c/1530738865_-00180.jpg,date:2018-07-04,No smoke,False
+figlib:20170520_FIRE_pi-s-mobo-c/1495301347_-00480.jpg,date:2017-05-20,No smoke,False
+figlib:20170722_FIRE_hp-e-mobo-c/1500762627_+01380.jpg,date:2017-07-22,Large,True
+figlib:20190716_Meadowfire_hp-n-mobo-c/1563307285_+00960.jpg,date:2019-07-16,Small,True
+figlib:20180919_FIRE_rm-e-mobo-c/1537393742_-01740.jpg,date:2018-09-19,No smoke,False
+figlib:20160722_FIRE_mw-e-mobo-c/1469223241_+00120.jpg,date:2016-07-22,Small,True
+figlib:20190810_SantaFire_rm-w-mobo/1565464326_-01800.jpg,date:2019-08-10,No smoke,False
+figlib:20170520_FIRE_pi-s-mobo-c/1495303447_+01620.jpg,date:2017-05-20,Very Small,True
+figlib:20180704_Benton_hp-n-mobo-c/1530738685_-00360.jpg,date:2018-07-04,No smoke,False
+figlib:20171017_FIRE_smer-tcs3-mobo-c/1508275808_+00480.jpg,date:2017-10-17,Very Small,True
+figlib:20180611_fallbrook_rm-w-mobo-c/1528756206_-01200.jpg,date:2018-06-11,No smoke,False
+figlib:20180704_Benton_hp-n-mobo-c/1530737485_-01560.jpg,date:2018-07-04,No smoke,False
+figlib:20170520_FIRE_lp-s-iqeye/1495305614_+01260.jpg,date:2017-05-20,Large,True
+figlib:20180720_FIRE_syp-w-mobo-c/1532120929_-00660.jpg,date:2018-07-20,No smoke,False
+figlib:20180704_Benton_hp-n-mobo-c/1530741385_+02340.jpg,date:2018-07-04,Very Large,True
+figlib:20190610_FIRE_bh-w-mobo-c/1560195976_-02160.jpg,date:2019-06-10,No smoke,False
+figlib:20170520_FIRE_lp-s-iqeye/1495305014_+00660.jpg,date:2017-05-20,Small,True
+figlib:20160722_FIRE_mg-s-iqeye/1469228298_+01800.jpg,date:2016-07-22,Small,True
+figlib:20180611_fallbrook_rm-w-mobo-c/1528757226_-00180.jpg,date:2018-06-11,No smoke,False
+figlib:20170520_FIRE_lp-s-iqeye/1495302794_-01560.jpg,date:2017-05-20,No smoke,False
+figlib:20170927_FIRE_smer-tcs9-mobo-c/1506549297_+00600.jpg,date:2017-09-27,Medium,True
+figlib:20180611_fallbrook_rm-w-mobo-c/1528758546_+01140.jpg,date:2018-06-11,Large,True
+figlib:20190716_FIRE_so-w-mobo-c/1563310523_+01980.jpg,date:2019-07-16,Small,True
+figlib:20170722_FIRE_mg-n-iqeye/1500762080_+00720.jpg,date:2017-07-22,Very Large,True
+figlib:20180603_FIRE_smer-tcs9-mobo-c/1528055877_-01440.jpg,date:2018-06-03,No smoke,False
+figlib:20160722_FIRE_mw-e-mobo-c/1469224441_+01320.jpg,date:2016-07-22,Medium,True
+figlib:20190716_FIRE_so-w-mobo-c/1563306563_-01980.jpg,date:2019-07-16,No smoke,False
+figlib:20180611_fallbrook_rm-w-mobo-c/1528758786_+01380.jpg,date:2018-06-11,Very Large,True
+figlib:20190810_SantaFire_rm-w-mobo/1565466846_+00720.jpg,date:2019-08-10,Large,True
+figlib:20170807_FIRE_bh-n-mobo-c/1502139610_-01320.jpg,date:2017-08-07,No smoke,False
+figlib:20180809_FIRE_bh-s-mobo-c/1533843674_-01766.jpg,date:2018-08-09,No smoke,False
+figlib:20170826_FIRE_tp-s-mobo-c/1503773953_+01020.jpg,date:2017-08-26,Very Small,True
+figlib:20170722_FIRE_hp-e-mobo-c/1500761487_+00240.jpg,date:2017-07-22,Small,True
+figlib:20170807_FIRE_bh-n-mobo-c/1502143150_+02220.jpg,date:2017-08-07,Medium,True
+figlib:20170520_FIRE_lp-s-iqeye/1495304354_+00000.jpg,date:2017-05-20,Very Small,True
+figlib:20180813_FIRE_mg-w-mobo-c/1534196260_-01140.jpg,date:2018-08-13,No smoke,False
+figlib:20160722_FIRE_mg-s-iqeye/1469226858_+00360.jpg,date:2016-07-22,Very Small,True
+figlib:20190610_FIRE_bh-w-mobo-c/1560199576_+01440.jpg,date:2019-06-10,Very Large,True
+figlib:20180704_Benton_hp-n-mobo-c/1530738565_-00480.jpg,date:2018-07-04,No smoke,False
+figlib:20170520_FIRE_pi-s-mobo-c/1495300207_-01620.jpg,date:2017-05-20,No smoke,False
+figlib:20190610_FIRE_bh-w-mobo-c/1560199096_+00960.jpg,date:2019-06-10,Large,True
+figlib:20171207_FIRE_bh-n-mobo-c/1512679630_-01980.jpg,date:2017-12-07,No smoke,False
+figlib:20170826_FIRE_tp-s-mobo-c/1503771913_-01020.jpg,date:2017-08-26,No smoke,False
+figlib:20170520_FIRE_pi-w-mobo-c/1495306089_+01620.jpg,date:2017-05-20,Medium,True
+figlib:20190620_FIRE_smer-tcs9-mobo-c/1561064457_-01140.jpg,date:2019-06-20,No smoke,False
+figlib:20180813_FIRE_mg-w-mobo-c/1534195780_-01620.jpg,date:2018-08-13,No smoke,False
+figlib:20180809_FIRE_bh-s-mobo-c/1533844694_-00746.jpg,date:2018-08-09,No smoke,False
+figlib:20190610_FIRE_bh-w-mobo-c/1560198916_+00780.jpg,date:2019-06-10,Large,True
+figlib:20190620_FIRE_smer-tcs9-mobo-c/1561066617_+01020.jpg,date:2019-06-20,Medium,True
+figlib:20180809_FIRE_bh-s-mobo-c/1533844994_-00446.jpg,date:2018-08-09,No smoke,False
+figlib:20170520_FIRE_pi-s-mobo-c/1495300927_-00900.jpg,date:2017-05-20,No smoke,False
+figlib:20170722_FIRE_mg-n-iqeye/1500763700_+02340.jpg,date:2017-07-22,Very Large,True
+figlib:20170722_FIRE_mg-n-iqeye/1500763640_+02280.jpg,date:2017-07-22,Very Large,True
+figlib:20171207_FIRE_bh-w-mobo-c/1512675316_+00720.jpg,date:2017-12-07,Very Small,True
+figlib:20190620_FIRE_smer-tcs9-mobo-c/1561067157_+01560.jpg,date:2019-06-20,Large,True
+figlib:20180813_FIRE_mg-w-mobo-c/1534195420_-01980.jpg,date:2018-08-13,No smoke,False
+figlib:20171207_Lilac_rm-s-mobo/1512673684_-00300.jpg,date:2017-12-07,No smoke,False
+figlib:20180919_FIRE_rm-e-mobo-c/1537393382_-02100.jpg,date:2018-09-19,No smoke,False
+figlib:20190716_FIRE_so-w-mobo-c/1563309263_+00720.jpg,date:2019-07-16,Large,True
+figlib:20190716_FIRE_so-w-mobo-c/1563307403_-01140.jpg,date:2019-07-16,No smoke,False
+figlib:20171017_FIRE_smer-tcs3-mobo-c/1508274308_-01020.jpg,date:2017-10-17,No smoke,False
+figlib:20190610_FIRE_bh-w-mobo-c/1560196276_-01860.jpg,date:2019-06-10,No smoke,False
+figlib:20171207_FIRE_bh-n-mobo-c/1512680230_-01380.jpg,date:2017-12-07,No smoke,False
+figlib:20180720_FIRE_syp-w-mobo-c/1532119309_-02280.jpg,date:2018-07-20,No smoke,False
+figlib:20170807_FIRE_bh-n-mobo-c/1502138590_-02340.jpg,date:2017-08-07,No smoke,False
+figlib:20180813_FIRE_bl-n-mobo-c/1534197229_+00000.jpg,date:2018-08-13,Very Small,True
+figlib:20170927_FIRE_smer-tcs9-mobo-c/1506549237_+00540.jpg,date:2017-09-27,Medium,True
+figlib:20180919_FIRE_rm-e-mobo-c/1537395542_+00060.jpg,date:2018-09-19,Very Small,True
+figlib:20180603_FIRE_sm-w-mobo-c/1528067973_+00600.jpg,date:2018-06-03,Large,True
+figlib:20180704_Benton_hp-n-mobo-c/1530739045_+00000.jpg,date:2018-07-04,Very Small,True
+figlib:20190620_FIRE_rm-w-mobo-c/1561065306_-00120.jpg,date:2019-06-20,No smoke,False
+figlib:20170722_FIRE_bm-n-mobo-c/1500761253_-00060.jpg,date:2017-07-22,No smoke,False
+figlib:20170722_FIRE_hp-e-mobo-c/1500760707_-00540.jpg,date:2017-07-22,No smoke,False
+figlib:20180813_FIRE_mg-w-mobo-c/1534197400_+00000.jpg,date:2018-08-13,Medium,True
+figlib:20170520_FIRE_lp-s-iqeye/1495303094_-01260.jpg,date:2017-05-20,No smoke,False
+figlib:20180720_FIRE_syp-w-mobo-c/1532120689_-00900.jpg,date:2018-07-20,No smoke,False
+figlib:20171207_FIRE_bh-n-mobo-c/1512682990_+01380.jpg,date:2017-12-07,Small,True
+figlib:20181112_house_wc-n-mobo-c/1542057798_+00960.jpg,date:2018-11-12,Very Large,True
+figlib:20180704_Benton_hp-n-mobo-c/1530739525_+00480.jpg,date:2018-07-04,Small,True
+figlib:20170807_FIRE_bh-n-mobo-c/1502140090_-00840.jpg,date:2017-08-07,No smoke,False
+figlib:20190610_FIRE_bh-w-mobo-c/1560200236_+02100.jpg,date:2019-06-10,Very Large,True
+figlib:20170722_FIRE_bm-n-mobo-c/1500763473_+02160.jpg,date:2017-07-22,Large,True
+figlib:20190810_SantaFire_rm-w-mobo/1565465166_-00960.jpg,date:2019-08-10,No smoke,False
+figlib:20170722_FIRE_hp-e-mobo-c/1500761427_+00180.jpg,date:2017-07-22,Very Small,True
+figlib:20171017_FIRE_smer-tcs3-mobo-c/1508274788_-00540.jpg,date:2017-10-17,No smoke,False
+figlib:20180919_FIRE_rm-e-mobo-c/1537396082_+00600.jpg,date:2018-09-19,Medium,True
+figlib:20190810_SantaFire_rm-w-mobo/1565465226_-00900.jpg,date:2019-08-10,No smoke,False
+figlib:20200521_VEGMGMT_bm-s-mobo-c/1590082897_+01920.jpg,date:2020-05-21,Very Large,True
+figlib:20200521_VEGMGMT_ml-w-mobo-c/1590081077_+00420.jpg,date:2020-05-21,Small,True
+figlib:20171017_FIRE_smer-tcs3-mobo-c/1508276888_+01560.jpg,date:2017-10-17,Medium,True
+figlib:20180704_Benton_hp-n-mobo-c/1530739285_+00240.jpg,date:2018-07-04,Very Small,True
+figlib:20190810_SantaFire_rm-w-mobo/1565466486_+00360.jpg,date:2019-08-10,Medium,True
+figlib:20180720_FIRE_syp-w-mobo-c/1532120329_-01260.jpg,date:2018-07-20,No smoke,False
+figlib:20190810_SantaFire_rm-w-mobo/1565466966_+00840.jpg,date:2019-08-10,Very Large,True
+figlib:20180809_FIRE_bh-s-mobo-c/1533845534_+00094.jpg,date:2018-08-09,Small,True
+figlib:20181112_house_wc-n-mobo-c/1542055938_-00900.jpg,date:2018-11-12,No smoke,False
+figlib:20200521_VEGMGMT_wc-e-mobo-c/1590078560_-02400.jpg,date:2020-05-21,No smoke,False
+figlib:20200521_FIRE_om-n-mobo-c/1590099215_-00060.jpg,date:2020-05-21,No smoke,False
+figlib:20180611_fallbrook_rm-w-mobo-c/1528757766_+00360.jpg,date:2018-06-11,Medium,True
+figlib:20180813_FIRE_bl-n-mobo-c/1534197469_+00240.jpg,date:2018-08-13,Small,True
+figlib:20170722_FIRE_mg-n-iqeye/1500759560_-01800.jpg,date:2017-07-22,No smoke,False
+figlib:20180704_Benton_hp-n-mobo-c/1530741265_+02220.jpg,date:2018-07-04,Very Large,True
+figlib:20171207_FIRE_bh-w-mobo-c/1512676576_+01980.jpg,date:2017-12-07,Medium,True
+figlib:20170520_FIRE_pi-w-mobo-c/1495302489_-01980.jpg,date:2017-05-20,No smoke,False
+figlib:20180720_FIRE_syp-w-mobo-c/1532122069_+00480.jpg,date:2018-07-20,Small,True
+figlib:20170722_FIRE_bm-n-mobo-c/1500763413_+02100.jpg,date:2017-07-22,Medium,True
+figlib:20180809_FIRE_bh-s-mobo-c/1533846734_+01294.jpg,date:2018-08-09,Medium,True
+figlib:20180919_FIRE_rm-e-mobo-c/1537393502_-01980.jpg,date:2018-09-19,No smoke,False
+figlib:20170722_FIRE_bm-n-mobo-c/1500761913_+00600.jpg,date:2017-07-22,Very Small,True
+figlib:20200521_VEGMGMT_wc-e-mobo-c/1590078800_-02160.jpg,date:2020-05-21,No smoke,False
+figlib:20180919_FIRE_rm-e-mobo-c/1537394522_-00960.jpg,date:2018-09-19,No smoke,False
+figlib:20181112_house_wc-n-mobo-c/1542055398_-01440.jpg,date:2018-11-12,No smoke,False
+figlib:20190810_SantaFire_rm-w-mobo/1565464206_-01920.jpg,date:2019-08-10,No smoke,False
+figlib:20180603_FIRE_sm-w-mobo-c/1528067133_-00240.jpg,date:2018-06-03,No smoke,False
+figlib:20181112_house_wc-n-mobo-c/1542057858_+01020.jpg,date:2018-11-12,Very Large,True
+figlib:20190610_FIRE_bh-w-mobo-c/1560198737_+00601.jpg,date:2019-06-10,Medium,True
+figlib:20170807_FIRE_bh-n-mobo-c/1502138530_-02400.jpg,date:2017-08-07,No smoke,False
+figlib:20190610_FIRE_bh-w-mobo-c/1560198856_+00720.jpg,date:2019-06-10,Medium,True
+figlib:20170722_FIRE_hp-e-mobo-c/1500758967_-02280.jpg,date:2017-07-22,No smoke,False
+figlib:20190810_SantaFire_rm-w-mobo/1565464626_-01500.jpg,date:2019-08-10,No smoke,False
+figlib:20190610_FIRE_bh-w-mobo-c/1560197296_-00840.jpg,date:2019-06-10,No smoke,False
+figlib:20170927_FIRE_smer-tcs9-mobo-c/1506546657_-02040.jpg,date:2017-09-27,No smoke,False
+figlib:20180603_FIRE_smer-tcs9-mobo-c/1528055157_-02160.jpg,date:2018-06-03,No smoke,False
+figlib:20190620_FIRE_rm-w-mobo-c/1561067528_+02102.jpg,date:2019-06-20,Small,True
+figlib:20171207_Lilac_rm-s-mobo/1512674464_+00480.jpg,date:2017-12-07,Very Small,True
+figlib:20180611_fallbrook_rm-w-mobo-c/1528758906_+01500.jpg,date:2018-06-11,Very Large,True
+figlib:20181112_house_wc-n-mobo-c/1542058878_+02040.jpg,date:2018-11-12,Very Large,True
+figlib:20171207_FIRE_bh-n-mobo-c/1512681130_-00480.jpg,date:2017-12-07,No smoke,False
+figlib:20170826_FIRE_tp-s-mobo-c/1503771853_-01080.jpg,date:2017-08-26,No smoke,False
+figlib:20181112_house_wc-n-mobo-c/1542056838_+00000.jpg,date:2018-11-12,Large,True
+figlib:20200521_VEGMGMT_wc-e-mobo-c/1590081020_+00060.jpg,date:2020-05-21,Very Small,True
+figlib:20180919_FIRE_rm-e-mobo-c/1537394462_-01020.jpg,date:2018-09-19,No smoke,False
+figlib:20180720_FIRE_syp-w-mobo-c/1532119849_-01740.jpg,date:2018-07-20,No smoke,False
+figlib:20180809_FIRE_bh-s-mobo-c/1533845594_+00154.jpg,date:2018-08-09,Small,True
+figlib:20170826_FIRE_tp-s-mobo-c/1503773893_+00960.jpg,date:2017-08-26,Very Small,True
+figlib:20170520_FIRE_pi-s-mobo-c/1495303867_+02040.jpg,date:2017-05-20,Small,True
+figlib:20181112_house_wc-n-mobo-c/1542054798_-02040.jpg,date:2018-11-12,No smoke,False
+figlib:20171017_FIRE_smer-tcs3-mobo-c/1508273948_-01380.jpg,date:2017-10-17,No smoke,False
+figlib:20190716_Meadowfire_hp-n-mobo-c/1563307465_+01140.jpg,date:2019-07-16,Medium,True
+figlib:20180720_FIRE_syp-w-mobo-c/1532123749_+02160.jpg,date:2018-07-20,Large,True
+figlib:20171207_Lilac_rm-s-mobo/1512676084_+02100.jpg,date:2017-12-07,Very Large,True
+figlib:20200521_FIRE_om-s-mobo-c/1590078519_-00720.jpg,date:2020-05-21,No smoke,False
+figlib:20170826_FIRE_tp-s-mobo-c/1503775153_+02220.jpg,date:2017-08-26,Small,True
+figlib:20170927_FIRE_smer-tcs9-mobo-c/1506549537_+00840.jpg,date:2017-09-27,Large,True
+figlib:20190610_FIRE_bh-w-mobo-c/1560198196_+00060.jpg,date:2019-06-10,Very Small,True
+figlib:20170520_FIRE_pi-s-mobo-c/1495301287_-00540.jpg,date:2017-05-20,No smoke,False
+figlib:20180813_FIRE_mg-w-mobo-c/1534198600_+01200.jpg,date:2018-08-13,Large,True
+figlib:20190610_FIRE_bh-w-mobo-c/1560197056_-01080.jpg,date:2019-06-10,No smoke,False
+figlib:20171017_FIRE_smer-tcs3-mobo-c/1508277488_+02160.jpg,date:2017-10-17,Large,True
+figlib:20170927_FIRE_smer-tcs9-mobo-c/1506546777_-01920.jpg,date:2017-09-27,No smoke,False
+figlib:20190620_FIRE_rm-w-mobo-c/1561063566_-01860.jpg,date:2019-06-20,No smoke,False
+figlib:20180603_FIRE_sm-w-mobo-c/1528066353_-01020.jpg,date:2018-06-03,No smoke,False
+figlib:20170927_FIRE_smer-tcs9-mobo-c/1506547377_-01320.jpg,date:2017-09-27,No smoke,False
+figlib:20180813_FIRE_mg-w-mobo-c/1534197280_-00120.jpg,date:2018-08-13,No smoke,False
+figlib:20170807_FIRE_bh-n-mobo-c/1502140210_-00720.jpg,date:2017-08-07,No smoke,False
+figlib:20180611_fallbrook_rm-w-mobo-c/1528756086_-01320.jpg,date:2018-06-11,No smoke,False
+figlib:20180720_FIRE_syp-w-mobo-c/1532120269_-01320.jpg,date:2018-07-20,No smoke,False
+figlib:20170722_FIRE_bm-n-mobo-c/1500759873_-01440.jpg,date:2017-07-22,No smoke,False
+figlib:20171207_FIRE_smer-tcs8-mobo-c/1512679855_-01320.jpg,date:2017-12-07,No smoke,False
+figlib:20160722_FIRE_mw-e-mobo-c/1469224081_+00960.jpg,date:2016-07-22,Very Large,True
+figlib:20180611_fallbrook_rm-w-mobo-c/1528758606_+01200.jpg,date:2018-06-11,Large,True
+figlib:20170807_FIRE_bh-n-mobo-c/1502142550_+01620.jpg,date:2017-08-07,Very Small,True
+figlib:20170927_FIRE_smer-tcs9-mobo-c/1506548637_-00060.jpg,date:2017-09-27,No smoke,False
+figlib:20170520_FIRE_pi-s-mobo-c/1495302247_+00420.jpg,date:2017-05-20,Very Small,True
+figlib:20180603_FIRE_bl-s-mobo-c/1528066073_-01320.jpg,date:2018-06-03,No smoke,False
+figlib:20170807_FIRE_bh-n-mobo-c/1502142910_+01980.jpg,date:2017-08-07,Small,True
+figlib:20180603_FIRE_sm-w-mobo-c/1528069293_+01920.jpg,date:2018-06-03,Very Large,True
+figlib:20190620_FIRE_rm-w-mobo-c/1561064647_-00779.jpg,date:2019-06-20,No smoke,False
+figlib:20190610_FIRE_bh-w-mobo-c/1560198976_+00840.jpg,date:2019-06-10,Large,True
+figlib:20180603_FIRE_bl-s-mobo-c/1528065893_-01500.jpg,date:2018-06-03,No smoke,False
+figlib:20180813_FIRE_bl-n-mobo-c/1534196509_-00720.jpg,date:2018-08-13,No smoke,False
+figlib:20160722_FIRE_mg-s-iqeye/1469226018_-00480.jpg,date:2016-07-22,No smoke,False
+figlib:20190716_Meadowfire_hp-n-mobo-c/1563306145_-00180.jpg,date:2019-07-16,No smoke,False
+figlib:20170927_FIRE_smer-tcs9-mobo-c/1506548097_-00600.jpg,date:2017-09-27,No smoke,False
+figlib:20180809_FIRE_bh-s-mobo-c/1533844274_-01166.jpg,date:2018-08-09,No smoke,False
+figlib:20180720_FIRE_syp-w-mobo-c/1532122729_+01140.jpg,date:2018-07-20,Small,True
+figlib:20180603_FIRE_rm-w-mobo-c/1528057086_-00240.jpg,date:2018-06-03,No smoke,False
+figlib:20160722_FIRE_mw-e-mobo-c/1469222461_-00660.jpg,date:2016-07-22,No smoke,False
+figlib:20180704_Benton_hp-n-mobo-c/1530737425_-01620.jpg,date:2018-07-04,No smoke,False
+figlib:20190620_FIRE_rm-w-mobo-c/1561063386_-02040.jpg,date:2019-06-20,No smoke,False
+figlib:20190810_SantaFire_rm-w-mobo/1565467926_+01800.jpg,date:2019-08-10,Very Large,True
+figlib:20180813_FIRE_bl-n-mobo-c/1534198189_+00960.jpg,date:2018-08-13,Medium,True
+figlib:20171017_FIRE_smer-tcs3-mobo-c/1508277248_+01920.jpg,date:2017-10-17,Medium,True
+figlib:20180603_FIRE_smer-tcs9-mobo-c/1528059657_+02340.jpg,date:2018-06-03,Very Small,True
+figlib:20190716_Riverfire_rm-w-mobo-c/1563298146_+01440.jpg,date:2019-07-16,Very Small,True
+figlib:20171207_FIRE_smer-tcs8-mobo-c/1512682795_+01620.jpg,date:2017-12-07,Large,True
+figlib:20190620_FIRE_rm-w-mobo-c/1561063326_-02100.jpg,date:2019-06-20,No smoke,False
+figlib:20171017_FIRE_smer-tcs3-mobo-c/1508275328_+00000.jpg,date:2017-10-17,Very Small,True
+figlib:20190810_SantaFire_rm-w-mobo/1565464866_-01260.jpg,date:2019-08-10,No smoke,False
+figlib:20181112_house_wc-n-mobo-c/1542057258_+00420.jpg,date:2018-11-12,Very Large,True
+figlib:20181112_house_wc-n-mobo-c/1542054858_-01980.jpg,date:2018-11-12,No smoke,False
+figlib:20200521_VEGMGMT_wc-e-mobo-c/1590081200_+00240.jpg,date:2020-05-21,Small,True
+figlib:20171207_Lilac_rm-s-mobo/1512674944_+00960.jpg,date:2017-12-07,Very Small,True
+figlib:20190620_FIRE_smer-tcs9-mobo-c/1561066017_+00420.jpg,date:2019-06-20,Small,True
+figlib:20180809_FIRE_bh-s-mobo-c/1533845654_+00214.jpg,date:2018-08-09,Small,True
+figlib:20160722_FIRE_mw-e-mobo-c/1469220721_-02400.jpg,date:2016-07-22,No smoke,False
+figlib:20180603_FIRE_sm-w-mobo-c/1528069113_+01740.jpg,date:2018-06-03,Very Large,True
+figlib:20190716_FIRE_so-w-mobo-c/1563306683_-01860.jpg,date:2019-07-16,No smoke,False
+figlib:20171017_FIRE_smer-tcs3-mobo-c/1508274908_-00420.jpg,date:2017-10-17,No smoke,False
+figlib:20180919_FIRE_rm-e-mobo-c/1537394402_-01080.jpg,date:2018-09-19,No smoke,False
+figlib:20190620_FIRE_rm-w-mobo-c/1561066266_+00840.jpg,date:2019-06-20,Very Small,True
+figlib:20171207_Lilac_rm-s-mobo/1512674644_+00660.jpg,date:2017-12-07,Small,True
+figlib:20180704_Benton_hp-n-mobo-c/1530738625_-00420.jpg,date:2018-07-04,No smoke,False
+figlib:20180720_FIRE_syp-w-mobo-c/1532121649_+00060.jpg,date:2018-07-20,Very Small,True
+figlib:20200521_FIRE_om-w-mobo-c/1590101621_+02340.jpg,date:2020-05-21,Very Large,True
+figlib:20190610_FIRE_bh-w-mobo-c/1560199996_+01860.jpg,date:2019-06-10,Very Large,True
+figlib:20181112_house_wc-n-mobo-c/1542056898_+00060.jpg,date:2018-11-12,Large,True
+figlib:20190810_SantaFire_rm-w-mobo/1565463966_-02160.jpg,date:2019-08-10,No smoke,False
+figlib:20190810_SantaFire_rm-w-mobo/1565468466_+02340.jpg,date:2019-08-10,Very Large,True
+figlib:20170927_FIRE_smer-tcs9-mobo-c/1506547017_-01680.jpg,date:2017-09-27,No smoke,False
+figlib:20171207_FIRE_bh-w-mobo-c/1512673396_-01200.jpg,date:2017-12-07,No smoke,False
+figlib:20180813_FIRE_bl-n-mobo-c/1534197349_+00120.jpg,date:2018-08-13,Small,True
+figlib:20160722_FIRE_mw-e-mobo-c/1469222881_-00240.jpg,date:2016-07-22,No smoke,False
+figlib:20200521_FIRE_om-s-mobo-c/1590080079_+00840.jpg,date:2020-05-21,Very Large,True
+figlib:20180813_FIRE_mg-w-mobo-c/1534196680_-00720.jpg,date:2018-08-13,No smoke,False
+figlib:20180611_fallbrook_rm-w-mobo-c/1528758486_+01080.jpg,date:2018-06-11,Medium,True
+figlib:20180813_FIRE_mg-w-mobo-c/1534199380_+01980.jpg,date:2018-08-13,Large,True
+figlib:20200521_VEGMGMT_wc-e-mobo-c/1590082100_+01140.jpg,date:2020-05-21,Medium,True
+figlib:20170807_FIRE_bh-n-mobo-c/1502138830_-02100.jpg,date:2017-08-07,No smoke,False
+figlib:20190716_Meadowfire_hp-n-mobo-c/1563307885_+01560.jpg,date:2019-07-16,Large,True
+figlib:20180720_FIRE_syp-w-mobo-c/1532121769_+00180.jpg,date:2018-07-20,Very Small,True
+figlib:20171017_FIRE_smer-tcs3-mobo-c/1508275988_+00660.jpg,date:2017-10-17,Very Small,True
+figlib:20170722_FIRE_mg-n-iqeye/1500761300_-00060.jpg,date:2017-07-22,No smoke,False
+figlib:20180720_FIRE_syp-w-mobo-c/1532122909_+01320.jpg,date:2018-07-20,Small,True
+figlib:20180704_Benton_hp-n-mobo-c/1530737005_-02040.jpg,date:2018-07-04,No smoke,False
+figlib:20190620_FIRE_rm-w-mobo-c/1561064586_-00840.jpg,date:2019-06-20,No smoke,False
+figlib:20160722_FIRE_mg-s-iqeye/1469226258_-00240.jpg,date:2016-07-22,No smoke,False
+figlib:20171017_FIRE_smer-tcs3-mobo-c/1508274548_-00780.jpg,date:2017-10-17,No smoke,False
+figlib:20180919_FIRE_rm-e-mobo-c/1537393562_-01920.jpg,date:2018-09-19,No smoke,False
+figlib:20171017_FIRE_smer-tcs3-mobo-c/1508273528_-01800.jpg,date:2017-10-17,No smoke,False
+figlib:20170807_FIRE_bh-n-mobo-c/1502143090_+02160.jpg,date:2017-08-07,Medium,True
+figlib:20190620_FIRE_smer-tcs9-mobo-c/1561063317_-02280.jpg,date:2019-06-20,No smoke,False
+figlib:20180603_FIRE_sm-w-mobo-c/1528069653_+02280.jpg,date:2018-06-03,Very Large,True
+figlib:20170722_FIRE_bm-n-mobo-c/1500761733_+00420.jpg,date:2017-07-22,Very Small,True
+figlib:20190610_FIRE_bh-w-mobo-c/1560197176_-00960.jpg,date:2019-06-10,No smoke,False
+figlib:20171207_FIRE_bh-n-mobo-c/1512683830_+02220.jpg,date:2017-12-07,Large,True
+figlib:20181112_house_wc-n-mobo-c/1542055218_-01620.jpg,date:2018-11-12,No smoke,False
+figlib:20180720_FIRE_syp-w-mobo-c/1532122369_+00780.jpg,date:2018-07-20,Medium,True
+figlib:20180704_Benton_hp-n-mobo-c/1530740485_+01440.jpg,date:2018-07-04,Large,True
+figlib:20190620_FIRE_smer-tcs9-mobo-c/1561063677_-01920.jpg,date:2019-06-20,No smoke,False
+figlib:20180813_FIRE_bl-n-mobo-c/1534195969_-01260.jpg,date:2018-08-13,No smoke,False
+figlib:20200521_VEGMGMT_ml-w-mobo-c/1590080957_+00300.jpg,date:2020-05-21,Small,True
+figlib:20171207_FIRE_bh-n-mobo-c/1512684010_+02400.jpg,date:2017-12-07,Large,True
+figlib:20190716_Meadowfire_hp-n-mobo-c/1563306265_-00060.jpg,date:2019-07-16,No smoke,False
+figlib:20190810_SantaFire_rm-w-mobo/1565466246_+00120.jpg,date:2019-08-10,Medium,True
+figlib:20171207_FIRE_bh-n-mobo-c/1512679690_-01920.jpg,date:2017-12-07,No smoke,False
+figlib:20180603_FIRE_rm-w-mobo-c/1528058766_+01440.jpg,date:2018-06-03,Very Small,True
+figlib:20170722_FIRE_mg-n-iqeye/1500763400_+02040.jpg,date:2017-07-22,Very Large,True
+figlib:20180809_FIRE_bh-s-mobo-c/1533843434_-02006.jpg,date:2018-08-09,No smoke,False
+figlib:20170722_FIRE_bm-n-mobo-c/1500762153_+00840.jpg,date:2017-07-22,Small,True
+figlib:20170722_FIRE_bm-n-mobo-c/1500762813_+01500.jpg,date:2017-07-22,Small,True
+figlib:20180611_fallbrook_rm-w-mobo-c/1528757826_+00420.jpg,date:2018-06-11,Very Small,True
+figlib:20180611_fallbrook_rm-w-mobo-c/1528758846_+01440.jpg,date:2018-06-11,Very Large,True
+figlib:20180611_fallbrook_rm-w-mobo-c/1528758066_+00660.jpg,date:2018-06-11,Small,True
+figlib:20190610_FIRE_bh-w-mobo-c/1560198376_+00240.jpg,date:2019-06-10,Very Small,True
+figlib:20180704_Benton_hp-n-mobo-c/1530739345_+00300.jpg,date:2018-07-04,Very Small,True
+figlib:20160722_FIRE_mw-e-mobo-c/1469224501_+01380.jpg,date:2016-07-22,Large,True
+figlib:20171017_FIRE_smer-tcs3-mobo-c/1508274968_-00360.jpg,date:2017-10-17,No smoke,False
+figlib:20171207_Lilac_rm-s-mobo/1512675124_+01140.jpg,date:2017-12-07,Small,True
+figlib:20190716_FIRE_so-w-mobo-c/1563307163_-01380.jpg,date:2019-07-16,No smoke,False
+figlib:20171017_FIRE_smer-tcs3-mobo-c/1508277428_+02100.jpg,date:2017-10-17,Large,True
+figlib:20171207_FIRE_bh-w-mobo-c/1512676336_+01740.jpg,date:2017-12-07,Medium,True
+figlib:20190716_FIRE_so-w-mobo-c/1563307523_-01020.jpg,date:2019-07-16,No smoke,False
+figlib:20180704_Benton_hp-n-mobo-c/1530737545_-01500.jpg,date:2018-07-04,No smoke,False
+figlib:20180720_FIRE_syp-w-mobo-c/1532119189_-02400.jpg,date:2018-07-20,No smoke,False
+figlib:20180720_FIRE_syp-w-mobo-c/1532123869_+02280.jpg,date:2018-07-20,Medium,True
+figlib:20180809_FIRE_bh-s-mobo-c/1533844574_-00866.jpg,date:2018-08-09,No smoke,False
+figlib:20170520_FIRE_om-s-mobo-c/1495296219_-00660.jpg,date:2017-05-20,No smoke,False
+figlib:20170722_FIRE_hp-e-mobo-c/1500763227_+01980.jpg,date:2017-07-22,Very Large,True
+figlib:20170807_FIRE_bh-n-mobo-c/1502140330_-00600.jpg,date:2017-08-07,No smoke,False
+figlib:20170826_FIRE_tp-s-mobo-c/1503771553_-01380.jpg,date:2017-08-26,No smoke,False
+figlib:20200521_VEGMGMT_wc-e-mobo-c/1590080540_-00420.jpg,date:2020-05-21,No smoke,False
+figlib:20170826_FIRE_tp-s-mobo-c/1503771193_-01740.jpg,date:2017-08-26,No smoke,False
+figlib:20180603_FIRE_smer-tcs8-mobo-c/1528055035_-02220.jpg,date:2018-06-03,No smoke,False
+figlib:20180720_FIRE_syp-w-mobo-c/1532121589_+00000.jpg,date:2018-07-20,Very Small,True
+figlib:20180720_FIRE_syp-w-mobo-c/1532121049_-00540.jpg,date:2018-07-20,No smoke,False
+figlib:20180603_FIRE_sm-w-mobo-c/1528068813_+01440.jpg,date:2018-06-03,Large,True
+figlib:20170520_FIRE_pi-s-mobo-c/1495301047_-00780.jpg,date:2017-05-20,No smoke,False
+figlib:20180603_FIRE_sm-w-mobo-c/1528069713_+02340.jpg,date:2018-06-03,Very Large,True
+figlib:20180611_fallbrook_rm-w-mobo-c/1528758426_+01020.jpg,date:2018-06-11,Large,True
+figlib:20190610_FIRE_bh-w-mobo-c/1560196456_-01680.jpg,date:2019-06-10,No smoke,False
+figlib:20180603_FIRE_rm-w-mobo-c/1528056246_-01080.jpg,date:2018-06-03,No smoke,False
+figlib:20160722_FIRE_mw-e-mobo-c/1469223961_+00840.jpg,date:2016-07-22,Very Large,True
+figlib:20180603_FIRE_rm-w-mobo-c/1528058706_+01380.jpg,date:2018-06-03,Very Small,True
+figlib:20190610_FIRE_bh-w-mobo-c/1560198496_+00360.jpg,date:2019-06-10,Very Small,True
+figlib:20200521_FIRE_om-s-mobo-c/1590080559_+01320.jpg,date:2020-05-21,Very Large,True
+figlib:20160722_FIRE_mw-e-mobo-c/1469225461_+02340.jpg,date:2016-07-22,Large,True
+figlib:20170722_FIRE_mg-n-iqeye/1500759080_-02280.jpg,date:2017-07-22,No smoke,False
+figlib:20181112_house_wc-n-mobo-c/1542054498_-02340.jpg,date:2018-11-12,No smoke,False
+figlib:20171207_Lilac_rm-s-mobo/1512673084_-00900.jpg,date:2017-12-07,No smoke,False
+figlib:20180611_fallbrook_rm-w-mobo-c/1528755906_-01500.jpg,date:2018-06-11,No smoke,False
+figlib:20180611_fallbrook_rm-w-mobo-c/1528756866_-00540.jpg,date:2018-06-11,No smoke,False
+figlib:20200521_FIRE_om-w-mobo-c/1590100241_+00960.jpg,date:2020-05-21,Very Large,True
+figlib:20160722_FIRE_mg-s-iqeye/1469225058_-01440.jpg,date:2016-07-22,No smoke,False
+figlib:20180809_FIRE_bh-s-mobo-c/1533846914_+01474.jpg,date:2018-08-09,Large,True
+figlib:20160722_FIRE_mg-s-iqeye/1469228658_+02160.jpg,date:2016-07-22,Small,True
+figlib:20190620_FIRE_smer-tcs9-mobo-c/1561066498_+00901.jpg,date:2019-06-20,Medium,True
+figlib:20180704_Benton_hp-n-mobo-c/1530739465_+00420.jpg,date:2018-07-04,Small,True
+figlib:20190810_SantaFire_rm-w-mobo/1565466126_+00000.jpg,date:2019-08-10,Small,True
+figlib:20180704_Benton_hp-n-mobo-c/1530739765_+00720.jpg,date:2018-07-04,Medium,True
+figlib:20170826_FIRE_tp-s-mobo-c/1503771433_-01500.jpg,date:2017-08-26,No smoke,False
+figlib:20190810_SantaFire_rm-w-mobo/1565468526_+02400.jpg,date:2019-08-10,Very Large,True
+figlib:20180809_FIRE_bh-s-mobo-c/1533843554_-01886.jpg,date:2018-08-09,No smoke,False
+figlib:20180720_FIRE_syp-w-mobo-c/1532121709_+00120.jpg,date:2018-07-20,Very Small,True
+figlib:20190610_FIRE_bh-w-mobo-c/1560197836_-00300.jpg,date:2019-06-10,No smoke,False
+figlib:20180603_FIRE_rm-w-mobo-c/1528058046_+00720.jpg,date:2018-06-03,Medium,True
+figlib:20180611_fallbrook_rm-w-mobo-c/1528755786_-01620.jpg,date:2018-06-11,No smoke,False
+figlib:20170722_FIRE_bm-n-mobo-c/1500763353_+02040.jpg,date:2017-07-22,Medium,True
+figlib:20171017_FIRE_smer-tcs3-mobo-c/1508275028_-00300.jpg,date:2017-10-17,No smoke,False
+figlib:20180704_Benton_hp-n-mobo-c/1530740185_+01140.jpg,date:2018-07-04,Large,True
+figlib:20170520_FIRE_pi-w-mobo-c/1495303989_-00480.jpg,date:2017-05-20,No smoke,False
+figlib:20170927_FIRE_smer-tcs9-mobo-c/1506546417_-02280.jpg,date:2017-09-27,No smoke,False
+figlib:20180919_FIRE_rm-e-mobo-c/1537394582_-00900.jpg,date:2018-09-19,No smoke,False
+figlib:20170927_FIRE_smer-tcs9-mobo-c/1506548997_+00300.jpg,date:2017-09-27,Medium,True
+figlib:20180611_fallbrook_rm-w-mobo-c/1528757106_-00300.jpg,date:2018-06-11,No smoke,False
+figlib:20180813_FIRE_bl-n-mobo-c/1534195849_-01380.jpg,date:2018-08-13,No smoke,False
+figlib:20181112_house_wc-n-mobo-c/1542056298_-00540.jpg,date:2018-11-12,No smoke,False
+figlib:20160722_FIRE_mg-s-iqeye/1469227938_+01440.jpg,date:2016-07-22,Very Small,True
+figlib:20170927_FIRE_smer-tcs9-mobo-c/1506546357_-02340.jpg,date:2017-09-27,No smoke,False
+figlib:20180809_FIRE_bh-s-mobo-c/1533843494_-01946.jpg,date:2018-08-09,No smoke,False
+figlib:20170807_FIRE_bh-n-mobo-c/1502139490_-01440.jpg,date:2017-08-07,No smoke,False
+figlib:20170807_FIRE_bh-n-mobo-c/1502140810_-00120.jpg,date:2017-08-07,No smoke,False
+figlib:20171017_FIRE_smer-tcs3-mobo-c/1508276588_+01260.jpg,date:2017-10-17,Small,True
+figlib:20190610_FIRE_bh-w-mobo-c/1560200536_+02400.jpg,date:2019-06-10,Very Large,True
+figlib:20200521_FIRE_om-n-mobo-c/1590097955_-01320.jpg,date:2020-05-21,No smoke,False
+figlib:20170826_FIRE_tp-s-mobo-c/1503771493_-01440.jpg,date:2017-08-26,No smoke,False
+figlib:20180919_FIRE_rm-e-mobo-c/1537397402_+01920.jpg,date:2018-09-19,Large,True
+figlib:20190716_Riverfire_rm-w-mobo-c/1563295626_-01080.jpg,date:2019-07-16,No smoke,False
+figlib:20190620_FIRE_smer-tcs9-mobo-c/1561067397_+01800.jpg,date:2019-06-20,Medium,True
+figlib:20180809_FIRE_bh-s-mobo-c/1533845774_+00334.jpg,date:2018-08-09,Medium,True
+figlib:20170826_FIRE_tp-s-mobo-c/1503770653_-02280.jpg,date:2017-08-26,No smoke,False
+figlib:20171207_Lilac_rm-s-mobo/1512675664_+01680.jpg,date:2017-12-07,Very Large,True
+figlib:20170826_FIRE_tp-s-mobo-c/1503774613_+01680.jpg,date:2017-08-26,Very Small,True
+figlib:20170722_FIRE_mg-n-iqeye/1500760400_-00960.jpg,date:2017-07-22,No smoke,False
+figlib:20180813_FIRE_mg-w-mobo-c/1534196200_-01200.jpg,date:2018-08-13,No smoke,False
+figlib:20181112_house_wc-n-mobo-c/1542055338_-01500.jpg,date:2018-11-12,No smoke,False
+figlib:20180809_FIRE_bh-s-mobo-c/1533843734_-01706.jpg,date:2018-08-09,No smoke,False
+figlib:20171017_FIRE_smer-tcs3-mobo-c/1508275088_-00240.jpg,date:2017-10-17,No smoke,False
+figlib:20171207_FIRE_bh-w-mobo-c/1512676756_+02160.jpg,date:2017-12-07,Medium,True
+figlib:20190716_Riverfire_rm-w-mobo-c/1563295026_-01680.jpg,date:2019-07-16,No smoke,False
+figlib:20190620_FIRE_rm-w-mobo-c/1561063086_-02340.jpg,date:2019-06-20,No smoke,False
+figlib:20180611_fallbrook_rm-w-mobo-c/1528759446_+02040.jpg,date:2018-06-11,Very Large,True
+figlib:20170520_FIRE_lp-s-iqeye/1495306094_+01740.jpg,date:2017-05-20,Medium,True
+figlib:20170826_FIRE_tp-s-mobo-c/1503772153_-00780.jpg,date:2017-08-26,No smoke,False
+figlib:20180704_Benton_hp-n-mobo-c/1530741445_+02400.jpg,date:2018-07-04,Very Large,True
+figlib:20190610_FIRE_bh-w-mobo-c/1560197716_-00420.jpg,date:2019-06-10,No smoke,False
+figlib:20190716_Riverfire_rm-w-mobo-c/1563297846_+01140.jpg,date:2019-07-16,Very Small,True
+figlib:20190620_FIRE_rm-w-mobo-c/1561065066_-00360.jpg,date:2019-06-20,No smoke,False
+figlib:20180611_fallbrook_rm-w-mobo-c/1528757346_-00060.jpg,date:2018-06-11,No smoke,False
+figlib:20171207_FIRE_bh-n-mobo-c/1512681370_-00240.jpg,date:2017-12-07,No smoke,False
+figlib:20180919_FIRE_rm-e-mobo-c/1537396142_+00660.jpg,date:2018-09-19,Medium,True
+figlib:20180720_FIRE_syp-w-mobo-c/1532119789_-01800.jpg,date:2018-07-20,No smoke,False
+figlib:20180611_fallbrook_rm-w-mobo-c/1528756146_-01260.jpg,date:2018-06-11,No smoke,False
+figlib:20170520_FIRE_pi-s-mobo-c/1495304047_+02220.jpg,date:2017-05-20,Small,True
+figlib:20180704_Benton_hp-n-mobo-c/1530736705_-02340.jpg,date:2018-07-04,No smoke,False
+figlib:20200521_FIRE_om-s-mobo-c/1590078219_-01020.jpg,date:2020-05-21,No smoke,False
+figlib:20170826_FIRE_tp-s-mobo-c/1503770833_-02100.jpg,date:2017-08-26,No smoke,False
+figlib:20170722_FIRE_hp-e-mobo-c/1500759327_-01920.jpg,date:2017-07-22,No smoke,False
+figlib:20190810_SantaFire_rm-w-mobo/1565464986_-01140.jpg,date:2019-08-10,No smoke,False
+figlib:20180611_fallbrook_rm-w-mobo-c/1528755666_-01740.jpg,date:2018-06-11,No smoke,False
+figlib:20180611_fallbrook_rm-w-mobo-c/1528758006_+00600.jpg,date:2018-06-11,Small,True
+figlib:20160722_FIRE_mw-e-mobo-c/1469222401_-00720.jpg,date:2016-07-22,No smoke,False
+figlib:20200521_VEGMGMT_wc-e-mobo-c/1590080780_-00180.jpg,date:2020-05-21,No smoke,False
+figlib:20181112_house_wc-n-mobo-c/1542056958_+00120.jpg,date:2018-11-12,Medium,True
+figlib:20180809_FIRE_bh-s-mobo-c/1533846194_+00754.jpg,date:2018-08-09,Medium,True
+figlib:20170807_FIRE_bh-n-mobo-c/1502142190_+01260.jpg,date:2017-08-07,Very Small,True
+figlib:20190716_FIRE_so-w-mobo-c/1563310403_+01860.jpg,date:2019-07-16,Medium,True
+figlib:20200521_FIRE_om-n-mobo-c/1590099695_+00420.jpg,date:2020-05-21,Medium,True
+figlib:20190610_FIRE_bh-w-mobo-c/1560196936_-01200.jpg,date:2019-06-10,No smoke,False
+figlib:20160722_FIRE_mg-s-iqeye/1469227338_+00840.jpg,date:2016-07-22,Very Small,True
+figlib:20180919_FIRE_rm-e-mobo-c/1537395422_-00060.jpg,date:2018-09-19,No smoke,False
+figlib:20180919_FIRE_rm-e-mobo-c/1537395662_+00180.jpg,date:2018-09-19,Very Small,True
+figlib:20180720_FIRE_syp-w-mobo-c/1532119549_-02040.jpg,date:2018-07-20,No smoke,False
+figlib:20170722_FIRE_mg-n-iqeye/1500760220_-01140.jpg,date:2017-07-22,No smoke,False
+figlib:20180611_fallbrook_rm-w-mobo-c/1528759626_+02220.jpg,date:2018-06-11,Very Large,True
+figlib:20170826_FIRE_tp-s-mobo-c/1503772093_-00840.jpg,date:2017-08-26,No smoke,False
+figlib:20180603_FIRE_sm-w-mobo-c/1528068933_+01560.jpg,date:2018-06-03,Very Large,True
+figlib:20180611_fallbrook_rm-w-mobo-c/1528756026_-01380.jpg,date:2018-06-11,No smoke,False
+figlib:20180603_FIRE_smer-tcs9-mobo-c/1528055817_-01500.jpg,date:2018-06-03,No smoke,False
+figlib:20190610_FIRE_bh-w-mobo-c/1560200416_+02280.jpg,date:2019-06-10,Very Large,True
+figlib:20160722_FIRE_mw-e-mobo-c/1469221801_-01320.jpg,date:2016-07-22,No smoke,False
+figlib:20180704_Benton_hp-n-mobo-c/1530738805_-00240.jpg,date:2018-07-04,No smoke,False
+figlib:20170826_FIRE_tp-s-mobo-c/1503771613_-01320.jpg,date:2017-08-26,No smoke,False
+figlib:20180603_FIRE_rm-w-mobo-c/1528057146_-00180.jpg,date:2018-06-03,No smoke,False
+figlib:20171017_FIRE_smer-tcs3-mobo-c/1508273588_-01740.jpg,date:2017-10-17,No smoke,False
+figlib:20180704_Benton_hp-n-mobo-c/1530739405_+00360.jpg,date:2018-07-04,Small,True
+figlib:20180603_FIRE_bl-s-mobo-c/1528069073_+01680.jpg,date:2018-06-03,Small,True
+figlib:20180603_FIRE_sm-w-mobo-c/1528069173_+01800.jpg,date:2018-06-03,Very Large,True
+figlib:20190716_Riverfire_rm-w-mobo-c/1563296886_+00180.jpg,date:2019-07-16,Very Small,True
+figlib:20180809_FIRE_bh-s-mobo-c/1533847694_+02254.jpg,date:2018-08-09,Large,True
+figlib:20180919_FIRE_rm-e-mobo-c/1537395722_+00240.jpg,date:2018-09-19,Very Small,True
+figlib:20170722_FIRE_bm-n-mobo-c/1500759513_-01800.jpg,date:2017-07-22,No smoke,False
+figlib:20190810_SantaFire_rm-w-mobo/1565468406_+02280.jpg,date:2019-08-10,Very Large,True
+figlib:20200521_VEGMGMT_wc-e-mobo-c/1590082640_+01680.jpg,date:2020-05-21,Large,True
+figlib:20190610_FIRE_bh-w-mobo-c/1560197657_-00479.jpg,date:2019-06-10,No smoke,False
+figlib:20180813_FIRE_bl-n-mobo-c/1534197709_+00480.jpg,date:2018-08-13,Small,True
+figlib:20180720_FIRE_syp-w-mobo-c/1532122489_+00900.jpg,date:2018-07-20,Medium,True
+figlib:20180809_FIRE_bh-s-mobo-c/1533844814_-00626.jpg,date:2018-08-09,No smoke,False
+figlib:20180603_FIRE_sm-w-mobo-c/1528067433_+00060.jpg,date:2018-06-03,Small,True
+figlib:20190610_FIRE_bh-w-mobo-c/1560197596_-00540.jpg,date:2019-06-10,No smoke,False
+figlib:20181112_house_wc-n-mobo-c/1542055518_-01320.jpg,date:2018-11-12,No smoke,False
+figlib:20180813_FIRE_mg-w-mobo-c/1534197220_-00180.jpg,date:2018-08-13,No smoke,False
+figlib:20171017_FIRE_smer-tcs3-mobo-c/1508273468_-01860.jpg,date:2017-10-17,No smoke,False
+figlib:20170722_FIRE_hp-e-mobo-c/1500761007_-00240.jpg,date:2017-07-22,No smoke,False
+figlib:20170520_FIRE_pi-s-mobo-c/1495299547_-02280.jpg,date:2017-05-20,No smoke,False
+figlib:20170722_FIRE_hp-e-mobo-c/1500763107_+01860.jpg,date:2017-07-22,Very Large,True
+figlib:20170807_FIRE_bh-n-mobo-c/1502138770_-02160.jpg,date:2017-08-07,No smoke,False
+figlib:20160722_FIRE_mw-e-mobo-c/1469224021_+00900.jpg,date:2016-07-22,Very Large,True
+figlib:20200521_VEGMGMT_wc-e-mobo-c/1590083300_+02340.jpg,date:2020-05-21,Large,True
+figlib:20170807_FIRE_bh-n-mobo-c/1502139010_-01920.jpg,date:2017-08-07,No smoke,False
+figlib:20180611_fallbrook_rm-w-mobo-c/1528757586_+00180.jpg,date:2018-06-11,Small,True
+figlib:20200521_VEGMGMT_ml-w-mobo-c/1590078377_-02280.jpg,date:2020-05-21,No smoke,False
+figlib:20171207_Lilac_rm-s-mobo/1512676324_+02340.jpg,date:2017-12-07,Very Large,True
+figlib:20190716_FIRE_so-w-mobo-c/1563306383_-02160.jpg,date:2019-07-16,No smoke,False
+figlib:20170927_FIRE_smer-tcs9-mobo-c/1506548037_-00660.jpg,date:2017-09-27,No smoke,False
+figlib:20180919_FIRE_rm-e-mobo-c/1537395602_+00120.jpg,date:2018-09-19,Small,True
+figlib:20180704_Benton_hp-n-mobo-c/1530736825_-02220.jpg,date:2018-07-04,No smoke,False
+figlib:20180813_FIRE_mg-w-mobo-c/1534198540_+01140.jpg,date:2018-08-13,Large,True
+figlib:20170826_FIRE_tp-s-mobo-c/1503775273_+02340.jpg,date:2017-08-26,Small,True
+figlib:20190620_FIRE_smer-tcs9-mobo-c/1561065957_+00360.jpg,date:2019-06-20,Small,True
+figlib:20160722_FIRE_mw-e-mobo-c/1469224321_+01200.jpg,date:2016-07-22,Large,True
+figlib:20180704_Benton_hp-n-mobo-c/1530739945_+00900.jpg,date:2018-07-04,Medium,True
+figlib:20170826_FIRE_tp-s-mobo-c/1503774913_+01980.jpg,date:2017-08-26,Small,True
+figlib:20170927_FIRE_smer-tcs9-mobo-c/1506547797_-00900.jpg,date:2017-09-27,No smoke,False
+figlib:20171017_FIRE_smer-tcs3-mobo-c/1508276288_+00960.jpg,date:2017-10-17,Small,True
+figlib:20180919_FIRE_rm-e-mobo-c/1537394042_-01440.jpg,date:2018-09-19,No smoke,False
+figlib:20200521_VEGMGMT_wc-e-mobo-c/1590081080_+00120.jpg,date:2020-05-21,Very Small,True
+figlib:20200521_VEGMGMT_ml-w-mobo-c/1590079577_-01080.jpg,date:2020-05-21,No smoke,False
+figlib:20180611_fallbrook_rm-w-mobo-c/1528755846_-01560.jpg,date:2018-06-11,No smoke,False
+figlib:20180720_FIRE_syp-w-mobo-c/1532123809_+02220.jpg,date:2018-07-20,Large,True
+figlib:20180720_FIRE_syp-w-mobo-c/1532119729_-01860.jpg,date:2018-07-20,No smoke,False
+figlib:20190620_FIRE_rm-w-mobo-c/1561064466_-00960.jpg,date:2019-06-20,No smoke,False
+figlib:20200521_FIRE_om-n-mobo-c/1590098135_-01140.jpg,date:2020-05-21,No smoke,False
+figlib:20190810_SantaFire_rm-w-mobo/1565465767_-00359.jpg,date:2019-08-10,No smoke,False
+figlib:20180919_FIRE_rm-e-mobo-c/1537395782_+00300.jpg,date:2018-09-19,Small,True
+figlib:20160722_FIRE_mg-s-iqeye/1469225658_-00840.jpg,date:2016-07-22,No smoke,False
+figlib:20190810_SantaFire_rm-w-mobo/1565465046_-01080.jpg,date:2019-08-10,No smoke,False
+figlib:20180809_FIRE_bh-s-mobo-c/1533844874_-00566.jpg,date:2018-08-09,No smoke,False
+figlib:20200521_FIRE_om-n-mobo-c/1590100835_+01560.jpg,date:2020-05-21,Large,True
+figlib:20190620_FIRE_smer-tcs9-mobo-c/1561067938_+02341.jpg,date:2019-06-20,Large,True
+figlib:20180919_FIRE_rm-e-mobo-c/1537393322_-02160.jpg,date:2018-09-19,No smoke,False
+figlib:20170826_FIRE_tp-s-mobo-c/1503770533_-02400.jpg,date:2017-08-26,No smoke,False
+figlib:20190810_SantaFire_rm-w-mobo/1565466906_+00780.jpg,date:2019-08-10,Very Large,True
+figlib:20181112_house_wc-n-mobo-c/1542054618_-02220.jpg,date:2018-11-12,No smoke,False
+figlib:20170520_FIRE_lp-s-iqeye/1495305854_+01500.jpg,date:2017-05-20,Large,True
+figlib:20190610_FIRE_bh-w-mobo-c/1560195916_-02220.jpg,date:2019-06-10,No smoke,False
+figlib:20180919_FIRE_rm-e-mobo-c/1537396622_+01140.jpg,date:2018-09-19,Large,True
+figlib:20180809_FIRE_bh-s-mobo-c/1533843374_-02066.jpg,date:2018-08-09,No smoke,False
+figlib:20181112_house_wc-n-mobo-c/1542054558_-02280.jpg,date:2018-11-12,No smoke,False
+figlib:20180704_Benton_hp-n-mobo-c/1530737125_-01920.jpg,date:2018-07-04,No smoke,False
+figlib:20170807_FIRE_bh-n-mobo-c/1502138890_-02040.jpg,date:2017-08-07,No smoke,False
+figlib:20190716_Meadowfire_hp-n-mobo-c/1563305845_-00480.jpg,date:2019-07-16,No smoke,False
+figlib:20160722_FIRE_mw-e-mobo-c/1469224861_+01740.jpg,date:2016-07-22,Medium,True
+figlib:20170927_FIRE_smer-tcs9-mobo-c/1506549057_+00360.jpg,date:2017-09-27,Small,True
+figlib:20171207_Lilac_rm-s-mobo/1512676264_+02280.jpg,date:2017-12-07,Very Large,True
+figlib:20190610_FIRE_bh-w-mobo-c/1560198616_+00480.jpg,date:2019-06-10,Medium,True
+figlib:20190810_SantaFire_rm-w-mobo/1565467026_+00900.jpg,date:2019-08-10,Large,True
+figlib:20170927_FIRE_smer-tcs9-mobo-c/1506549717_+01020.jpg,date:2017-09-27,Large,True
+figlib:20190716_FIRE_so-w-mobo-c/1563310583_+02040.jpg,date:2019-07-16,Small,True
+figlib:20160722_FIRE_mg-s-iqeye/1469224458_-02040.jpg,date:2016-07-22,No smoke,False
+figlib:20171207_FIRE_smer-tcs8-mobo-c/1512679495_-01680.jpg,date:2017-12-07,No smoke,False
+figlib:20170520_FIRE_pi-s-mobo-c/1495300087_-01740.jpg,date:2017-05-20,No smoke,False
+figlib:20190610_FIRE_bh-w-mobo-c/1560198556_+00420.jpg,date:2019-06-10,Small,True
+figlib:20160722_FIRE_mg-s-iqeye/1469224098_-02400.jpg,date:2016-07-22,No smoke,False
+figlib:20180603_FIRE_smer-tcs9-mobo-c/1528059237_+01920.jpg,date:2018-06-03,Very Small,True
+figlib:20200521_FIRE_om-w-mobo-c/1590097901_-01380.jpg,date:2020-05-21,No smoke,False
+figlib:20180813_FIRE_mg-w-mobo-c/1534196080_-01320.jpg,date:2018-08-13,No smoke,False
+figlib:20180603_FIRE_rm-w-mobo-c/1528054926_-02400.jpg,date:2018-06-03,No smoke,False
+figlib:20190716_Riverfire_rm-w-mobo-c/1563296406_-00300.jpg,date:2019-07-16,No smoke,False
+figlib:20190810_SantaFire_rm-w-mobo/1565466366_+00240.jpg,date:2019-08-10,Medium,True
+figlib:20180813_FIRE_bl-n-mobo-c/1534198069_+00840.jpg,date:2018-08-13,Medium,True
+figlib:20170722_FIRE_mg-n-iqeye/1500761660_+00300.jpg,date:2017-07-22,Medium,True
+figlib:20180720_FIRE_syp-w-mobo-c/1532121529_-00060.jpg,date:2018-07-20,No smoke,False
+figlib:20171017_FIRE_smer-tcs3-mobo-c/1508275448_+00120.jpg,date:2017-10-17,Very Small,True
+figlib:20180809_FIRE_bh-s-mobo-c/1533847514_+02074.jpg,date:2018-08-09,Large,True
