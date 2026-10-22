@@ -1,3 +1,7 @@
+# October 22 recovery validation update
+
+The original manifests, predictions, prompts, run configurations, and completion records have now been recovered. See [RUN_ARTIFACTS.md](RUN_ARTIFACTS.md) and [the recovery verification record](../evidence/recovered_artifacts_verification.json). The original validation notes below describe the October 13 package and its then-missing artifacts. Four additional portability tests cover the optional metadata-only evaluator.
+
 # Packaging and validation record
 
 The completed inference experiment ran on Palmetto. Packaging did not rerun GPU
