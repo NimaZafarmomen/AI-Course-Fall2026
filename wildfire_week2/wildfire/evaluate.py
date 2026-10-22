@@ -52,8 +52,12 @@ def summarize(records,model,prompt,bin_name,provisional):
         'coordinate_clipped_rate':mean([int(r['clipped']) for r in records]),'provisional':provisional}
 
 
-def evaluate(manifest,runs,out):
-    rows=read_jsonl(manifest); validate_manifest(rows)
+def evaluate(manifest,runs,out,metadata_only=False):
+    rows=read_jsonl(manifest); validate_manifest(rows,check_files=not metadata_only)
+    if metadata_only:
+        print('Metadata-only evaluation: original image files are not checked; '
+              'scoring uses the frozen annotations and saved parsed predictions. '
+              'Manifest hashes, selected IDs, response completeness and run settings remain checked.')
     summary,per_image,delta=[],[],[]
     configs=[]
     for run in runs:
@@ -115,7 +119,11 @@ def evaluate(manifest,runs,out):
 def main():
     p=argparse.ArgumentParser(description=__doc__); p.add_argument('--manifest',required=True)
     p.add_argument('--runs',nargs='+',required=True); p.add_argument('--out',default='reports/baseline')
-    a=p.parse_args(); evaluate(a.manifest,a.runs,a.out)
+    p.add_argument('--metadata-only',action='store_true',
+                   help='Score saved predictions without requiring original image paths to exist. '
+                        'Preserves manifest hash, selected-ID, response and configuration checks; '
+                        'does not validate image pixels or rerun inference.')
+    a=p.parse_args(); evaluate(a.manifest,a.runs,a.out,metadata_only=a.metadata_only)
 
 
 if __name__=='__main__': main()
