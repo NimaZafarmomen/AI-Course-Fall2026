@@ -1,0 +1,31 @@
+{
+  "policy": "clip_at_most_1px_overflow_v1",
+  "max_allowed_overflow_px": 1.0,
+  "images_checked": 11428,
+  "corrected_images": 1,
+  "corrected_boxes": 1,
+  "rejected_images": 0,
+  "corrections": [
+    {
+      "image_id": "figlib:20180605_FIRE_rm-w-mobo-c/1528232946_+01740.jpg",
+      "width": 2048,
+      "height": 1536,
+      "box_index": 0,
+      "raw_box": [
+        1326.0,
+        583.0,
+        2049.0,
+        928.0
+      ],
+      "corrected_box": [
+        1326.0,
+        583.0,
+        2048.0,
+        928.0
+      ],
+      "max_overflow_px": 1.0
+    }
+  ],
+  "errors": [],
+  "note": "Coordinates remain absolute original-image pixels. No global one-based conversion or rescaling. Source labels are unchanged; corrected in-image geometry determines size bins and IoU."
+}

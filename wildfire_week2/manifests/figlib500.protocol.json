@@ -1,0 +1,26 @@
+{
+  "seed": 42,
+  "n": 500,
+  "positives": 250,
+  "test_event_fraction": 0.3,
+  "val_event_fraction": 0.1,
+  "stratify_size": true,
+  "source_manifest_sha256": "6bd93aec1f1d3f3919060be759a5aa55fecc48375d261d45c7eb26a2c392bae8",
+  "subset_sha256": "f6195b9519721cfc4aca5b11adb5797bd78ada63bb29ab277eab7ebd21c19ef6",
+  "event_map_sha256": "52b9884aa44af46432d18b026af8fbd6996f305e55dea3db980a51d87ddc1c89",
+  "provisional": false,
+  "size_bins": {
+    "No smoke": 250,
+    "Very Small": 50,
+    "Medium": 50,
+    "Very Large": 50,
+    "Small": 50,
+    "Large": 50
+  },
+  "split_events": {
+    "train": 43,
+    "val": 7,
+    "test": 21
+  },
+  "scope": "500-image-style task replication, not the full 6046-image SmokeBench benchmark"
+}
