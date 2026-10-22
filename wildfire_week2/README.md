@@ -6,8 +6,9 @@ It supports the project **What Changed? Temporal-Contrast Vision-Language
 Reasoning for Early Wildfire Smoke Localization**. This experiment is a
 single-image baseline; no temporal model or fine-tuning was run.
 
-Prepared by Nima Zafarmomen, October 13, 2026. The Word report is in `docs/`.
-The private GitHub repository and collaborator invitations remain to be created.
+Original package prepared by Nima Zafarmomen, October 13, 2026; repository documentation updated October 22. The original Word report is in `docs/`; the newer supplied report is at the repository root.
+
+**Recovered run artifacts are now included.** Start with [RUN_ARTIFACTS.md](docs/RUN_ARTIFACTS.md) for the frozen manifest, raw predictions, configuration files, and portable CPU-only evaluation. Collaborator permissions are managed separately in GitHub.
 
 ## Completed results
 
@@ -41,11 +42,13 @@ declared inclusion rule and should not silently replace these completed results.
 |---|---|
 | `wildfire_one_cell.py` | Complete Python launcher with embedded modules; same code supplied for the completed run |
 | `wildfire_one_cell.ipynb` | One-cell notebook equivalent; set project directory before execution |
-| `wildfire/` and `tests/` | Readable copies of the exact bundled modules and 17 CPU tests |
+| `wildfire/` and `tests/` | Readable modules; evaluator adds metadata-only mode, with four additional portability tests |
 | `run_wildfire.sh` | Two-model smoke test, independent 3B/7B jobs, dependent CPU evaluation |
 | `review_wildfire_events.py` | Review page creation and reviewed event-map installation |
 | `run_pyronear_report.sh` | CPU-only archive download/inventory used for PyroNear |
 | `run_wildfire_hardware_check.sh` | Optional hardware diagnostic script, separate from primary results |
+| `manifests/`, `runs/baseline_native/`, `data/prompts/prompts.json` | Recovered original manifests, raw responses, run settings, and prompts |
+| `reports/baseline_native/` | Original recovered report outputs, including metric definitions |
 | `results/baseline_native/` | Original uploaded summary and per-image metric CSVs |
 | `results/pyronear_archive_audit/` | Original full-archive inventories and audit reports |
 | `results/pyronear_core_inventory.json` | Reconciled train/validation/test counts excluding 101 auxiliary images |
@@ -63,7 +66,7 @@ CSV files are inventories, not image data.
 ## Preserve the completed experiment
 
 The completed jobs used source bundle **693683369ce387af**. The embedded source
-and readable module copies are unchanged in this package. The helper scripts
+and embedded launcher are unchanged. On October 22, the readable `wildfire/evaluate.py` gained an opt-in `--metadata-only` flag for saved-result evaluation; its scoring formulas are unchanged. The original evaluator remains in the original ZIP and embedded launcher. The helper scripts
 under `scripts/` were added during packaging and did not generate the model
 predictions. The launcher defaults to an older example project path; always
 pass `--project-dir` or edit `PROJECT_DIR` in the notebook.
@@ -72,26 +75,9 @@ Do not rerun `prepare` or `prepare_figlib` in the completed project: these actio
 regenerate its initial event map. Do not mark unchecked events as reviewed.
 Use the preserved reviewed mapping and frozen manifest for this experiment.
 
-The original frozen manifest (including paths, dimensions, boxes and image hashes),
-raw `predictions.jsonl`, run configurations and environment snapshots were not
-uploaded for packaging. Therefore this archive is not yet a complete byte-for-byte
-archive of the cluster experiment. The 500-ID CSV is an index only, not a substitute
-for the frozen manifest. The reviewed CSV agrees with the event IDs in all 500
-scored images, but it is not an independent certification of physical fire identity.
+The original frozen manifest, raw `predictions.jsonl`, run configurations, completion records, and prompt JSON were recovered from Palmetto on October 22. Their bytes are preserved in this repository. The 500-ID CSV remains a convenient index; the authoritative frozen sample is now `manifests/figlib500.jsonl`.
 
-To collect the remaining artifacts, copy `scripts/export_cluster_artifacts.py`
-into the existing Palmetto project's `scripts/` directory, then run:
-
-```bash
-cd /home/nzafarm/results2/AgenticAI
-.venv/bin/python scripts/export_cluster_artifacts.py --project-dir "$PWD"
-```
-
-This creates a new ZIP with small experiment files. It does not download data,
-run models, change manifests or copy model weights. It lists missing required
-files and exits with code 2 if the export is incomplete. Preserve that ZIP with
-the project; add its metadata and raw responses to your private repository or
-private release after checking their paths. Never commit `.venv`, caches or images.
+See [RUN_ARTIFACTS.md](docs/RUN_ARTIFACTS.md) for exact paths, validation results, and the metadata-only scoring command. The original absolute image paths are intentionally preserved because `run.json` records the original manifest hash. Source dataset images and complete installed-environment snapshots remain outside this package. The export helper remains available for future archival work.
 
 ## Validate the supplied results without a GPU
 
@@ -103,9 +89,7 @@ python scripts/check_report_results.py
 
 This checks all 28 summary rows against the 2,000 per-image rows and confirms
 500 image IDs, 21 event groups, and matching classification scores between the
-two localization rows. It checks metric aggregation, not the original pixels or
-raw model text. Full reevaluation from predictions requires the exported artifacts
-and the original dataset files.
+two localization rows. To score the recovered predictions directly without cluster images, use the `python3 -m wildfire.evaluate --metadata-only` command in [RUN_ARTIFACTS.md](docs/RUN_ARTIFACTS.md). Image pixel verification and new inference still require the original dataset files.
 
 ## Environment and a fresh reproduction
 

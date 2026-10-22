@@ -1,7 +1,10 @@
 # Bulk files remain on cluster storage.
 .venv*/
 .cache/
-data/
+data/*
+!data/prompts/
+data/prompts/*
+!data/prompts/prompts.json
 _wildfire_code/
 __pycache__/
 *.py[cod]
@@ -19,7 +22,19 @@ wildfire-*.out
 wildfire-*.err
 # Completed logs intentionally supplied with this package.
 !evidence/*.out
-runs/
+runs/*
+!runs/baseline_native/
+runs/baseline_native/*
+!runs/baseline_native/3b/
+!runs/baseline_native/7b/
+!runs/baseline_native/smoke_test_3b/
+!runs/baseline_native/smoke_test_7b/
+runs/baseline_native/*/*
+!runs/baseline_native/*/predictions.jsonl
+!runs/baseline_native/*/run.json
+!runs/baseline_native/*/completion.json
+.run.lock
+reports/recomputed/
 exports/
 .env
 .env.*

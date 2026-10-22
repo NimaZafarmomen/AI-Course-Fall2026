@@ -20,19 +20,27 @@
   "baseline_results_source": "User-uploaded completed metric CSVs and Slurm logs",
   "review_map_source": "User upload figlib.event_map.reviewed(2).csv; 145 reviewed rows and 71 groups; agrees with all 500 result IDs.",
   "selected_ids_source": "Derived from per_image_metrics.csv; not a replacement for the original frozen manifest with dimensions, boxes, paths and image hashes.",
-  "prompts_reference_source": "Local verified extraction from SmokeBench v1; actual cluster run.json and prompts.json must be exported for full run provenance.",
+  "prompts_reference_source": "Original data/prompts/prompts.json recovered October 22; byte-identical to reference/prompts_verified_locally.json.",
   "not_in_current_package": [
-    "original frozen figlib500.jsonl and all_splits.jsonl",
-    "original figlib500.protocol.json",
-    "raw baseline predictions.jsonl",
-    "baseline run.json and completion.json",
+    "raw dataset images and model weights",
     "complete installed environment snapshots"
   ],
   "pending_assignment_items": [
     "full original 315-sequence FIgLib inventory/download confirmation",
     "LLaMA-Factory installation confirmation",
-    "private GitHub repository and collaborator invitations"
+    "collaborator invitations/acceptance must be checked in GitHub separately"
   ],
   "pyronear_evaluation_ready": false,
-  "secondary_temperature_zero_run_completed": false
+  "secondary_temperature_zero_run_completed": false,
+  "original_packaging_note": "Fields prepared_date and inference_code_changed_for_packaging describe the October 13 package; see repository_update for later changes.",
+  "repository_update": {
+    "date": "2026-10-22",
+    "source_archive": "wildfire_run_artifacts_20261022_114141.zip",
+    "source_archive_sha256": "b4ffdda02085645e0425e8b893a5a9ac511ee8fbf739371aad58f58bc1137596",
+    "recovered_artifact_count": 26,
+    "recovered_bytes_preserved": true,
+    "readable_evaluator_change": "Optional metadata-only flag bypasses image-file existence checks for saved-prediction scoring; all scoring formulas and other guards retained. Embedded launcher/notebook remain original.",
+    "verification": "evidence/recovered_artifacts_verification.json",
+    "file_locations_and_scope": "docs/RUN_ARTIFACTS.md"
+  }
 }
