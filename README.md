@@ -17,7 +17,7 @@ This project investigates whether comparing a current camera image with an earli
 
 ## Code and reports
 
-The extracted code is in [`wildfire_week2/`](wildfire_week2/). The original ZIP remains available as the supplied package snapshot.
+The extracted code is in [`wildfire_week2/`](wildfire_week2/). **The original frozen manifest, raw predictions, and run configurations were recovered from Palmetto on October 22, 2026 and are now included.** See the [run-artifact guide](wildfire_week2/docs/RUN_ARTIFACTS.md) for exact paths and CPU-only reevaluation. The original ZIP remains available as the supplied package snapshot.
 
 | Resource | Contents |
 | --- | --- |
@@ -26,13 +26,16 @@ The extracted code is in [`wildfire_week2/`](wildfire_week2/). The original ZIP 
 | [One-cell Python launcher](wildfire_week2/wildfire_one_cell.py) · [Notebook](wildfire_week2/wildfire_one_cell.ipynb) | Complete project launcher and notebook equivalent |
 | [Palmetto submission script](wildfire_week2/run_wildfire.sh) | Preliminary checks, independent 3B/7B jobs, and dependent CPU evaluation |
 | [Summary results](wildfire_week2/results/baseline_native/results_by_size.csv) · [Per-image results](wildfire_week2/results/baseline_native/per_image_metrics.csv) | Overall and smoke-size metrics |
+| [Frozen 500-image manifest](wildfire_week2/manifests/figlib500.jsonl) | Original image paths, dimensions, annotations, split assignments, and image hashes |
+| [3B raw predictions](wildfire_week2/runs/baseline_native/3b/predictions.jsonl) · [7B raw predictions](wildfire_week2/runs/baseline_native/7b/predictions.jsonl) | 1,500 original responses per model; accompanying run and completion JSON files |
+| [Run-artifact guide](wildfire_week2/docs/RUN_ARTIFACTS.md) · [verification record](wildfire_week2/evidence/recovered_artifacts_verification.json) | File locations, portability instructions, provenance, and validation scope |
 | [Reviewed event map](wildfire_week2/reviewed_inputs/figlib.event_map.reviewed.csv) | Reviewed sequence grouping used to separate events across splits |
 | [Run logs and checks](wildfire_week2/evidence/) | Completed model logs and result verification |
 | [PyroNear audit](wildfire_week2/results/pyronear_archive_audit/) | Inventories, timing information, and annotation issues |
-| [Original setup guide](wildfire_week2/README.md) | Detailed environment and execution instructions |
+| [Setup guide](wildfire_week2/README.md) | Detailed environment and execution instructions |
 | [Original code ZIP](Wildfire_Week2_Code_Nima_Zafarmomen.zip) | Unmodified supplied package |
 
-The top-level Word document is the current supplied report. The older October 13 report in `wildfire_week2/docs/` is retained for provenance. Source code and recorded results are preserved from the supplied package, including its original README, checksums, and provenance. The 30.8 MB PyroNear image inventory is stored as `wildfire_week2/results/pyronear_archive_audit/images.csv.gz` to meet GitHub’s browser upload limit; decompression restores the original CSV byte-for-byte. Their repository-creation statements are historical; this top-level README describes the current organization.
+The top-level Word document is the current supplied report. The older October 13 report in `wildfire_week2/docs/` is retained for provenance. The original code ZIP, embedded launcher, notebook, and recorded result tables are preserved. The readable evaluator now adds an explicit `--metadata-only` option; scoring formulas are unchanged. Documentation, provenance, ignore rules, and current checksums have been updated. The original package checksum list is retained in `wildfire_week2/docs/ORIGINAL_PACKAGE_SHA256SUMS.txt` for use with the original ZIP. The 30.8 MB PyroNear image inventory is stored as `wildfire_week2/results/pyronear_archive_audit/images.csv.gz` to meet GitHub’s browser upload limit; decompression restores the original CSV byte-for-byte. The original report and ZIP describe the earlier packaging state; this README and the run-artifact guide describe the current repository.
 
 ## Methodology
 
@@ -163,13 +166,19 @@ python wildfire_week2/scripts/check_report_results.py
 
 The checker reconciles **28 summary rows with 2,000 per-image rows**, confirms 500 distinct images and 21 held-out groups, and verifies the shared classification results. This validates aggregation, not the original pixels or generated text.
 
-Restore the compressed inventory, then verify the original package checksums (decompression keeps the `.gz` copy):
+Recompute scores directly from the recovered frozen manifest and saved prediction records (Python standard library only; no GPU, image downloads, or model weights):
 
 ```bash
 cd wildfire_week2
-gzip -dk results/pyronear_archive_audit/images.csv.gz
-sha256sum -c SHA256SUMS.txt
+python3 -m wildfire.evaluate --metadata-only \
+  --manifest manifests/figlib500.jsonl \
+  --runs runs/baseline_native/3b runs/baseline_native/7b \
+  --out reports/recomputed
 ```
+
+The October 22 audit reparsed all 3,000 raw responses and reproduced the 2,000 per-image rows byte-for-byte. Aggregate differences were below `1e-16` due to floating-point final digits. Original CSVs are retained. This verifies the saved experiment records, not source image pixels or a fresh model generation. The metadata-only flag skips image-file existence checks while retaining manifest, ID, completeness, and configuration checks.
+
+From `wildfire_week2/`, verify the current files with `sha256sum -c SHA256SUMS.txt` (macOS: `shasum -a 256 -c SHA256SUMS.txt`). The checksum list covers the compressed PyroNear inventory as stored; use `gzip -dk results/pyronear_archive_audit/images.csv.gz` only if you need its decompressed CSV.
 
 For setup and fresh runs, follow the [detailed setup guide](wildfire_week2/README.md#environment-and-a-fresh-reproduction). After setup, event review, freezing, and model download, submit the full Palmetto dependency chain from the prepared project directory:
 
@@ -187,13 +196,13 @@ This is a 500-image task replication, not a numerical reproduction of the full S
 
 Planned next steps:
 
-1. Export the original prediction JSONL files, run configurations, environment snapshots, and **frozen 500-image manifest** from Palmetto using the [export helper](wildfire_week2/scripts/export_cluster_artifacts.py). The result-derived image-ID CSV is not an equivalent replacement.
+1. Add the complete installed-environment snapshots from Palmetto. The frozen manifest, predictions, prompts, run configurations, and completion records have been recovered and verified; the environment information inside `run.json` is not a full package snapshot.
 2. Confirm the full 315-sequence FIgLib inventory and review new sequences without moving existing test groups between splits.
 3. Compare current-frame input with an earlier reference frame while keeping the evaluation sample fixed. Assess detection, localization, false alarms, and visible-plume-relative timing.
 4. Quantify uncertainty and generation variability, then evaluate independent PyroNear data after resolving overlap and annotation issues.
 5. Verify the separate LLaMA-Factory environment before fine-tuning. No fine-tuning result is included in this baseline.
 
-Raw images, model weights, and environments are not included. The missing original run artifacts remain on Palmetto, as documented in the report. Adding team names here records project roles; it does not grant repository access.
+Raw dataset images, model weights, and complete environment snapshots are not included. The recovered manifest retains original Palmetto image paths for provenance; teammates can use the metadata-only evaluation above without those paths existing. See the run-artifact guide before running new inference on another machine. Adding team names here records project roles; it does not grant repository access.
 
 ## Background references
 
