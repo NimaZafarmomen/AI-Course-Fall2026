@@ -1,0 +1,10 @@
+{
+  "source": "https://arxiv.org/pdf/2512.11215v1",
+  "pdf_sha256": "6892f77aa869074cb5e27eed0f15ae69158c0a48bd882b5153c24187945abda7",
+  "page": 5,
+  "normalization": "Line wrapping, line-break hyphens, PDF word spacing, plain-text subscripts only",
+  "classification": "Please look at this image. Detect if the image contains smoke. If you can find any smoke, return True. Otherwise, return False. Do not return any other words.",
+  "smokebench": "Detect all smoke and output bounding boxes in the format [[x1, y1, x2, y2], [x1, y1, x2, y2]]. If you cannot find any smoke, return an empty list [] without other words. Do not return dictionaries.",
+  "native": "Locate every visible smoke plume. Return only a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\". Use absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no visible smoke, return [].",
+  "native_note": "Project prompt using Qwen2.5-VL's documented schema; not an official smoke-specific prompt."
+}
