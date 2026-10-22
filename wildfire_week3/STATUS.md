@@ -75,6 +75,27 @@ Overall mIoU on the 250 positives, best temporal variant per model versus the ma
 - Temporal prompts are our own wording (`prompts/temporal_prompts.json`); the box instruction is the unchanged Week 2 prompt. Different wording could change the outcome, so this tests these prompts and not temporal context in general.
 - Single run per cell at temperature 0; differences of a few mIoU points are within what prompt wording can change.
 
+## Part 3: change-first prompt, controls, Step A / Step B
+
+The Part 2 results above use the Week 2 box prompts. This part is the change-first experiment (describe what changed, smoke vs confuser, end with `bbox_2d` JSON or `[]`).
+
+Done:
+- Change-first prompt in `prompts/temporal_prompts.json`, parser `parse_change_first` in `temporal/parse.py`, 512-token limit, invalid replies and token-limit hits tracked. Run with `infer_temporal.py --style change_first`.
+- Controls: `single_frame` (same change-first prompt, NOW only) and `same_twice` (NOW given as both BEFORE and NOW in the two-image format).
+- Step A (k = 3, both models, all five conditions: two_image, side_by_side, overlay, same_twice, single_frame): run and scored. Results: `outputs/eval_change_first_stepA/` (`change_first_summary.md`, `results_change_first.csv`, `deltas_change_first.csv`).
+- Scoring (`scripts/score_change_first.py`): recall, localization hit rate (IoU >= 0.1 or box centre in a ground-truth box), mIoU, false alarms on negatives, invalid rate, breakdowns by SmokeBench size bin and by minutes since visible plume (0-5, 5-10, 10-20, 20+), 95% CIs by event-group bootstrap, paired deltas against the controls.
+- Step B runs finished (prediction counts match the loader counts for each k): 7B `two_image` and 3B `side_by_side` at k = 1, 3, 5, 10, in `runs/change_first/`.
+
+Step A, overall (all images; see the summary file for CIs and breakdowns):
+- 7B: `single_frame` has the best mIoU (10.1) with 0 false alarms. `two_image` has the best recall (75.6) and hit rate (43.2) but 44.5% false alarms. `same_twice` is close to `two_image` on hit rate and mIoU, so the gain may come from the two-image format and not from real change.
+- 3B: returns no boxes at all in `overlay`, `same_twice` and `two_image` (0.0 on every metric). `side_by_side` has 28% recall but 38.9% false alarms.
+
+To do:
+- Score the Step B runs. They are in `runs/change_first/` but no scored output exists yet (only `eval_change_first_stepA/`). Run `envs/vlm/bin/python -I scripts/score_change_first.py runs/change_first outputs/eval_change_first_stepB` (check the usage line at the top of the script; the Step A output dir was made from the same runs folder).
+- Decide and document which format counts as "best" per model for the k sweep. Step B was run for 7B `two_image` and 3B `side_by_side`.
+- Check why 3B returns no boxes in three conditions (look at the raw replies in `runs/change_first/3b_*`).
+- Write up Step A and Step B, including the single-frame and same-frame-twice comparisons.
+
 ## How to run things
 
 - Use `/scratch/mengelh/Wildfire VLM/envs/vlm/bin/python`. Run GPU work through `sbatch` (the interactive node has no C compiler for Triton, and compute-node `/tmp` is not shared, so write outputs under scratch).
@@ -88,4 +109,5 @@ Overall mIoU on the 250 positives, best temporal variant per model versus the ma
 ## Open
 
 - Date-based event groups for the 170 new sequences have not been human-reviewed.
+- See "To do" in Part 3 for the change-first work.
 - Next experiments: tune the overlay and prompt wording, test a lower-resolution setting, and compare against fine-tuning (Week 5).
