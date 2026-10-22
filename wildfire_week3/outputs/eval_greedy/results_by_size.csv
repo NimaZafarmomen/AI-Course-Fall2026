@@ -1,0 +1,29 @@
+model,prompt,bin,n,n_smoke,n_bbox_scored,classification_accuracy,classification_strict_accuracy,classification_strict_invalid_rate,classification_period_recovered_rate,bbox_presence_accuracy,miou_positive,miou_positive_strict_schema,negative_false_positive_rate_valid_outputs,classification_invalid_rate,bbox_parse_invalid_rate,bbox_schema_noncompliant_rate,coordinate_clipped_rate,provisional
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-3B-Instruct,smokebench,Overall,500,250,250,0.774,0.774,0.0,0.0,0.618,0.07837262891057561,0.07837262891057561,0.008,0.0,0.01,0.01,0.0,False
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-3B-Instruct,smokebench,Very Small,50,50,50,0.44,0.44,0.0,0.0,0.02,0.005361597240487896,0.005361597240487896,,0.0,0.0,0.0,0.0,False
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-3B-Instruct,smokebench,Small,50,50,50,0.6,0.6,0.0,0.0,0.1,0.009278683307977138,0.009278683307977138,,0.0,0.02,0.02,0.0,False
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-3B-Instruct,smokebench,Medium,50,50,50,0.7,0.7,0.0,0.0,0.28,0.09383855633996836,0.09383855633996836,,0.0,0.0,0.0,0.0,False
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-3B-Instruct,smokebench,Large,50,50,50,0.74,0.74,0.0,0.0,0.24,0.11316300637094216,0.11316300637094216,,0.0,0.06,0.06,0.0,False
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-3B-Instruct,smokebench,Very Large,50,50,50,0.92,0.92,0.0,0.0,0.58,0.1702213012935025,0.1702213012935025,,0.0,0.02,0.02,0.0,False
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-3B-Instruct,smokebench,No smoke,250,0,0,0.868,0.868,0.0,0.0,0.992,,,0.008,0.0,0.0,0.0,0.0,False
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-3B-Instruct,native,Overall,500,250,250,0.774,0.774,0.0,0.0,0.784,0.14055721131580487,0.14055721131580487,0.064,0.0,0.0,0.0,0.004,False
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-3B-Instruct,native,Very Small,50,50,50,0.44,0.44,0.0,0.0,0.26,0.019793886137697142,0.019793886137697142,,0.0,0.0,0.0,0.0,False
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-3B-Instruct,native,Small,50,50,50,0.6,0.6,0.0,0.0,0.58,0.07385951209225952,0.07385951209225952,,0.0,0.0,0.0,0.0,False
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-3B-Instruct,native,Medium,50,50,50,0.7,0.7,0.0,0.0,0.68,0.1975017328434405,0.1975017328434405,,0.0,0.0,0.0,0.02,False
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-3B-Instruct,native,Large,50,50,50,0.74,0.74,0.0,0.0,0.72,0.209831084775368,0.209831084775368,,0.0,0.0,0.0,0.0,False
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-3B-Instruct,native,Very Large,50,50,50,0.92,0.92,0.0,0.0,0.92,0.20179984073025917,0.20179984073025917,,0.0,0.0,0.0,0.02,False
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-3B-Instruct,native,No smoke,250,0,0,0.868,0.868,0.0,0.0,0.936,,,0.064,0.0,0.0,0.0,0.0,False
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-7B-Instruct,smokebench,Overall,500,250,250,0.75,0.75,0.0,0.0,0.802,0.14546992056084845,0.14546992056084845,0.012,0.0,0.0,0.0,0.004,False
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-7B-Instruct,smokebench,Very Small,50,50,50,0.18,0.18,0.0,0.0,0.34,0.07470114673962441,0.07470114673962441,,0.0,0.0,0.0,0.0,False
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-7B-Instruct,smokebench,Small,50,50,50,0.48,0.48,0.0,0.0,0.52,0.12492881000069295,0.12492881000069295,,0.0,0.0,0.0,0.0,False
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-7B-Instruct,smokebench,Medium,50,50,50,0.6,0.6,0.0,0.0,0.64,0.16786624282825163,0.16786624282825163,,0.0,0.0,0.0,0.02,False
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-7B-Instruct,smokebench,Large,50,50,50,0.54,0.54,0.0,0.0,0.72,0.20326425994298972,0.20326425994298972,,0.0,0.0,0.0,0.02,False
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-7B-Instruct,smokebench,Very Large,50,50,50,0.7,0.7,0.0,0.0,0.86,0.15658914329268359,0.15658914329268359,,0.0,0.0,0.0,0.0,False
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-7B-Instruct,smokebench,No smoke,250,0,0,1.0,1.0,0.0,0.0,0.988,,,0.012,0.0,0.0,0.0,0.0,False
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-7B-Instruct,native,Overall,500,250,250,0.75,0.75,0.0,0.0,0.796,0.13945025122506,0.13945025122506,0.008,0.0,0.0,0.0,0.002,False
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-7B-Instruct,native,Very Small,50,50,50,0.18,0.18,0.0,0.0,0.32,0.061656000582357776,0.061656000582357776,,0.0,0.0,0.0,0.02,False
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-7B-Instruct,native,Small,50,50,50,0.48,0.48,0.0,0.0,0.56,0.15546337884986336,0.15546337884986336,,0.0,0.0,0.0,0.0,False
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-7B-Instruct,native,Medium,50,50,50,0.6,0.6,0.0,0.0,0.66,0.1605767017596086,0.1605767017596086,,0.0,0.0,0.0,0.0,False
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-7B-Instruct,native,Large,50,50,50,0.54,0.54,0.0,0.0,0.64,0.1949379173571754,0.1949379173571754,,0.0,0.0,0.0,0.0,False
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-7B-Instruct,native,Very Large,50,50,50,0.7,0.7,0.0,0.0,0.82,0.12461725757629483,0.12461725757629483,,0.0,0.0,0.0,0.0,False
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-7B-Instruct,native,No smoke,250,0,0,1.0,1.0,0.0,0.0,0.992,,,0.008,0.0,0.0,0.0,0.0,False

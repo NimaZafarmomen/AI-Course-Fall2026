@@ -1,0 +1,9 @@
+model,prompt,subset,n,n_pos_scored,n_neg,miou_positive,classification_accuracy,box_presence_accuracy,false_positive_rate_negatives
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-3B-Instruct,native,all,500,250,250,0.14055721131580487,0.774,0.784,0.064
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-3B-Instruct,native,wildfire_only,465,232,233,0.1475665232411743,0.7806451612903226,0.789247311827957,0.060085836909871244
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-3B-Instruct,smokebench,all,500,250,250,0.07837262891057561,0.774,0.618,0.008
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-3B-Instruct,smokebench,wildfire_only,465,232,233,0.08220387394024256,0.7806451612903226,0.6150537634408603,0.008583690987124463
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-7B-Instruct,native,all,500,250,250,0.13945025122506,0.75,0.796,0.008
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-7B-Instruct,native,wildfire_only,465,232,233,0.14777419585498197,0.7526881720430108,0.7978494623655914,0.008583690987124463
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-7B-Instruct,smokebench,all,500,250,250,0.14546992056084845,0.75,0.802,0.012
+/scratch/mengelh/Wildfire VLM/models/Qwen2.5-VL-7B-Instruct,smokebench,wildfire_only,465,232,233,0.15401137139272536,0.7526881720430108,0.8043010752688172,0.012875536480686695

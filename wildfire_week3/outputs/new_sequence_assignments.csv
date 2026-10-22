@@ -1,0 +1,171 @@
+sequence_id,event_id,split,note
+20160718_FIRE_lp-n-iqeye,date:2016-07-18,train,joined existing group (same date)
+20170708_Whittier_syp-n-mobo-m,date:2017-07-08,train,joined existing group (same date)
+20170722_FIRE_so-s-mobo-c,date:2017-07-22,test,joined existing group (same date)
+20171016_FIRE_sdsc-e-mobo-c,date:2017-10-17,test,within 1 day of test group date:2017-10-17; same fire possible -> test
+20180603_FIRE_sm-n-mobo-c,date:2018-06-03,test,joined existing group (same date)
+20180614_FIRE_hp-s-mobo-c,date:2018-06-14,train,joined existing group (same date)
+20180706_FIRE_sm-e-mobo-c,date:2018-07-06,train,joined existing group (same date)
+20180718_FIRE_syp-w-mobo-c,date:2018-07-18,train,same-date proposal; review required
+20180720_Cinnamon_wc-e-mobo-c,date:2018-07-20,test,joined existing group (same date)
+20180728_FIRE_rm-w-mobo-c,date:2018-07-28,train,joined existing group (same date)
+20180806_FIRE_mg-s-mobo-c,date:2018-08-06,train,same-date proposal; review required
+20180806_Holy_sp-s-mobo-m,date:2018-08-06,train,same-date proposal; review required
+20180809_FIRE_bl-e-mobo-c,date:2018-08-09,test,joined existing group (same date)
+20180809_FIRE_mg-w-mobo-c,date:2018-08-09,test,joined existing group (same date)
+20180813_FIRE_bh-s-mobo-c,date:2018-08-13,test,joined existing group (same date)
+20180910_FIRE_smer-tcs8-mobo-c,date:2018-09-10,train,same-date proposal; review required
+20190610_Pauma_bh-w-mobo-c,date:2019-06-10,test,joined existing group (same date)
+20190610_Pauma_bh-w-mobo-m,date:2019-06-10,test,joined existing group (same date)
+20190712_CottonwoodFire_lp-s-mobo-c,date:2019-07-12,train,joined existing group (same date)
+20190714_PinosSouth_pi-s-mobo-c,date:2019-07-14,train,same-date proposal; review required
+20190715_MLOSouth2_lo-s-mobo-c,date:2019-07-16,test,within 1 day of test group date:2019-07-16; same fire possible -> test
+20190715_MLOSouth3_lo-s-mobo-c,date:2019-07-16,test,within 1 day of test group date:2019-07-16; same fire possible -> test
+20190716_FIRE_bl-s-mobo-c,date:2019-07-16,test,joined existing group (same date)
+20190716_FIRE_mg-n-mobo-c,date:2019-07-16,test,joined existing group (same date)
+20190801_Caliente_om-w-mobo,date:2019-08-01,train,same-date proposal; review required
+20190803_OtaySouth_om-s-mobo,date:2019-08-03,train,joined existing group (same date)
+20190809_PinosSouth_pi-s-mobo,date:2019-08-10,test,within 1 day of test group date:2019-08-10; same fire possible -> test
+20190813_FIRE_69bravo-e-mobo-c,date:2019-08-13,train,joined existing group (same date)
+20190814_Border_lp-s-mobo,date:2019-08-14,train,same-date proposal; review required
+20190814_FIRE-pi-s-mobo-c,date:2019-08-14,train,same-date proposal; review required
+20190814_FIRE_om-e-mobo-c,date:2019-08-14,train,same-date proposal; review required
+20190825_FIRE_sm-w-mobo-c,date:2019-08-25,train,joined existing group (same date)
+20190826_FIRE_rm-w-mobo-c,date:2019-08-26,train,joined existing group (same date)
+20190826_FIRE_smer-tcs9-mobo-c,date:2019-08-26,train,joined existing group (same date)
+20190827_FIRE_so-w-mobo-c,date:2019-08-27,train,same-date proposal; review required
+20190829_FIRE_bl-n-mobo-c,date:2019-08-29,test,same-date proposal; review required
+20190829_FIRE_pi-e-mobo-c,date:2019-08-29,test,same-date proposal; review required
+20190829_FIRE_rm-w-mobo-c,date:2019-08-29,test,same-date proposal; review required
+20190829_FIRE_smer-tcs8-mobo-c,date:2019-08-29,test,same-date proposal; review required
+20190913_FIRE_lp-n-mobo-c,date:2019-09-13,train,same-date proposal; review required
+20190915_FIRE_rm-n-mobo-c,date:2019-09-15,test,same-date proposal; review required
+20190922_FIRE_ml-w-mobo-c,date:2019-09-22,train,same-date proposal; review required
+20190924_FIRE_bl-s-mobo-c,date:2019-09-24,val,same-date proposal; review required
+20190924_FIRE_hp-s-mobo-c,date:2019-09-24,val,same-date proposal; review required
+20190924_FIRE_lo-w-mobo-c,date:2019-09-24,val,same-date proposal; review required
+20190924_FIRE_lp-n-mobo-c,date:2019-09-24,val,same-date proposal; review required
+20190924_FIRE_ml-w-mobo-c,date:2019-09-24,val,same-date proposal; review required
+20190924_FIRE_pi-w-mobo-c,date:2019-09-24,val,same-date proposal; review required
+20190924_FIRE_sm-n-mobo-c,date:2019-09-24,val,same-date proposal; review required
+20190924_FIRE_wc-e-mobo-c,date:2019-09-24,val,same-date proposal; review required
+20190924_FIRE_wc-s-mobo-c,date:2019-09-24,val,same-date proposal; review required
+20190925_FIRE_wc-e-mobo-c,date:2019-09-25,train,same-date proposal; review required
+20190925_FIRE_wc-s-mobo-c,date:2019-09-25,train,same-date proposal; review required
+20190930_FIRE_om-s-mobo-c,date:2019-09-30,train,same-date proposal; review required
+20191001_FIRE_bh-w-mobo-c,date:2019-10-01,train,same-date proposal; review required
+20191001_FIRE_lp-s-mobo-c,date:2019-10-01,train,same-date proposal; review required
+20191001_FIRE_om-e-mobo-c,date:2019-10-01,train,same-date proposal; review required
+20191001_FIRE_om-s-mobo-c,date:2019-10-01,train,same-date proposal; review required
+20191001_FIRE_rm-w-mobo-c,date:2019-10-01,train,same-date proposal; review required
+20191001_FIRE_smer-tcs9-mobo-c,date:2019-10-01,train,same-date proposal; review required
+20191003_FIRE_om-s-mobo-c,date:2019-10-03,train,joined existing group (same date)
+20191003_FIRE_rm-w-mobo-c,date:2019-10-03,train,joined existing group (same date)
+20191005_FIRE_bm-e-mobo-c,date:2019-10-05,train,same-date proposal; review required
+20191005_FIRE_hp-s-mobo-c,date:2019-10-05,train,same-date proposal; review required
+20191005_FIRE_vo-n-mobo-c,date:2019-10-05,train,same-date proposal; review required
+20191005_FIRE_wc-e-mobo-c,date:2019-10-05,train,same-date proposal; review required
+20191005_FIRE_wc-n-mobo-c,date:2019-10-05,train,same-date proposal; review required
+20191006_FIRE_lo-s-mobo-c,date:2019-10-06,train,joined existing group (same date)
+20191006_FIRE_lp-s-mobo-c,date:2019-10-06,train,joined existing group (same date)
+20191006_FIRE_ml-w-mobo-c,date:2019-10-06,train,joined existing group (same date)
+20191006_FIRE_om-n-mobo-c,date:2019-10-06,train,joined existing group (same date)
+20191006_FIRE_om-s-mobo-c,date:2019-10-06,train,joined existing group (same date)
+20191006_FIRE_pi-s-mobo-c,date:2019-10-06,train,joined existing group (same date)
+20191007_FIRE_lp-s-mobo-c,date:2019-10-07,test,same-date proposal; review required
+20191007_FIRE_om-s-mobo-c,date:2019-10-07,test,same-date proposal; review required
+20191007_FIRE_sm-s-mobo-c,date:2019-10-07,test,same-date proposal; review required
+20191030_CopperCanyon_om-s-mobo-c,date:2019-10-30,train,same-date proposal; review required
+20191030_CopperCanyon_om-s-mobo-m,date:2019-10-30,train,same-date proposal; review required
+20200202_FIRE_hp-w-mobo-c,date:2020-02-02,test,same-date proposal; review required
+20200206_FIRE_ml-s-mobo-c,date:2020-02-06,val,same-date proposal; review required
+20200226_FIRE_rm-e-mobo-c,date:2020-02-26,test,same-date proposal; review required
+20200304_FIRE_rm-w-mobo-c,date:2020-03-04,train,same-date proposal; review required
+20200306_FIRE_ml-s-mobo-c,date:2020-03-06,val,same-date proposal; review required
+20200306_FIRE_mlo-n-mobo-c,date:2020-03-06,val,same-date proposal; review required
+20200306_FIRE_pi-n-mobo-c,date:2020-03-06,val,same-date proposal; review required
+20200529_StructFire_wc-e-mobo-c,date:2020-05-29,test,same-date proposal; review required
+20200601_WILDLAND-DRILLS_om-e-mobo-c,date:2020-06-01,train,joined existing group (same date)
+20200608_FIRE_rm-w-mobo-c,date:2020-06-08,train,same-date proposal; review required
+20200611_skyline_lp-n-mobo-c,date:2020-06-11,test,same-date proposal; review required
+20200614_DrumCanyon_syp-w-mobo-c,date:2020-06-14,train,same-date proposal; review required
+20200615_Rainbow_rm-e-mobo-c,date:2020-06-15,train,same-date proposal; review required
+20200618_FIRE_om-w-mobo-c,date:2020-06-18,train,same-date proposal; review required
+20200705_FIRE_bm-w-mobo-c,date:2020-07-05,test,same-date proposal; review required
+20200705_FIRE_wc-n-mobo-c,date:2020-07-05,test,same-date proposal; review required
+20200709_Tripp_hp-n-mobo-c,date:2020-07-09,test,same-date proposal; review required
+20200712_USSBonhommeRichard_sm-w-mobo-c,date:2020-07-12,test,same-date proposal; review required
+20200727_Border11Fire_lp-s-mobo-c,date:2020-07-27,train,same-date proposal; review required
+20200727_Border11Fire_lp-s-mobo-m,date:2020-07-27,train,same-date proposal; review required
+20200727_Border11Fire_om-e-mobo-c,date:2020-07-27,train,same-date proposal; review required
+20200727_Border11Fire_om-e-mobo-m,date:2020-07-27,train,same-date proposal; review required
+20200806_BorderFire_lp-s-mobo-c,date:2020-08-06,test,same-date proposal; review required
+20200806_BorderFire_om-e-mobo-c,date:2020-08-06,test,same-date proposal; review required
+20200806_SpringsFire_lp-w-mobo-c,date:2020-08-06,test,same-date proposal; review required
+20200806_SpringsFire_lp-w-mobo-m,date:2020-08-06,test,same-date proposal; review required
+20200806_SpringsFire_om-n-mobo-c,date:2020-08-06,test,same-date proposal; review required
+20200806_SpringsFire_om-n-mobo-m,date:2020-08-06,test,same-date proposal; review required
+20200806_SpringsFire_sm-e-mobo-c,date:2020-08-06,test,same-date proposal; review required
+20200806_SpringsFire_sm-e-mobo-m,date:2020-08-06,test,same-date proposal; review required
+20200807_AppleFire-backfire-operation_hp-n-mobo-c,date:2020-08-07,train,same-date proposal; review required
+20200808_OliveFire_wc-e-mobo-c,date:2020-08-08,train,same-date proposal; review required
+20200812_LakeFire_dwpgm-n-mobo-c,date:2020-08-12,train,same-date proposal; review required
+20200813_Ranch2Fire_marconi-n-mobo-c,date:2020-08-13,train,same-date proposal; review required
+20200813_Ranch2Fire_sjh-n-mobo-c,date:2020-08-13,train,same-date proposal; review required
+20200813_Ranch2Fire_wilson-e-mobo-c,date:2020-08-13,train,same-date proposal; review required
+20200813_SkylineFire_sp-n-mobo-c,date:2020-08-13,train,same-date proposal; review required
+20200813_VictoriaFire_lp-n-mobo-c,date:2020-08-13,train,same-date proposal; review required
+20200822_BrattonFire_lp-e-mobo-c,date:2020-08-22,train,same-date proposal; review required
+20200822_BrattonFire_lp-s-mobo-c,date:2020-08-22,train,same-date proposal; review required
+20200822_SloaneFire_lp-n-mobo-c,date:2020-08-22,train,same-date proposal; review required
+20200822_SloaneFire_lp-w-mobo-c,date:2020-08-22,train,same-date proposal; review required
+20200823_OakFire_pi-e-mobo-c,date:2020-08-23,val,same-date proposal; review required
+20200828_BorderFire_om-w-mobo-c,date:2020-08-28,train,same-date proposal; review required
+20200828_BorderFire_sm-s-mobo-c,date:2020-08-28,train,same-date proposal; review required
+20200829_inside-Mexico_cp-s-mobo-c,date:2020-08-29,train,same-date proposal; review required
+20200829_inside-Mexico_mlo-s-mobo-c,date:2020-08-29,train,same-date proposal; review required
+20200829_inside-Mexico_om-e-mobo-c,date:2020-08-29,train,same-date proposal; review required
+20200829_inside-Mexico_pi-s-mobo-c,date:2020-08-29,train,same-date proposal; review required
+20200831_FIRE_wc-n-mobo-c,date:2020-08-31,val,same-date proposal; review required
+20200905_ValleyFire_lp-n-mobo-c,date:2020-09-05,train,same-date proposal; review required
+20200905_ValleyFire_pi-w-mobo-c,date:2020-09-05,train,same-date proposal; review required
+20200905_ValleyFire_sm-e-mobo-c,date:2020-09-05,train,same-date proposal; review required
+20200911_FIRE_lp-e-mobo-c,date:2020-09-11,test,same-date proposal; review required
+20200911_FIRE_mlo-s-mobo-c,date:2020-09-11,test,same-date proposal; review required
+20200911_FIRE_pi-s-mobo-c,date:2020-09-11,test,same-date proposal; review required
+20200930_BoundaryFire_wc-e-mobo-c,date:2020-09-30,test,same-date proposal; review required
+20200930_DeLuzFire_rm-w-mobo-c,date:2020-09-30,test,same-date proposal; review required
+20200930_inMexico_lp-s-mobo-c,date:2020-09-30,test,same-date proposal; review required
+20200930_inMexico_om-e-mobo-c,date:2020-09-30,test,same-date proposal; review required
+20201003_structurefire_bh-w-mobo-c,date:2020-10-03,test,same-date proposal; review required
+20201003_structurefire_bm-w-mobo-c,date:2020-10-03,test,same-date proposal; review required
+20201013_FIRE_cp-s-mobo-c,date:2020-10-13,train,same-date proposal; review required
+20201105_Roundfire_lp-s-mobo-c,date:2020-11-05,test,same-date proposal; review required
+20201105_Roundfire_om-e-mobo-c,date:2020-11-05,test,same-date proposal; review required
+20201105_Roundfire_pi-s-mobo-c,date:2020-11-05,test,same-date proposal; review required
+20201127_Hawkfire_pi-w-mobo-c,date:2020-11-27,test,same-date proposal; review required
+20201202_BondFire-nightime_sp-w-mobo-c,date:2020-12-02,train,same-date proposal; review required
+20201202_WillowFire-nightime-near-CDF-HQ_lp-w-mobo-c,date:2020-12-02,train,same-date proposal; review required
+20201202_WillowFire-nightime-near-CDF-HQ_om-n-mobo-c,date:2020-12-02,train,same-date proposal; review required
+20201202_WillowFire-nightime-near-CDF-HQ_sm-n-mobo-c,date:2020-12-02,train,same-date proposal; review required
+20201205_typical-range-fire_sclm-e-mobo-c,date:2020-12-05,val,same-date proposal; review required
+20201206_JEEP-ON-FIRE_om-w-mobo-c,date:2020-12-06,train,same-date proposal; review required
+20201207_La_bh-s-mobo-c,date:2020-12-07,test,same-date proposal; review required
+20201208_FIRE_om-s-mobo-c,date:2020-12-08,train,same-date proposal; review required
+20201216_ChaparralFire_lp-w-mobo-c,date:2020-12-16,train,same-date proposal; review required
+20201216_ChaparralFire_om-n-mobo-c,date:2020-12-16,train,same-date proposal; review required
+20201216_ChaparralFire_pi-w-mobo-c,date:2020-12-16,train,same-date proposal; review required
+20201216_ChaparralFire_sm-n-mobo-c,date:2020-12-16,train,same-date proposal; review required
+20201223_Creekfire_bh-w-mobo-c,date:2020-12-23,train,same-date proposal; review required
+20210107_Miguelfire_om-w-mobo-c,date:2021-01-07,test,same-date proposal; review required
+20210110_Borderfire_lp-s-mobo-c,date:2021-01-10,train,same-date proposal; review required
+20210113_Borderfire_mlo-s-mobo-c,date:2021-01-13,train,same-date proposal; review required
+20210113_Borderfire_pi-s-mobo-c,date:2021-01-13,train,same-date proposal; review required
+20210115_Bonitafire_tp-w-mobo-c,date:2021-01-15,test,same-date proposal; review required
+20210204_FIRE_tp-s-mobo-c,date:2021-02-04,train,same-date proposal; review required
+20210209_FIRE_hp-e-mobo-c,date:2021-02-09,test,same-date proposal; review required
+20210209_FIRE_tp-w-mobo-c,date:2021-02-09,test,same-date proposal; review required
+20210302_FIRE_lp-e-mobo-c,date:2021-03-02,train,same-date proposal; review required
+20210302_FIRE_lp-e-mobo-m,date:2021-03-02,train,same-date proposal; review required
+20210319_FIRE_om-n-mobo-c,date:2021-03-19,val,same-date proposal; review required
+20210711_FIRE_wc-e-mobo-c,date:2021-07-11,train,same-date proposal; review required

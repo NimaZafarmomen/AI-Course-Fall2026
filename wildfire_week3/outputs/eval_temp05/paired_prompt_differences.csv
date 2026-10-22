@@ -1,0 +1,13 @@
+model,bin,n,native_minus_smokebench_miou
+Qwen/Qwen2.5-VL-3B-Instruct,Overall,250,0.07405607342082025
+Qwen/Qwen2.5-VL-3B-Instruct,Very Small,50,0.018876883015844472
+Qwen/Qwen2.5-VL-3B-Instruct,Small,50,0.06316313945154584
+Qwen/Qwen2.5-VL-3B-Instruct,Medium,50,0.10237060276749554
+Qwen/Qwen2.5-VL-3B-Instruct,Large,50,0.14952013398183936
+Qwen/Qwen2.5-VL-3B-Instruct,Very Large,50,0.0363496078873761
+Qwen/Qwen2.5-VL-7B-Instruct,Overall,250,-0.0025611129985382637
+Qwen/Qwen2.5-VL-7B-Instruct,Very Small,50,0.0002586929720642102
+Qwen/Qwen2.5-VL-7B-Instruct,Small,50,0.052836338895034515
+Qwen/Qwen2.5-VL-7B-Instruct,Medium,50,0.004807178777160248
+Qwen/Qwen2.5-VL-7B-Instruct,Large,50,-0.027978097765276874
+Qwen/Qwen2.5-VL-7B-Instruct,Very Large,50,-0.042729677871673415

@@ -1,0 +1,34 @@
+{
+ "k=1": {
+  "total": 500,
+  "exact": 479,
+  "substituted": 14,
+  "skipped": 7,
+  "skipped_positive": 0,
+  "skipped_negative": 7
+ },
+ "k=3": {
+  "total": 500,
+  "exact": 466,
+  "substituted": 13,
+  "skipped": 21,
+  "skipped_positive": 0,
+  "skipped_negative": 21
+ },
+ "k=5": {
+  "total": 500,
+  "exact": 453,
+  "substituted": 13,
+  "skipped": 34,
+  "skipped_positive": 0,
+  "skipped_negative": 34
+ },
+ "k=10": {
+  "total": 500,
+  "exact": 429,
+  "substituted": 2,
+  "skipped": 69,
+  "skipped_positive": 0,
+  "skipped_negative": 69
+ }
+}
