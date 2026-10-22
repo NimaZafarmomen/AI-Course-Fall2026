@@ -1,0 +1,139 @@
+{
+  "status": "passed",
+  "source_archive": "wildfire_run_artifacts_20261022_114141.zip",
+  "source_archive_sha256": "b4ffdda02085645e0425e8b893a5a9ac511ee8fbf739371aad58f58bc1137596",
+  "manifest": {
+    "sha256": "f6195b9519721cfc4aca5b11adb5797bd78ada63bb29ab277eab7ebd21c19ef6",
+    "images": 500,
+    "positive_images": 250,
+    "events": 21,
+    "sequences": 43,
+    "bins": {
+      "No smoke": 250,
+      "Very Small": 50,
+      "Medium": 50,
+      "Very Large": 50,
+      "Small": 50,
+      "Large": 50
+    },
+    "matches_original_result_ids": true,
+    "matches_original_result_labels": true,
+    "all_test": true,
+    "unique_image_hashes": 500,
+    "schema_and_box_bounds_valid": true
+  },
+  "protocol_hash_checks": {
+    "source_manifest_sha256": true,
+    "subset_sha256": true,
+    "event_map_sha256": true
+  },
+  "runs": {
+    "3b": {
+      "model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "predictions_sha256": "d8dbdc64e75e6e1555b0c1666555c0e172ddb5a8c231ead89d64962d253aaf59",
+      "responses": 1500,
+      "task_counts": {
+        "classification": 500,
+        "smokebench": 500,
+        "native": 500
+      },
+      "complete_unique_response_keys": true,
+      "manifest_hash_matches": true,
+      "selected_ids_and_order_match": true,
+      "prompts_match": true,
+      "config_digest_valid": true,
+      "all_response_config_ids_match": true,
+      "code_digest_matches_packaged_modules": true,
+      "completion_matches": true,
+      "raw_response_parsing_and_rescaling_matches": true,
+      "parsing_mismatch_count": 0,
+      "original_dimensions_match_manifest": true,
+      "effective_generation_hashes_match": true
+    },
+    "7b": {
+      "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "predictions_sha256": "5cd445d1c7355f65380386588288b920f2d7bfeb134f4763934470eaffe2f478",
+      "responses": 1500,
+      "task_counts": {
+        "classification": 500,
+        "smokebench": 500,
+        "native": 500
+      },
+      "complete_unique_response_keys": true,
+      "manifest_hash_matches": true,
+      "selected_ids_and_order_match": true,
+      "prompts_match": true,
+      "config_digest_valid": true,
+      "all_response_config_ids_match": true,
+      "code_digest_matches_packaged_modules": true,
+      "completion_matches": true,
+      "raw_response_parsing_and_rescaling_matches": true,
+      "parsing_mismatch_count": 0,
+      "original_dimensions_match_manifest": true,
+      "effective_generation_hashes_match": true
+    }
+  },
+  "recomputed_reports": {
+    "metric_definitions.json": {
+      "sha256": "f84e1d66e73b41aa8041646388adb8717b69264d68fa67ac070f2471d4677a6b",
+      "matches_cluster_export_bytes": true,
+      "matches_original_package_bytes": null
+    },
+    "per_image_metrics.csv": {
+      "sha256": "61b72d22b2f219293da1c43ce735c065e406673e0eec9e8feae12a87e5b6a707",
+      "matches_cluster_export_bytes": true,
+      "matches_original_package_bytes": true,
+      "rows": 2000,
+      "matches_cluster_export_with_absolute_tolerance_1e_12": true,
+      "numeric_representation_difference_count": 0,
+      "max_absolute_difference": 0.0,
+      "original_package_matches_cluster_export_bytes": true
+    },
+    "results.md": {
+      "sha256": "eb2cca4ef59e48bebd3d4158e445112116d95d5fee264a57d141af9b3d64b57c",
+      "matches_cluster_export_bytes": true,
+      "matches_original_package_bytes": null
+    },
+    "paired_prompt_differences.csv": {
+      "sha256": "471c97291e0bcf9dd49a21dee3a59d129e07d57e7d4bc57f621543586cfbb0ff",
+      "matches_cluster_export_bytes": false,
+      "matches_original_package_bytes": null,
+      "rows": 12,
+      "matches_cluster_export_with_absolute_tolerance_1e_12": true,
+      "numeric_representation_difference_count": 4,
+      "max_absolute_difference": 2.7755575615628914e-17
+    },
+    "results_by_size.csv": {
+      "sha256": "70f3c371356496ebe7fa0b5b168a4a64dc90e32fffb6d2872ecbf1352a12e210",
+      "matches_cluster_export_bytes": false,
+      "matches_original_package_bytes": false,
+      "rows": 28,
+      "matches_cluster_export_with_absolute_tolerance_1e_12": true,
+      "numeric_representation_difference_count": 22,
+      "max_absolute_difference": 8.326672684688674e-17,
+      "original_package_matches_cluster_export_bytes": true
+    }
+  },
+  "limitations": [
+    "No image pixels or image-file hashes were verified: source images are not supplied.",
+    "No GPU inference or model downloads were performed.",
+    "Unchanged evaluator executed with only image-file existence validation disabled in memory; manifest structure, geometry, and run hashes were still checked."
+  ],
+  "dependencies": "Python standard library only; existing wildfire.common and wildfire.evaluate modules.",
+  "all_splits": {
+    "images": 11428,
+    "event_counts": {
+      "train": 43,
+      "test": 21,
+      "val": 7
+    },
+    "event_groups_disjoint": true
+  },
+  "evaluation_runtime_python": "3.12.14",
+  "rounding_note": "The 2,000 per-image metric rows match byte-for-byte. Aggregated CSVs differ only in floating-point final digits; maximum absolute difference is below 1e-16. Original report bytes are preserved.",
+  "issues": [],
+  "validation_date": "2026-10-22",
+  "code_reference": "Original Week 2 package modules / embedded inference bundle 693683369ce387af, before the October 22 metadata-only evaluator update."
+}
