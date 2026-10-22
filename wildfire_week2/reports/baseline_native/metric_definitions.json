@@ -1,0 +1,12 @@
+{
+  "classification_accuracy": "Same separate SmokeBench True/False task for both localization-prompt rows; a single trailing period is accepted, other invalid outputs count as incorrect.",
+  "classification_strict_accuracy": "Original exact-boolean parser, with existing whitespace/fence normalization; True. is invalid. Kept for formatting diagnostics.",
+  "classification_strict_invalid_rate": "Invalid rate under the original parser. The relaxed classification_invalid_rate is reported separately.",
+  "bbox_presence_accuracy": "Smoke/no-smoke derived from nonempty/empty parsed box output; invalid outputs incorrect.",
+  "miou_positive": "Mean box-union IoU over annotated smoke-positive images; missing detections and invalid responses score zero. Smoke-free images excluded.",
+  "miou_positive_strict_schema": "As above, also zero if JSON is not in the requested schema.",
+  "negative_metrics": "Smoke-free performance reported separately; never score empty-vs-empty as perfect IoU.",
+  "size_bins": "Fixed SmokeBench original-pixel area thresholds; union area for multiple boxes; outside paper endpoints separate.",
+  "scope": "Subset replication with documented choices. SmokeBench does not fully specify all parsing/multi-box/negative-IoU details.",
+  "provisional": false
+}
