@@ -85,13 +85,13 @@ Done:
 - Step A (k = 3, both models, all five conditions: two_image, side_by_side, overlay, same_twice, single_frame): run and scored. Results: `outputs/eval_change_first_stepA/` (`change_first_summary.md`, `results_change_first.csv`, `deltas_change_first.csv`).
 - Scoring (`scripts/score_change_first.py`): recall, localization hit rate (IoU >= 0.1 or box centre in a ground-truth box), mIoU, false alarms on negatives, invalid rate, breakdowns by SmokeBench size bin and by minutes since visible plume (0-5, 5-10, 10-20, 20+), 95% CIs by event-group bootstrap, paired deltas against the controls.
 - Step B runs finished (prediction counts match the loader counts for each k): 7B `two_image` and 3B `side_by_side` at k = 1, 3, 5, 10, in `runs/change_first/`.
+- Score the Step B runs. They are in `runs/change_first/` but no scored output exists yet (only `eval_change_first_stepA/`). Run `envs/vlm/bin/python -I scripts/score_change_first.py runs/change_first outputs/eval_change_first_stepB` (check the usage line at the top of the script; the Step A output dir was made from the same runs folder).
 
 Step A, overall (all images; see the summary file for CIs and breakdowns):
 - 7B: `single_frame` has the best mIoU (10.1) with 0 false alarms. `two_image` has the best recall (75.6) and hit rate (43.2) but 44.5% false alarms. `same_twice` is close to `two_image` on hit rate and mIoU, so the gain may come from the two-image format and not from real change.
 - 3B: returns no boxes at all in `overlay`, `same_twice` and `two_image` (0.0 on every metric). `side_by_side` has 28% recall but 38.9% false alarms.
 
 To do:
-- Score the Step B runs. They are in `runs/change_first/` but no scored output exists yet (only `eval_change_first_stepA/`). Run `envs/vlm/bin/python -I scripts/score_change_first.py runs/change_first outputs/eval_change_first_stepB` (check the usage line at the top of the script; the Step A output dir was made from the same runs folder).
 - Decide and document which format counts as "best" per model for the k sweep. Step B was run for 7B `two_image` and 3B `side_by_side`.
 - Check why 3B returns no boxes in three conditions (look at the raw replies in `runs/change_first/3b_*`).
 - Write up Step A and Step B, including the single-frame and same-frame-twice comparisons.
