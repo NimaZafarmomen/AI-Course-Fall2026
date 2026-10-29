@@ -82,8 +82,3 @@ All code is expanded under [code/](code/), including baseline inference/evaluati
 
 Source dataset photographs, model weights and the dummy LoRA adapter weights are external. Saved raw responses, configurations, logs, manifest, metrics and qualitative examples are included. Original paths inside historical JSON files identify the producing environment; they are retained for provenance and are not required by the CPU audit.
 
-## Uploading this package
-
-Extract the ZIP and upload the **whole `Week3` folder** into the existing `AI-Course-Fall2026` repository. The resulting paths should include `Week3/README.md`, `Week3/code/`, `Week3/scripts/`, `Week3/reports/` and `Week3/results/`. This adds Week 3 alongside earlier work. The ZIP is a delivery container; the expanded files are the reviewable repository. The Word report has a neutral filename and no personal author name. Original experimental evidence retains its original bytes and recorded provenance.
-
-Repository visibility and collaborator access are managed separately in GitHub. This package does not publish files or send invitations.
