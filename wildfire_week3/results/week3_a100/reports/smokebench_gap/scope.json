@@ -1,0 +1,7 @@
+{
+  "status": "complete",
+  "manifest_sha256": "f6195b9519721cfc4aca5b11adb5797bd78ada63bb29ab277eab7ebd21c19ef6",
+  "source_runs": "/home/nzafarm/results2/AgenticAI/runs/baseline_native",
+  "near_zero_threshold": 0.01,
+  "cause_of_published_gap_established": false
+}

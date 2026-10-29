@@ -1,0 +1,4 @@
+The NOW image shows a faint, hazy area on the horizon that could be interpreted as smoke, but it's difficult to determine definitively due to the uniformity of the haze and lack of distinct shape or movement. However, given the context and the possibility of smoke, we cannot rule out its presence.
+
+SMOKE_PRESENT: true
+FINAL_JSON: [{"bbox_2d": [350, 478, 1595, 600], "label": "smoke"}]

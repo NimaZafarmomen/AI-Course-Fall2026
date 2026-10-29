@@ -1,0 +1,2 @@
+SMOKE_PRESENT: true
+FINAL_JSON: [{"bbox_2d": [1384, 506, 1595, 747], "label": "smoke"}]

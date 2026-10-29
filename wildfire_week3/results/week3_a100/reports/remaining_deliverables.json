@@ -1,0 +1,17 @@
+{
+  "excluded_release_sequences": 17,
+  "exclusion_policy": "exclude17_unresolved_new_sequences_v1",
+  "full315_grouping_complete": false,
+  "full315_leakage_review_complete": false,
+  "human_review_required": true,
+  "included_release_sequences": 298,
+  "note": "Review examples/conclusion before submission. Private GitHub access remains a manual task.",
+  "qualitative": {
+    "examples": 10,
+    "output": "/home/nzafarm/results2/AgenticAI/week3_temporal_exclude17_a100_20261028T130934Z_7194fb/reports/qualitative",
+    "status": "complete"
+  },
+  "status": "complete",
+  "step_a_complete": true,
+  "step_b_complete": true
+}

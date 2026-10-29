@@ -1,0 +1,118 @@
+{
+  "requested_successes": 5,
+  "requested_failures": 5,
+  "actual_successes": 5,
+  "actual_failures": 5,
+  "examples": [
+    {
+      "index": 1,
+      "kind": "success",
+      "model": "3b",
+      "condition": "two_image",
+      "image_id": "figlib:20160722_FIRE_mw-e-mobo-c/1469223961_+00840.jpg",
+      "event_id": "date:2016-07-22",
+      "iou": 0.22397403519485082,
+      "image_file": "01_success_3b.png",
+      "full_response_file": "01_success_3b_full_response.txt"
+    },
+    {
+      "index": 2,
+      "kind": "success",
+      "model": "7b",
+      "condition": "two_image",
+      "image_id": "figlib:20160722_FIRE_mw-e-mobo-c/1469224021_+00900.jpg",
+      "event_id": "date:2016-07-22",
+      "iou": 0.18132522729288525,
+      "image_file": "02_success_7b.png",
+      "full_response_file": "02_success_7b_full_response.txt"
+    },
+    {
+      "index": 3,
+      "kind": "success",
+      "model": "3b",
+      "condition": "two_image",
+      "image_id": "figlib:20170520_FIRE_lp-s-iqeye/1495305014_+00660.jpg",
+      "event_id": "date:2017-05-20",
+      "iou": 0.1666419476156857,
+      "image_file": "03_success_3b.png",
+      "full_response_file": "03_success_3b_full_response.txt"
+    },
+    {
+      "index": 4,
+      "kind": "success",
+      "model": "7b",
+      "condition": "two_image",
+      "image_id": "figlib:20170520_FIRE_lp-s-iqeye/1495305254_+00900.jpg",
+      "event_id": "date:2017-05-20",
+      "iou": 0.46644346696803457,
+      "image_file": "04_success_7b.png",
+      "full_response_file": "04_success_7b_full_response.txt"
+    },
+    {
+      "index": 5,
+      "kind": "success",
+      "model": "3b",
+      "condition": "two_image",
+      "image_id": "figlib:20170722_FIRE_bm-n-mobo-c/1500762153_+00840.jpg",
+      "event_id": "date:2017-07-22",
+      "iou": 0.17372938237424004,
+      "image_file": "05_success_3b.png",
+      "full_response_file": "05_success_3b_full_response.txt"
+    },
+    {
+      "index": 6,
+      "kind": "failure",
+      "model": "3b",
+      "condition": "two_image",
+      "image_id": "figlib:20160722_FIRE_mg-s-iqeye/1469226858_+00360.jpg",
+      "event_id": "date:2016-07-22",
+      "iou": 0.0,
+      "image_file": "06_failure_3b.png",
+      "full_response_file": "06_failure_3b_full_response.txt"
+    },
+    {
+      "index": 7,
+      "kind": "failure",
+      "model": "7b",
+      "condition": "two_image",
+      "image_id": "figlib:20160722_FIRE_mg-s-iqeye/1469227338_+00840.jpg",
+      "event_id": "date:2016-07-22",
+      "iou": 0.016815494107577853,
+      "image_file": "07_failure_7b.png",
+      "full_response_file": "07_failure_7b_full_response.txt"
+    },
+    {
+      "index": 8,
+      "kind": "failure",
+      "model": "3b",
+      "condition": "two_image",
+      "image_id": "figlib:20170520_FIRE_lp-s-iqeye/1495304354_+00000.jpg",
+      "event_id": "date:2017-05-20",
+      "iou": 0.0,
+      "image_file": "08_failure_3b.png",
+      "full_response_file": "08_failure_3b_full_response.txt"
+    },
+    {
+      "index": 9,
+      "kind": "failure",
+      "model": "7b",
+      "condition": "two_image",
+      "image_id": "figlib:20170520_FIRE_pi-s-mobo-c/1495302247_+00420.jpg",
+      "event_id": "date:2017-05-20",
+      "iou": 0.0,
+      "image_file": "09_failure_7b.png",
+      "full_response_file": "09_failure_7b_full_response.txt"
+    },
+    {
+      "index": 10,
+      "kind": "failure",
+      "model": "3b",
+      "condition": "two_image",
+      "image_id": "figlib:20170722_FIRE_bm-n-mobo-c/1500761733_+00420.jpg",
+      "event_id": "date:2017-07-22",
+      "iou": 0.0,
+      "image_file": "10_failure_3b.png",
+      "full_response_file": "10_failure_3b_full_response.txt"
+    }
+  ]
+}

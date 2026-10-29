@@ -1,0 +1,4 @@
+There is no visible evidence of a smoke plume in the NOW image. The sky appears clear without any signs of a plume expanding or rising from a fixed point near the ground.
+
+SMOKE_PRESENT: false
+FINAL_JSON: []

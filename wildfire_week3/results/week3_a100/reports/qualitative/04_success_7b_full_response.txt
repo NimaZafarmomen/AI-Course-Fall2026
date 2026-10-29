@@ -1,0 +1,4 @@
+The smoke appears to have grown slightly more visible in the NOW image compared to the BEFORE image, suggesting an increase in the amount of smoke present.
+
+SMOKE_PRESENT: true
+FINAL_JSON: [{"bbox_2d": [1378, 534, 1596, 640], "label": "smoke"}]

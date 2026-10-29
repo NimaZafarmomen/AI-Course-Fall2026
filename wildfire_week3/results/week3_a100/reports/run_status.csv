@@ -1,0 +1,17 @@
+model,condition,k,status,reason,expected
+3b,two_image,3,complete,,479
+3b,composite,3,complete,,479
+3b,overlay,3,complete,,479
+3b,single,0,complete,,500
+3b,same_twice,0,complete,,500
+7b,two_image,3,complete,,479
+7b,composite,3,complete,,479
+7b,overlay,3,complete,,479
+7b,single,0,complete,,500
+7b,same_twice,0,complete,,500
+3b,two_image,1,complete,,493
+3b,two_image,5,complete,,466
+3b,two_image,10,complete,,431
+7b,two_image,1,complete,,493
+7b,two_image,5,complete,,466
+7b,two_image,10,complete,,431
