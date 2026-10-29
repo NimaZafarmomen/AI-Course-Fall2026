@@ -1,0 +1,20 @@
+{
+  "scope": "Pinned original FIgLib release; not the growing current archive",
+  "expected_sequences": 315,
+  "observed_sequences": 315,
+  "expected_author_frames": 24758,
+  "observed_author_frames": 24758,
+  "missing_sequences": [],
+  "missing_author_frames": [],
+  "unexpected_image_count": 0,
+  "unexpected_image_examples": [],
+  "metadata_sha256": "01f59c6631d82de933928b863da97033b90856005d0cf4b5314380ac0e16bcb4",
+  "author_metadata_sha256": "c3465c121669b0f92426451799140b0d30bc7caf7512aff9326fefa698ecb1a6",
+  "unknown_visible_plume_time_frames": 180,
+  "unknown_visible_plume_time_sequences": [
+    "20200831_FIRE_wc-n-mobo-c"
+  ],
+  "timing_policy": "Retain unsigned author-listed frames for completeness, event review, and leakage audit; exclude them from temporal references. Do not invent onset or negative labels.",
+  "full_release_complete": true,
+  "missing_frame_policy": "All author-listed frames must exist. Missing listed files block preparation; timestamps absent from author metadata remain legitimate temporal skips."
+}

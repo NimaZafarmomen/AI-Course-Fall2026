@@ -1,0 +1,24 @@
+{
+  "policy": "clip_at_most_1px_overflow_v1",
+  "correction_count": 1,
+  "corrections": [
+    {
+      "image_id": "figlib:20180605_FIRE_rm-w-mobo-c/1528232946_+01740.jpg",
+      "width": 2048,
+      "height": 1536,
+      "box_index": 0,
+      "raw_box": [
+        1326.0,
+        583.0,
+        2049.0,
+        928.0
+      ],
+      "clipped_box": [
+        1326.0,
+        583.0,
+        2048.0,
+        928.0
+      ]
+    }
+  ]
+}

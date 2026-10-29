@@ -1,0 +1,33 @@
+{
+  "counts_by_k": {
+    "1": {
+      "exact": 468,
+      "substitute": 25,
+      "skip": 7,
+      "eligible": 493
+    },
+    "3": {
+      "exact": 450,
+      "substitute": 29,
+      "skip": 21,
+      "eligible": 479
+    },
+    "5": {
+      "exact": 440,
+      "substitute": 26,
+      "skip": 34,
+      "eligible": 466
+    },
+    "10": {
+      "exact": 419,
+      "skip": 69,
+      "substitute": 12,
+      "eligible": 431
+    }
+  },
+  "test_images": 500,
+  "unknown_time_reference_frames_excluded": 180,
+  "unknown_time_audit": "/home/nzafarm/results2/AgenticAI/week3_temporal_exclude17_a100_20261028T130934Z_7194fb/metadata/unknown_plume_times.json",
+  "reference_rule": "Exact t-k, else nearest strictly earlier frame within one minute; no later frame.",
+  "time_anchor": "minutes since visible plume"
+}

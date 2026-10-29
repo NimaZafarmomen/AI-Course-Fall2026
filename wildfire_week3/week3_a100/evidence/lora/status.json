@@ -1,0 +1,23 @@
+{
+  "command": [
+    "/home/nzafarm/results2/AgenticAI/.venv-llamafactory/bin/python",
+    "-m",
+    "llamafactory.cli",
+    "train",
+    "/home/nzafarm/results2/AgenticAI/week3/llamafactory_dummy/qwen25vl3b_lora10/train.json"
+  ],
+  "evidence": {
+    "adapter_sha256": "cfd7673e1f2c62407703f5f75add4b6f6311c39942cca0bf8ee6356c4c6cf940",
+    "adapter_weights": "/home/nzafarm/results2/AgenticAI/week3/llamafactory_dummy/qwen25vl3b_lora10/adapter/adapter_model.safetensors",
+    "global_step": 10,
+    "lora_rank": 8,
+    "train_loss": 0.18125626687979093,
+    "trainer_state_sha256": "2acb9e7e0b26409e0010a680484ef80b486fce69d45b91580178a8224e6662d0"
+  },
+  "exit_code": 0,
+  "fingerprint": "32231d2fea40d24bedeb3794c71bc644d8b7ee4123645c7dfb2387fe55e300f4",
+  "finished_unix": 1793073217.3284824,
+  "started_unix": 1793073157.556391,
+  "status": "complete",
+  "training_completed": true
+}

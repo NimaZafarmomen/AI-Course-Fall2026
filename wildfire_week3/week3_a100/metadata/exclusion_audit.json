@@ -1,0 +1,160 @@
+{
+  "all_frames_sha256": "94a1ec424e8ca9d3dd82796f13b9626e754c5c827367782ff911c412afa9155b",
+  "before_frame_policy": "Use only the same retained camera sequence as NOW; normal temporal skips still apply.",
+  "excluded_frozen_images": 0,
+  "excluded_images": 1446,
+  "excluded_locked_sequences": 0,
+  "excluded_sequence_count": 17,
+  "excluded_sequences": [
+    "20171016_FIRE_sdsc-e-mobo-c",
+    "20190826_FIRE_rm-w-mobo-c",
+    "20190826_FIRE_smer-tcs9-mobo-c",
+    "20190827_FIRE_so-w-mobo-c",
+    "20190829_FIRE_rm-w-mobo-c",
+    "20190829_FIRE_smer-tcs8-mobo-c",
+    "20190930_FIRE_om-s-mobo-c",
+    "20191001_FIRE_om-s-mobo-c",
+    "20191005_FIRE_hp-s-mobo-c",
+    "20200202_FIRE_hp-w-mobo-c",
+    "20200226_FIRE_rm-e-mobo-c",
+    "20200304_FIRE_rm-w-mobo-c",
+    "20200529_StructFire_wc-e-mobo-c",
+    "20200608_FIRE_rm-w-mobo-c",
+    "20200806_BorderFire_lp-s-mobo-c",
+    "20200806_BorderFire_om-e-mobo-c",
+    "20200831_FIRE_wc-n-mobo-c"
+  ],
+  "exclusion_policy_sha256": "aee756420fe529dd80702d6c554ab5024352335a03b8417091a0d90baa4f20b4",
+  "full315_grouping_complete": false,
+  "included_images": 23312,
+  "included_sequences": 298,
+  "kept_test_images": 500,
+  "manifest_sha256": "f6195b9519721cfc4aca5b11adb5797bd78ada63bb29ab277eab7ebd21c19ef6",
+  "policy": "exclude17_unresolved_new_sequences_v1",
+  "requested_by": "Nima Zafarmomen",
+  "scope": "Seventeen unresolved NEW sequences were excluded at Nima Zafarmomen's request. Their event identities remain unresolved; no approval, background label, or independent event identity was inferred. The original frozen 500-image manifest and all 145 original sequence assignments are retained. Full315 download/inventory and the included298 event/byte leakage audit are separate checks. Full315 event grouping and leakage review remain incomplete.",
+  "sequences": [
+    {
+      "event_identity_resolved": false,
+      "excluded_images": 81,
+      "original_test_images_removed": 0,
+      "reason": "unresolved_event_identity_excluded_by_user",
+      "sequence_id": "20171016_FIRE_sdsc-e-mobo-c"
+    },
+    {
+      "event_identity_resolved": false,
+      "excluded_images": 80,
+      "original_test_images_removed": 0,
+      "reason": "unresolved_event_identity_excluded_by_user",
+      "sequence_id": "20190826_FIRE_rm-w-mobo-c"
+    },
+    {
+      "event_identity_resolved": false,
+      "excluded_images": 80,
+      "original_test_images_removed": 0,
+      "reason": "unresolved_event_identity_excluded_by_user",
+      "sequence_id": "20190826_FIRE_smer-tcs9-mobo-c"
+    },
+    {
+      "event_identity_resolved": false,
+      "excluded_images": 81,
+      "original_test_images_removed": 0,
+      "reason": "unresolved_event_identity_excluded_by_user",
+      "sequence_id": "20190827_FIRE_so-w-mobo-c"
+    },
+    {
+      "event_identity_resolved": false,
+      "excluded_images": 81,
+      "original_test_images_removed": 0,
+      "reason": "unresolved_event_identity_excluded_by_user",
+      "sequence_id": "20190829_FIRE_rm-w-mobo-c"
+    },
+    {
+      "event_identity_resolved": false,
+      "excluded_images": 76,
+      "original_test_images_removed": 0,
+      "reason": "unresolved_event_identity_excluded_by_user",
+      "sequence_id": "20190829_FIRE_smer-tcs8-mobo-c"
+    },
+    {
+      "event_identity_resolved": false,
+      "excluded_images": 80,
+      "original_test_images_removed": 0,
+      "reason": "unresolved_event_identity_excluded_by_user",
+      "sequence_id": "20190930_FIRE_om-s-mobo-c"
+    },
+    {
+      "event_identity_resolved": false,
+      "excluded_images": 60,
+      "original_test_images_removed": 0,
+      "reason": "unresolved_event_identity_excluded_by_user",
+      "sequence_id": "20191001_FIRE_om-s-mobo-c"
+    },
+    {
+      "event_identity_resolved": false,
+      "excluded_images": 81,
+      "original_test_images_removed": 0,
+      "reason": "unresolved_event_identity_excluded_by_user",
+      "sequence_id": "20191005_FIRE_hp-s-mobo-c"
+    },
+    {
+      "event_identity_resolved": false,
+      "excluded_images": 81,
+      "original_test_images_removed": 0,
+      "reason": "unresolved_event_identity_excluded_by_user",
+      "sequence_id": "20200202_FIRE_hp-w-mobo-c"
+    },
+    {
+      "event_identity_resolved": false,
+      "excluded_images": 81,
+      "original_test_images_removed": 0,
+      "reason": "unresolved_event_identity_excluded_by_user",
+      "sequence_id": "20200226_FIRE_rm-e-mobo-c"
+    },
+    {
+      "event_identity_resolved": false,
+      "excluded_images": 81,
+      "original_test_images_removed": 0,
+      "reason": "unresolved_event_identity_excluded_by_user",
+      "sequence_id": "20200304_FIRE_rm-w-mobo-c"
+    },
+    {
+      "event_identity_resolved": false,
+      "excluded_images": 80,
+      "original_test_images_removed": 0,
+      "reason": "unresolved_event_identity_excluded_by_user",
+      "sequence_id": "20200529_StructFire_wc-e-mobo-c"
+    },
+    {
+      "event_identity_resolved": false,
+      "excluded_images": 81,
+      "original_test_images_removed": 0,
+      "reason": "unresolved_event_identity_excluded_by_user",
+      "sequence_id": "20200608_FIRE_rm-w-mobo-c"
+    },
+    {
+      "event_identity_resolved": false,
+      "excluded_images": 81,
+      "original_test_images_removed": 0,
+      "reason": "unresolved_event_identity_excluded_by_user",
+      "sequence_id": "20200806_BorderFire_lp-s-mobo-c"
+    },
+    {
+      "event_identity_resolved": false,
+      "excluded_images": 81,
+      "original_test_images_removed": 0,
+      "reason": "unresolved_event_identity_excluded_by_user",
+      "sequence_id": "20200806_BorderFire_om-e-mobo-c"
+    },
+    {
+      "event_identity_resolved": false,
+      "excluded_images": 180,
+      "original_test_images_removed": 0,
+      "reason": "unresolved_event_identity_excluded_by_user",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c"
+    }
+  ],
+  "source_event_map_sha256": "589a3e32cc7351750c2a49cc87f3fdc9ac8515db87f82d08f7851da87566fde3",
+  "source_images": 24758,
+  "source_sequences": 315
+}

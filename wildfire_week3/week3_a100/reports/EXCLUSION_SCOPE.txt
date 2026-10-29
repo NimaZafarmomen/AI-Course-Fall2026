@@ -1,0 +1,11 @@
+Seventeen unresolved NEW sequences were excluded at Nima Zafarmomen's request. Their event identities remain unresolved; no approval, background label, or independent event identity was inferred. The original frozen 500-image manifest and all 145 original sequence assignments are retained. Full315 download/inventory and the included298 event/byte leakage audit are separate checks. Full315 event grouping and leakage review remain incomplete.
+
+Source inventory: 315 sequences / 24758 images.
+Included processing/audit cohort: 298 sequences / 23312 images.
+Excluded: 17 sequences / 1446 images.
+Removed from the official test sample: 0 of 500 images.
+Exclusions apply to complete sequences, not 17 individual photographs.
+Inspect metadata/excluded_sequences.csv and excluded_frames.jsonl.
+event_map_full315.csv is the unchanged source review CSV, with unresolved rows retained.
+event_map_full315_resolved.csv is a legacy filename for the included298 map; event_map_included298_resolved.csv names that scope explicitly.
+Normal missing-reference skips are reported separately in pairing_counts.json.

@@ -1,0 +1,5 @@
+In the NOW image, there is a small plume of smoke visible on the right side of the landscape, rising from a point near the ground. The smoke appears to be expanding slightly, indicating it might be a persistent plume.
+
+SMOKE_PRESENT: true
+
+FINAL_JSON: [{"bbox_2d": [1684, 973, 1895, 1190], "label": "smoke"}]

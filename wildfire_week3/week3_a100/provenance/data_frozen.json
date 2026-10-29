@@ -1,0 +1,24 @@
+{
+  "created_utc": "20261028T131410Z",
+  "sha256": {
+    "metadata/all_frames.jsonl": "94a1ec424e8ca9d3dd82796f13b9626e754c5c827367782ff911c412afa9155b",
+    "metadata/cohort_status_all315.csv": "211f225634edd463f8acd2834c21975aefa2b0e9e275f6fe5d86a524bf9a6ff5",
+    "metadata/current_frames.jsonl": "f90bbd4fedba6be9e674ab9cbc1c0b5ad715a0cd5ebf48f1324282b0ff0aa194",
+    "metadata/event_map_full315.csv": "589a3e32cc7351750c2a49cc87f3fdc9ac8515db87f82d08f7851da87566fde3",
+    "metadata/event_map_full315_resolved.csv": "a99e4a02168dbc0ca5b0a013af49e5137798e4e1ef6b0ea11a95fb8b90538bcd",
+    "metadata/event_map_included298_resolved.csv": "a99e4a02168dbc0ca5b0a013af49e5137798e4e1ef6b0ea11a95fb8b90538bcd",
+    "metadata/excluded_frames.jsonl": "78c2f177a7099bd6ad4f23667d812cc9f941fd3b926d3a0c36ae690f911a671c",
+    "metadata/excluded_sequences.csv": "9cf0ad0a5d2c72c9d490c7fe2f28741109ecc6fd82f4e3e50656dd97595cbb7c",
+    "metadata/exclusion_audit.json": "565177f104fe8390b6284bec460980c3837ccfd2dc42d3bc3e9331e309539b70",
+    "metadata/exclusion_policy.json": "aee756420fe529dd80702d6c554ab5024352335a03b8417091a0d90baa4f20b4",
+    "metadata/full315_bbox_clipping_audit.json": "d59e2c725f1005272d1a3e8e6b5fdadf9f53d9aedbc3b62fa00df146ffeb2d9f",
+    "metadata/full315_inventory.json": "3ce97259e91012ee949cd5b65583b6414d4d117b1fd6a1de0112e08cef5657ac",
+    "metadata/image_hash_cache.json": "d0664bbfc9a551f9f8e4a061b8bb6c14fac7fe2f924e20c0217dae89c264fea2",
+    "metadata/leakage_report.json": "faee21a962ec0c45f95dd7f322f26e4eb9e5ccffee3d96dc42f449f9f34d0b2d",
+    "metadata/nonwildfire_tags.csv": "3506f352d4af0ec5e3625018840fb45b3a0b3a75183d0443b8af8ef9299bbfd1",
+    "metadata/pairing_counts.json": "b80f98d45116834de2f92915243e764c1844f82301f551bac82817dbebf572ab",
+    "metadata/pairs.jsonl": "c50e79c930f0314f6bf38f801b5f2be4316fef904846a9f41090f2d387fbf451",
+    "metadata/preparation_status.json": "643ec3353558ac4cca4b6d156fb2dfdb3512e2be2632bab25defab7dee72e5e5",
+    "metadata/unknown_plume_times.json": "6ad21e652c85cb561cfbfdddca501bcff2102ce2f8657c36f4e9bef6f1561a7d"
+  }
+}

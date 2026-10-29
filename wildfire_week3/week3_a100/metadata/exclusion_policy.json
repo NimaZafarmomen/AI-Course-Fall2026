@@ -1,0 +1,32 @@
+{
+  "excluded_frozen_images": 0,
+  "excluded_locked_sequences": 0,
+  "excluded_sequence_count": 17,
+  "excluded_sequences": [
+    "20171016_FIRE_sdsc-e-mobo-c",
+    "20190826_FIRE_rm-w-mobo-c",
+    "20190826_FIRE_smer-tcs9-mobo-c",
+    "20190827_FIRE_so-w-mobo-c",
+    "20190829_FIRE_rm-w-mobo-c",
+    "20190829_FIRE_smer-tcs8-mobo-c",
+    "20190930_FIRE_om-s-mobo-c",
+    "20191001_FIRE_om-s-mobo-c",
+    "20191005_FIRE_hp-s-mobo-c",
+    "20200202_FIRE_hp-w-mobo-c",
+    "20200226_FIRE_rm-e-mobo-c",
+    "20200304_FIRE_rm-w-mobo-c",
+    "20200529_StructFire_wc-e-mobo-c",
+    "20200608_FIRE_rm-w-mobo-c",
+    "20200806_BorderFire_lp-s-mobo-c",
+    "20200806_BorderFire_om-e-mobo-c",
+    "20200831_FIRE_wc-n-mobo-c"
+  ],
+  "full315_grouping_complete": false,
+  "included_sequences": 298,
+  "manifest_sha256": "f6195b9519721cfc4aca5b11adb5797bd78ada63bb29ab277eab7ebd21c19ef6",
+  "policy": "exclude17_unresolved_new_sequences_v1",
+  "requested_by": "Nima Zafarmomen",
+  "scope": "Seventeen unresolved NEW sequences were excluded at Nima Zafarmomen's request. Their event identities remain unresolved; no approval, background label, or independent event identity was inferred. The original frozen 500-image manifest and all 145 original sequence assignments are retained. Full315 download/inventory and the included298 event/byte leakage audit are separate checks. Full315 event grouping and leakage review remain incomplete.",
+  "source_event_map_sha256": "589a3e32cc7351750c2a49cc87f3fdc9ac8515db87f82d08f7851da87566fde3",
+  "source_sequences": 315
+}

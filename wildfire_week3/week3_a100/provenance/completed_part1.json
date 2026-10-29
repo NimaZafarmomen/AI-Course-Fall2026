@@ -1,0 +1,30 @@
+{
+  "greedy_3b": {
+    "config_id": "1c77b2ea204b7934300a6c8778e422b389a18004f0de783deec40982943cc999",
+    "directory": "/home/nzafarm/results2/AgenticAI/week3/runs_baseline_t0/3b",
+    "responses": 1500
+  },
+  "greedy_7b": {
+    "config_id": "a9edf44f46f51a511cdf8144c7b7acaf8a53c73884dfd3f51c8b9448f71df3a8",
+    "directory": "/home/nzafarm/results2/AgenticAI/week3/runs_baseline_t0/7b",
+    "responses": 1500
+  },
+  "lora": {
+    "adapter_sha256": "cfd7673e1f2c62407703f5f75add4b6f6311c39942cca0bf8ee6356c4c6cf940",
+    "adapter_weights": "/home/nzafarm/results2/AgenticAI/week3/llamafactory_dummy/qwen25vl3b_lora10/adapter/adapter_model.safetensors",
+    "global_step": 10,
+    "lora_rank": 8,
+    "train_loss": 0.18125626687979093,
+    "trainer_state_sha256": "2acb9e7e0b26409e0010a680484ef80b486fce69d45b91580178a8224e6662d0"
+  },
+  "replication_3b": {
+    "config_id": "2bd3435ea3363cdd77a32333eb92f1d5af3924393ae110ef8074c9464bf07003",
+    "directory": "/home/nzafarm/results2/AgenticAI/runs/baseline_native/3b",
+    "responses": 1500
+  },
+  "replication_7b": {
+    "config_id": "6c949fab71bd929bc40340c0dcabd4c7df4835ccc36ef34728f068dd886d7667",
+    "directory": "/home/nzafarm/results2/AgenticAI/runs/baseline_native/7b",
+    "responses": 1500
+  }
+}

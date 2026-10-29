@@ -1,0 +1,12 @@
+{
+  "source_run_root": "/home/nzafarm/results2/AgenticAI/runs/baseline_native",
+  "manifest_sha256": "f6195b9519721cfc4aca5b11adb5797bd78ada63bb29ab277eab7ebd21c19ef6",
+  "recorded_temperatures": {
+    "3b": 0.5,
+    "7b": 0.5
+  },
+  "classification_shared_across_box_prompts": true,
+  "nonwildfire_images": 35,
+  "pixels_verified": false,
+  "inference_rerun": false
+}

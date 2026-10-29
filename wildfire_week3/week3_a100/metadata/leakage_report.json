@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "event_groups_crossing_splits": [],
+  "identical_image_bytes_crossing_splits": {},
+  "sequences_crossing_splits": [],
+  "existing_sequence_assignments_preserved": true,
+  "counts_by_split": {
+    "train": {
+      "sequences": 195,
+      "event_groups": 80,
+      "images": 15222
+    },
+    "val": {
+      "sequences": 19,
+      "event_groups": 11,
+      "images": 1508
+    },
+    "test": {
+      "sequences": 84,
+      "event_groups": 42,
+      "images": 6582
+    }
+  },
+  "scope": "Seventeen unresolved NEW sequences were excluded at Nima Zafarmomen's request. Their event identities remain unresolved; no approval, background label, or independent event identity was inferred. The original frozen 500-image manifest and all 145 original sequence assignments are retained. Full315 download/inventory and the included298 event/byte leakage audit are separate checks. Full315 event grouping and leakage review remain incomplete. Reviewed event assignments plus SHA256-identical image bytes; visual near-duplicates and physical incident identities still depend on human review.",
+  "audited_scope": "included_298_sequences_only",
+  "excluded_sequence_count": 17,
+  "full315_grouping_complete": false,
+  "full315_leakage_review_complete": false,
+  "exclusion_policy": "exclude17_unresolved_new_sequences_v1"
+}

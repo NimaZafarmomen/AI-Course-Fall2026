@@ -1,0 +1,146 @@
+{
+  "status": "complete",
+  "step_a_complete": true,
+  "step_b_complete": true,
+  "runs": [
+    {
+      "model": "3b",
+      "condition": "two_image",
+      "k": 3,
+      "status": "complete",
+      "reason": "",
+      "expected": 479
+    },
+    {
+      "model": "3b",
+      "condition": "composite",
+      "k": 3,
+      "status": "complete",
+      "reason": "",
+      "expected": 479
+    },
+    {
+      "model": "3b",
+      "condition": "overlay",
+      "k": 3,
+      "status": "complete",
+      "reason": "",
+      "expected": 479
+    },
+    {
+      "model": "3b",
+      "condition": "single",
+      "k": 0,
+      "status": "complete",
+      "reason": "",
+      "expected": 500
+    },
+    {
+      "model": "3b",
+      "condition": "same_twice",
+      "k": 0,
+      "status": "complete",
+      "reason": "",
+      "expected": 500
+    },
+    {
+      "model": "7b",
+      "condition": "two_image",
+      "k": 3,
+      "status": "complete",
+      "reason": "",
+      "expected": 479
+    },
+    {
+      "model": "7b",
+      "condition": "composite",
+      "k": 3,
+      "status": "complete",
+      "reason": "",
+      "expected": 479
+    },
+    {
+      "model": "7b",
+      "condition": "overlay",
+      "k": 3,
+      "status": "complete",
+      "reason": "",
+      "expected": 479
+    },
+    {
+      "model": "7b",
+      "condition": "single",
+      "k": 0,
+      "status": "complete",
+      "reason": "",
+      "expected": 500
+    },
+    {
+      "model": "7b",
+      "condition": "same_twice",
+      "k": 0,
+      "status": "complete",
+      "reason": "",
+      "expected": 500
+    },
+    {
+      "model": "3b",
+      "condition": "two_image",
+      "k": 1,
+      "status": "complete",
+      "reason": "",
+      "expected": 493
+    },
+    {
+      "model": "3b",
+      "condition": "two_image",
+      "k": 5,
+      "status": "complete",
+      "reason": "",
+      "expected": 466
+    },
+    {
+      "model": "3b",
+      "condition": "two_image",
+      "k": 10,
+      "status": "complete",
+      "reason": "",
+      "expected": 431
+    },
+    {
+      "model": "7b",
+      "condition": "two_image",
+      "k": 1,
+      "status": "complete",
+      "reason": "",
+      "expected": 493
+    },
+    {
+      "model": "7b",
+      "condition": "two_image",
+      "k": 5,
+      "status": "complete",
+      "reason": "",
+      "expected": 466
+    },
+    {
+      "model": "7b",
+      "condition": "two_image",
+      "k": 10,
+      "status": "complete",
+      "reason": "",
+      "expected": 431
+    }
+  ],
+  "manifest_sha256": "f6195b9519721cfc4aca5b11adb5797bd78ada63bb29ab277eab7ebd21c19ef6",
+  "official_images": 500,
+  "nonwildfire_images": 35,
+  "eligible_by_k": {
+    "1": 493,
+    "3": 479,
+    "5": 466,
+    "10": 431
+  },
+  "source_pixels_verified_by_evaluation": false,
+  "note": "Pair unavailability and incomplete inference are different; only the former is an eligible cohort exclusion."
+}

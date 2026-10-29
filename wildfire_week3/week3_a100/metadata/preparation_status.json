@@ -1,0 +1,106 @@
+{
+  "counts_by_k": {
+    "1": {
+      "eligible": 493,
+      "exact": 468,
+      "skip": 7,
+      "substitute": 25
+    },
+    "10": {
+      "eligible": 431,
+      "exact": 419,
+      "skip": 69,
+      "substitute": 12
+    },
+    "3": {
+      "eligible": 479,
+      "exact": 450,
+      "skip": 21,
+      "substitute": 29
+    },
+    "5": {
+      "eligible": 466,
+      "exact": 440,
+      "skip": 34,
+      "substitute": 26
+    }
+  },
+  "current_frames_sha256": "f90bbd4fedba6be9e674ab9cbc1c0b5ad715a0cd5ebf48f1324282b0ff0aa194",
+  "event_map_sha256": "589a3e32cc7351750c2a49cc87f3fdc9ac8515db87f82d08f7851da87566fde3",
+  "excluded_frame_count": 1446,
+  "excluded_sequences": [
+    "20171016_FIRE_sdsc-e-mobo-c",
+    "20190826_FIRE_rm-w-mobo-c",
+    "20190826_FIRE_smer-tcs9-mobo-c",
+    "20190827_FIRE_so-w-mobo-c",
+    "20190829_FIRE_rm-w-mobo-c",
+    "20190829_FIRE_smer-tcs8-mobo-c",
+    "20190930_FIRE_om-s-mobo-c",
+    "20191001_FIRE_om-s-mobo-c",
+    "20191005_FIRE_hp-s-mobo-c",
+    "20200202_FIRE_hp-w-mobo-c",
+    "20200226_FIRE_rm-e-mobo-c",
+    "20200304_FIRE_rm-w-mobo-c",
+    "20200529_StructFire_wc-e-mobo-c",
+    "20200608_FIRE_rm-w-mobo-c",
+    "20200806_BorderFire_lp-s-mobo-c",
+    "20200806_BorderFire_om-e-mobo-c",
+    "20200831_FIRE_wc-n-mobo-c"
+  ],
+  "exclusion_audit_sha256": "565177f104fe8390b6284bec460980c3837ccfd2dc42d3bc3e9331e309539b70",
+  "exclusion_policy": "exclude17_unresolved_new_sequences_v1",
+  "full315_grouping_complete": false,
+  "full315_inventory": {
+    "author_metadata_sha256": "c3465c121669b0f92426451799140b0d30bc7caf7512aff9326fefa698ecb1a6",
+    "expected_author_frames": 24758,
+    "expected_sequences": 315,
+    "full_release_complete": true,
+    "metadata_sha256": "01f59c6631d82de933928b863da97033b90856005d0cf4b5314380ac0e16bcb4",
+    "missing_author_frames": [],
+    "missing_frame_policy": "All author-listed frames must exist. Missing listed files block preparation; timestamps absent from author metadata remain legitimate temporal skips.",
+    "missing_sequences": [],
+    "observed_author_frames": 24758,
+    "observed_sequences": 315,
+    "scope": "Pinned original FIgLib release; not the growing current archive",
+    "timing_policy": "Retain unsigned author-listed frames for completeness, event review, and leakage audit; exclude them from temporal references. Do not invent onset or negative labels.",
+    "unexpected_image_count": 0,
+    "unexpected_image_examples": [],
+    "unknown_visible_plume_time_frames": 180,
+    "unknown_visible_plume_time_sequences": [
+      "20200831_FIRE_wc-n-mobo-c"
+    ]
+  },
+  "full315_leakage_review_complete": false,
+  "full_frame_count": 23312,
+  "included_sequences": 298,
+  "locked_existing_groups": 71,
+  "locked_existing_sequences": 145,
+  "manifest_sha256": "f6195b9519721cfc4aca5b11adb5797bd78ada63bb29ab277eab7ebd21c19ef6",
+  "new_review_template_created": false,
+  "nonwildfire_count": 35,
+  "official_test_images": 500,
+  "original_manifest_unchanged": true,
+  "pairs": 2000,
+  "pairs_sha256": "c50e79c930f0314f6bf38f801b5f2be4316fef904846a9f41090f2d387fbf451",
+  "ready": true,
+  "review_csv": "/home/nzafarm/results2/AgenticAI/week3_temporal_exclude17_a100_20261028T130934Z_7194fb/metadata/event_map_full315.csv",
+  "scope": "Seventeen unresolved NEW sequences were excluded at Nima Zafarmomen's request. Their event identities remain unresolved; no approval, background label, or independent event identity was inferred. The original frozen 500-image manifest and all 145 original sequence assignments are retained. Full315 download/inventory and the included298 event/byte leakage audit are separate checks. Full315 event grouping and leakage review remain incomplete.",
+  "split_counts": {
+    "test": {
+      "event_groups": 42,
+      "images": 6582,
+      "sequences": 84
+    },
+    "train": {
+      "event_groups": 80,
+      "images": 15222,
+      "sequences": 195
+    },
+    "val": {
+      "event_groups": 11,
+      "images": 1508,
+      "sequences": 19
+    }
+  },
+  "status": "ready"
+}

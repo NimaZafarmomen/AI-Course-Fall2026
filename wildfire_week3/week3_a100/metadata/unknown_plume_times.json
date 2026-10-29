@@ -1,0 +1,1266 @@
+{
+  "count": 180,
+  "frames": [
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598900418.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598900418.jpg",
+      "timestamp_utc": 1598900418,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598900478.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598900478.jpg",
+      "timestamp_utc": 1598900478,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598900538.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598900538.jpg",
+      "timestamp_utc": 1598900538,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598900598.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598900598.jpg",
+      "timestamp_utc": 1598900598,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598900658.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598900658.jpg",
+      "timestamp_utc": 1598900658,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598900718.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598900718.jpg",
+      "timestamp_utc": 1598900718,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598900778.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598900778.jpg",
+      "timestamp_utc": 1598900778,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598900838.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598900838.jpg",
+      "timestamp_utc": 1598900838,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598900898.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598900898.jpg",
+      "timestamp_utc": 1598900898,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598900958.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598900958.jpg",
+      "timestamp_utc": 1598900958,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598901018.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598901018.jpg",
+      "timestamp_utc": 1598901018,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598901078.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598901078.jpg",
+      "timestamp_utc": 1598901078,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598901138.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598901138.jpg",
+      "timestamp_utc": 1598901138,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598901198.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598901198.jpg",
+      "timestamp_utc": 1598901198,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598901258.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598901258.jpg",
+      "timestamp_utc": 1598901258,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598901318.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598901318.jpg",
+      "timestamp_utc": 1598901318,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598901378.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598901378.jpg",
+      "timestamp_utc": 1598901378,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598901438.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598901438.jpg",
+      "timestamp_utc": 1598901438,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598901498.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598901498.jpg",
+      "timestamp_utc": 1598901498,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598901558.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598901558.jpg",
+      "timestamp_utc": 1598901558,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598901618.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598901618.jpg",
+      "timestamp_utc": 1598901618,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598901678.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598901678.jpg",
+      "timestamp_utc": 1598901678,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598901738.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598901738.jpg",
+      "timestamp_utc": 1598901738,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598901798.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598901798.jpg",
+      "timestamp_utc": 1598901798,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598901858.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598901858.jpg",
+      "timestamp_utc": 1598901858,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598901918.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598901918.jpg",
+      "timestamp_utc": 1598901918,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598901978.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598901978.jpg",
+      "timestamp_utc": 1598901978,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598902038.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598902038.jpg",
+      "timestamp_utc": 1598902038,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598902098.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598902098.jpg",
+      "timestamp_utc": 1598902098,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598902158.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598902158.jpg",
+      "timestamp_utc": 1598902158,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598902218.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598902218.jpg",
+      "timestamp_utc": 1598902218,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598902278.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598902278.jpg",
+      "timestamp_utc": 1598902278,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598902338.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598902338.jpg",
+      "timestamp_utc": 1598902338,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598902398.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598902398.jpg",
+      "timestamp_utc": 1598902398,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598902458.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598902458.jpg",
+      "timestamp_utc": 1598902458,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598902518.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598902518.jpg",
+      "timestamp_utc": 1598902518,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598902578.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598902578.jpg",
+      "timestamp_utc": 1598902578,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598902638.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598902638.jpg",
+      "timestamp_utc": 1598902638,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598902698.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598902698.jpg",
+      "timestamp_utc": 1598902698,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598902758.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598902758.jpg",
+      "timestamp_utc": 1598902758,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598902818.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598902818.jpg",
+      "timestamp_utc": 1598902818,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598902878.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598902878.jpg",
+      "timestamp_utc": 1598902878,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598902938.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598902938.jpg",
+      "timestamp_utc": 1598902938,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598902998.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598902998.jpg",
+      "timestamp_utc": 1598902998,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598903058.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598903058.jpg",
+      "timestamp_utc": 1598903058,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598903118.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598903118.jpg",
+      "timestamp_utc": 1598903118,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598903178.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598903178.jpg",
+      "timestamp_utc": 1598903178,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598903238.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598903238.jpg",
+      "timestamp_utc": 1598903238,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598903298.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598903298.jpg",
+      "timestamp_utc": 1598903298,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598903358.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598903358.jpg",
+      "timestamp_utc": 1598903358,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598903418.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598903418.jpg",
+      "timestamp_utc": 1598903418,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598903478.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598903478.jpg",
+      "timestamp_utc": 1598903478,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598903538.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598903538.jpg",
+      "timestamp_utc": 1598903538,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598903598.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598903598.jpg",
+      "timestamp_utc": 1598903598,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598903658.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598903658.jpg",
+      "timestamp_utc": 1598903658,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598903718.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598903718.jpg",
+      "timestamp_utc": 1598903718,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598903778.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598903778.jpg",
+      "timestamp_utc": 1598903778,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598903838.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598903838.jpg",
+      "timestamp_utc": 1598903838,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598903898.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598903898.jpg",
+      "timestamp_utc": 1598903898,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598903958.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598903958.jpg",
+      "timestamp_utc": 1598903958,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598904018.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598904018.jpg",
+      "timestamp_utc": 1598904018,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598904078.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598904078.jpg",
+      "timestamp_utc": 1598904078,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598904138.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598904138.jpg",
+      "timestamp_utc": 1598904138,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598904198.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598904198.jpg",
+      "timestamp_utc": 1598904198,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598904258.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598904258.jpg",
+      "timestamp_utc": 1598904258,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598904318.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598904318.jpg",
+      "timestamp_utc": 1598904318,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598904378.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598904378.jpg",
+      "timestamp_utc": 1598904378,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598904438.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598904438.jpg",
+      "timestamp_utc": 1598904438,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598904498.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598904498.jpg",
+      "timestamp_utc": 1598904498,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598904558.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598904558.jpg",
+      "timestamp_utc": 1598904558,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598904618.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598904618.jpg",
+      "timestamp_utc": 1598904618,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598904678.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598904678.jpg",
+      "timestamp_utc": 1598904678,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598904738.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598904738.jpg",
+      "timestamp_utc": 1598904738,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598904798.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598904798.jpg",
+      "timestamp_utc": 1598904798,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598904858.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598904858.jpg",
+      "timestamp_utc": 1598904858,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598904918.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598904918.jpg",
+      "timestamp_utc": 1598904918,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598904978.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598904978.jpg",
+      "timestamp_utc": 1598904978,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598905038.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598905038.jpg",
+      "timestamp_utc": 1598905038,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598905098.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598905098.jpg",
+      "timestamp_utc": 1598905098,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598905158.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598905158.jpg",
+      "timestamp_utc": 1598905158,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598905218.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598905218.jpg",
+      "timestamp_utc": 1598905218,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598905278.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598905278.jpg",
+      "timestamp_utc": 1598905278,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598905338.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598905338.jpg",
+      "timestamp_utc": 1598905338,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598905398.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598905398.jpg",
+      "timestamp_utc": 1598905398,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598905458.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598905458.jpg",
+      "timestamp_utc": 1598905458,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598905518.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598905518.jpg",
+      "timestamp_utc": 1598905518,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598905578.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598905578.jpg",
+      "timestamp_utc": 1598905578,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598905638.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598905638.jpg",
+      "timestamp_utc": 1598905638,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598905698.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598905698.jpg",
+      "timestamp_utc": 1598905698,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598905758.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598905758.jpg",
+      "timestamp_utc": 1598905758,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598905818.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598905818.jpg",
+      "timestamp_utc": 1598905818,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598905878.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598905878.jpg",
+      "timestamp_utc": 1598905878,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598905938.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598905938.jpg",
+      "timestamp_utc": 1598905938,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598905998.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598905998.jpg",
+      "timestamp_utc": 1598905998,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598906058.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598906058.jpg",
+      "timestamp_utc": 1598906058,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598906118.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598906118.jpg",
+      "timestamp_utc": 1598906118,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598906178.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598906178.jpg",
+      "timestamp_utc": 1598906178,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598906238.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598906238.jpg",
+      "timestamp_utc": 1598906238,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598906298.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598906298.jpg",
+      "timestamp_utc": 1598906298,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598906358.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598906358.jpg",
+      "timestamp_utc": 1598906358,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598906418.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598906418.jpg",
+      "timestamp_utc": 1598906418,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598906478.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598906478.jpg",
+      "timestamp_utc": 1598906478,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598906538.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598906538.jpg",
+      "timestamp_utc": 1598906538,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598906598.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598906598.jpg",
+      "timestamp_utc": 1598906598,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598906658.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598906658.jpg",
+      "timestamp_utc": 1598906658,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598906718.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598906718.jpg",
+      "timestamp_utc": 1598906718,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598906778.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598906778.jpg",
+      "timestamp_utc": 1598906778,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598906838.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598906838.jpg",
+      "timestamp_utc": 1598906838,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598906898.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598906898.jpg",
+      "timestamp_utc": 1598906898,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598906958.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598906958.jpg",
+      "timestamp_utc": 1598906958,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598907018.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598907018.jpg",
+      "timestamp_utc": 1598907018,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598907078.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598907078.jpg",
+      "timestamp_utc": 1598907078,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598907138.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598907138.jpg",
+      "timestamp_utc": 1598907138,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598907198.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598907198.jpg",
+      "timestamp_utc": 1598907198,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598907258.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598907258.jpg",
+      "timestamp_utc": 1598907258,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598907318.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598907318.jpg",
+      "timestamp_utc": 1598907318,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598907378.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598907378.jpg",
+      "timestamp_utc": 1598907378,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598907438.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598907438.jpg",
+      "timestamp_utc": 1598907438,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598907498.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598907498.jpg",
+      "timestamp_utc": 1598907498,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598907558.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598907558.jpg",
+      "timestamp_utc": 1598907558,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598907618.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598907618.jpg",
+      "timestamp_utc": 1598907618,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598907678.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598907678.jpg",
+      "timestamp_utc": 1598907678,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598907738.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598907738.jpg",
+      "timestamp_utc": 1598907738,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598907798.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598907798.jpg",
+      "timestamp_utc": 1598907798,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598907858.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598907858.jpg",
+      "timestamp_utc": 1598907858,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598907918.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598907918.jpg",
+      "timestamp_utc": 1598907918,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598907978.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598907978.jpg",
+      "timestamp_utc": 1598907978,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598908038.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598908038.jpg",
+      "timestamp_utc": 1598908038,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598908098.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598908098.jpg",
+      "timestamp_utc": 1598908098,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598908158.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598908158.jpg",
+      "timestamp_utc": 1598908158,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598908218.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598908218.jpg",
+      "timestamp_utc": 1598908218,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598908278.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598908278.jpg",
+      "timestamp_utc": 1598908278,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598908338.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598908338.jpg",
+      "timestamp_utc": 1598908338,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598908398.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598908398.jpg",
+      "timestamp_utc": 1598908398,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598908458.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598908458.jpg",
+      "timestamp_utc": 1598908458,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598908518.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598908518.jpg",
+      "timestamp_utc": 1598908518,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598908578.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598908578.jpg",
+      "timestamp_utc": 1598908578,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598908638.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598908638.jpg",
+      "timestamp_utc": 1598908638,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598908698.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598908698.jpg",
+      "timestamp_utc": 1598908698,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598908758.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598908758.jpg",
+      "timestamp_utc": 1598908758,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598908818.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598908818.jpg",
+      "timestamp_utc": 1598908818,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598908878.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598908878.jpg",
+      "timestamp_utc": 1598908878,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598908938.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598908938.jpg",
+      "timestamp_utc": 1598908938,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598908998.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598908998.jpg",
+      "timestamp_utc": 1598908998,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598909058.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598909058.jpg",
+      "timestamp_utc": 1598909058,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598909118.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598909118.jpg",
+      "timestamp_utc": 1598909118,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598909178.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598909178.jpg",
+      "timestamp_utc": 1598909178,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598909238.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598909238.jpg",
+      "timestamp_utc": 1598909238,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598909298.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598909298.jpg",
+      "timestamp_utc": 1598909298,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598909358.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598909358.jpg",
+      "timestamp_utc": 1598909358,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598909418.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598909418.jpg",
+      "timestamp_utc": 1598909418,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598909478.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598909478.jpg",
+      "timestamp_utc": 1598909478,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598909538.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598909538.jpg",
+      "timestamp_utc": 1598909538,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598909598.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598909598.jpg",
+      "timestamp_utc": 1598909598,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598909658.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598909658.jpg",
+      "timestamp_utc": 1598909658,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598909718.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598909718.jpg",
+      "timestamp_utc": 1598909718,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598909778.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598909778.jpg",
+      "timestamp_utc": 1598909778,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598909838.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598909838.jpg",
+      "timestamp_utc": 1598909838,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598909898.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598909898.jpg",
+      "timestamp_utc": 1598909898,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598909958.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598909958.jpg",
+      "timestamp_utc": 1598909958,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598910018.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598910018.jpg",
+      "timestamp_utc": 1598910018,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598910078.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598910078.jpg",
+      "timestamp_utc": 1598910078,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598910138.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598910138.jpg",
+      "timestamp_utc": 1598910138,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598910198.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598910198.jpg",
+      "timestamp_utc": 1598910198,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598910258.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598910258.jpg",
+      "timestamp_utc": 1598910258,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598910318.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598910318.jpg",
+      "timestamp_utc": 1598910318,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598910378.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598910378.jpg",
+      "timestamp_utc": 1598910378,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598910438.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598910438.jpg",
+      "timestamp_utc": 1598910438,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598910498.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598910498.jpg",
+      "timestamp_utc": 1598910498,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598910558.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598910558.jpg",
+      "timestamp_utc": 1598910558,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598910618.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598910618.jpg",
+      "timestamp_utc": 1598910618,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598910678.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598910678.jpg",
+      "timestamp_utc": 1598910678,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598910738.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598910738.jpg",
+      "timestamp_utc": 1598910738,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598910798.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598910798.jpg",
+      "timestamp_utc": 1598910798,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598910858.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598910858.jpg",
+      "timestamp_utc": 1598910858,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598910918.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598910918.jpg",
+      "timestamp_utc": 1598910918,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598910978.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598910978.jpg",
+      "timestamp_utc": 1598910978,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598911038.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598911038.jpg",
+      "timestamp_utc": 1598911038,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598911098.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598911098.jpg",
+      "timestamp_utc": 1598911098,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    },
+    {
+      "image_id": "figlib:20200831_FIRE_wc-n-mobo-c/1598911158.jpg",
+      "sequence_id": "20200831_FIRE_wc-n-mobo-c",
+      "image_path": "/scratch/nzafarm/wildfire_bulk/data/figlib_full315/images/20200831_FIRE_wc-n-mobo-c/1598911158.jpg",
+      "timestamp_utc": 1598911158,
+      "reason": "Author-listed filename has no signed visible-plume offset; onset unknown."
+    }
+  ],
+  "policy": "Retain unsigned author-listed frames for completeness, event review, and leakage audit; exclude them from temporal references. Do not invent onset or negative labels."
+}

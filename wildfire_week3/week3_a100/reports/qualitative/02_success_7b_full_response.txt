@@ -1,0 +1,4 @@
+The NOW image shows a faint, wispy plume of smoke rising from a point near the ground on the right side of the image, consistent with the appearance of smoke.
+
+SMOKE_PRESENT: true
+FINAL_JSON: [{"bbox_2d": [1745, 893, 1916, 1016], "label": "smoke"}]

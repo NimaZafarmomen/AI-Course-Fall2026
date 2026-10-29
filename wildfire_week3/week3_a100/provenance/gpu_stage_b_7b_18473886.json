@@ -1,0 +1,8 @@
+{
+  "action": "stage_b",
+  "gpu": "NVIDIA A100-PCIE-40GB",
+  "gpu_memory_bytes": 42404806656,
+  "job_id": "18473886",
+  "model": "7b",
+  "started_utc": "20261028T213742Z"
+}
