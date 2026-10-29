@@ -12,16 +12,6 @@ This repository contains the completed Week 3 experiments with Qwen2.5-VL-3B and
 
 The full release was inventoried, but **17 unresolved sequences were excluded**, leaving 298 included sequences. All 500 official test images remain. The included-sequence leakage audit passed; event review of all 315 sequences is still incomplete.
 
-## Start here
-
-- [Week 3 Word report](reports/Wildfire_Week3_Report.docx)
-- [Step A comparison table](results/week3_a100/reports/step_a_accuracy_and_localization.csv)
-- [Step B reference-gap sweep](results/week3_a100/reports/step_b_lag_sweep.csv)
-- [Full metrics, breakdowns and confidence intervals](results/week3_a100/reports/temporal_comparison.csv)
-- [Paired comparisons against controls](results/week3_a100/reports/paired_differences.csv)
-- [Ten qualitative examples and full responses](results/week3_a100/reports/qualitative/examples.md)
-- [Setup and reproduction instructions](docs/REPRODUCIBILITY.md)
-- [Where every artifact is stored](docs/ARTIFACTS.md)
 
 ## Methodology
 
