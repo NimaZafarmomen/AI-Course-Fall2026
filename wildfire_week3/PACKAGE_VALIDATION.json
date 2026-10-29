@@ -1,0 +1,28 @@
+{
+  "original_export_checksums_verified": 188,
+  "temporal_runs": 16,
+  "temporal_responses": 7654,
+  "headline_rows_and_CIs_reproduced": 52,
+  "official_frozen_manifest_unchanged": true,
+  "original_scientific_code_unchanged": true,
+  "document_changes": [
+    "Remove personal name and following separator from subtitle",
+    "Clear author metadata"
+  ],
+  "document_pages": 14,
+  "document_pages_2_to_14_pixel_identical": true,
+  "portable_launcher_checked": [
+    "CLI help",
+    "New output initialization",
+    "Existing output refusal",
+    "Protected evidence paths",
+    "All 500 frozen targets and 145 locked assignments preserved",
+    "315-row review map and 298 included-sequence decision resolution",
+    "Shell syntax",
+    "Documentation links"
+  ],
+  "new_gpu_inference_in_packaging_environment": false,
+  "source_dataset_and_model_weights_included": false,
+  "delivery_folder": "Week3",
+  "week3_package_note": "Dedicated subfolder for upload into the existing repository; report and experimental evidence unchanged."
+}

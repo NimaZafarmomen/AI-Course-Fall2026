@@ -1,0 +1,2 @@
+# CPU-only reproduction of the saved-output audit; Python 3.10-3.12.
+numpy==1.26.4

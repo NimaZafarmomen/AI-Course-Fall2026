@@ -1,0 +1,7 @@
+model,cohort,n,accuracy,false_alarms
+3b,full500,500,0.756,40
+3b,matched_k3,479,0.7494780793319415,38
+3b,matched_all_k,431,0.7378190255220418,31
+7b,full500,500,0.75,0
+7b,matched_k3,479,0.7390396659707724,0
+7b,matched_all_k,431,0.7099767981438515,0

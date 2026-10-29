@@ -1,0 +1,11 @@
+WEEK 3 GITHUB UPLOAD
+
+1. Extract Wildfire_Week3_GitHub_Upload.zip.
+2. Add its whole Week3 folder to your existing AI-Course-Fall2026 repository.
+3. Keep the folder structure: Week3/README.md, code/, scripts/, reports/, results/ and docs/.
+4. The Word report is Week3/reports/Wildfire_Week3_Report.docx.
+5. Run any commands in the README from inside Week3.
+
+Included: the completed Week 3 report; Python modules and A100 .sh job; all raw temporal predictions and run configurations; original frozen 500-image manifest; event/pairing audits; result tables and confidence intervals; full response text; qualitative figures; baseline references; logs; checksums; and CPU verification instructions.
+
+The Word report has no personal author name. Original scientific evidence retains its recorded provenance and exact bytes. Raw source datasets, model weights and dummy adapter weights are external.

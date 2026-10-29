@@ -1,0 +1,2 @@
+# Original scientific environment; use Python 3.11.
+-r code/requirements-week3.txt

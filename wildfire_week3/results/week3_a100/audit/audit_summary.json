@@ -1,0 +1,12 @@
+{
+  "checksums_passed": 188,
+  "temporal_runs": 16,
+  "temporal_responses": 7654,
+  "frozen_manifest_unchanged": true,
+  "all_raw_parses_and_projections_reproduced": true,
+  "all_per_image_scores_verified": true,
+  "independent_union_iou_verified": true,
+  "headline_rows_and_CIs_reproduced": 52,
+  "source_photographs_rechecked": false,
+  "sensitivity": "Post hoc explicit-label Markdown/order normalization; separate from locked primary results"
+}
