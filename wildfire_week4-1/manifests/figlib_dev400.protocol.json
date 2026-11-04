@@ -1,0 +1,92 @@
+{
+  "seed": 42,
+  "n": 400,
+  "positives": 200,
+  "negatives": 200,
+  "positives_per_size_bin": 40,
+  "subset_sha256": "48475afa8c972695d19e8b2962519e1770a591350742930ef22e75697c7b9f44",
+  "sources": {
+    "manifest": {
+      "path": "wildfire_week2/manifests/figlib500.all_splits.jsonl",
+      "sha256": "b2b449ecb6183ed2574b04d6a89e4a720327f1fb700f363fb3edbafdc41fb0a3"
+    },
+    "split_map": {
+      "path": "wildfire_week3/week3_a100/metadata/event_map_included298_resolved.csv",
+      "sha256": "a99e4a02168dbc0ca5b0a013af49e5137798e4e1ef6b0ea11a95fb8b90538bcd"
+    },
+    "excluded": {
+      "path": "wildfire_week3/week3_a100/metadata/excluded_sequences.csv",
+      "sha256": "9cf0ad0a5d2c72c9d490c7fe2f28741109ecc6fd82f4e3e50656dd97595cbb7c"
+    },
+    "test_manifest": {
+      "path": "wildfire_week2/manifests/figlib500.jsonl",
+      "sha256": "6ceedf8bf82c43fbfc133bdf65bc88c032635ccb822b8f41081c8642d0d2fd17"
+    }
+  },
+  "selection": "Validation only; round-robin over event groups and sequences within each class/size bin; seed-shuffled final order.",
+  "eligible_size_bins": {
+    "Large": 130,
+    "Medium": 103,
+    "No smoke": 515,
+    "Small": 75,
+    "Very Large": 94,
+    "Very Small": 48
+  },
+  "selected_size_bins": {
+    "Large": 40,
+    "Medium": 40,
+    "No smoke": 200,
+    "Small": 40,
+    "Very Large": 40,
+    "Very Small": 40
+  },
+  "source_validation_images": 1029,
+  "eligible_validation_images": 965,
+  "validation_rejections": {
+    "not_human_boxed_positive": 54,
+    "quality_flagged": 10
+  },
+  "selected_sequences": 13,
+  "selected_event_groups": 7,
+  "selected_images_per_event": {
+    "date:2017-06-09": 53,
+    "date:2017-09-01": 42,
+    "date:2017-10-21": 48,
+    "date:2018-06-02": 87,
+    "date:2018-07-26": 59,
+    "date:2019-05-29": 64,
+    "date:2019-06-29": 47
+  },
+  "selected_images_per_sequence": {
+    "20170609_FIRE_sm-n-mobo-c": 53,
+    "20170901_FIRE_om-s-mobo-c": 42,
+    "20171021_FIRE_pi-e-mobo-c": 48,
+    "20180602_Alison_sp-s-mobo-c": 20,
+    "20180602_Alison_sp-w-mobo-c": 12,
+    "20180602_FIRE_rm-n-mobo-c": 13,
+    "20180602_FIRE_smer-tcs8-mobo-c": 21,
+    "20180602_FIRE_smer-tcs9-mobo-c": 21,
+    "20180726_FIRE_so-n-mobo-c": 31,
+    "20180726_FIRE_so-w-mobo-c": 28,
+    "20190529_94Fire_lp-s-mobo-c": 29,
+    "20190529_94Fire_om-n-mobo-c": 35,
+    "20190629_FIRE_hp-n-mobo-c": 47
+  },
+  "excluded_sequence_count": 17,
+  "excluded_images_in_source": 0,
+  "excluded_images_in_dev": 0,
+  "checks": {
+    "source_matches_current_assignments": true,
+    "included_map_event_splits_disjoint": true,
+    "frozen_test_assignments_preserved": true,
+    "dev_test_image_overlap": 0,
+    "dev_train_test_event_overlap": 0,
+    "unique_dev_image_ids": 400
+  },
+  "limitations": [
+    "Uses the original 145-sequence manifest, not all 298 retained sequences; the latest map contains additional validation groups not sampled here.",
+    "The old Week 3 all_sequence_splits.csv is superseded for this selection by the included298 resolved map.",
+    "Source image paths are preserved; pixels, per-image hashes, near-duplicates and physical incident identities were not independently verified.",
+    "Selected validation samples must remain excluded from training; design decisions use dev, with the frozen test reserved for final evaluation."
+  ]
+}
