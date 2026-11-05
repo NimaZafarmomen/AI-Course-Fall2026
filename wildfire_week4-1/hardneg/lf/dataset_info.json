@@ -1,0 +1,58 @@
+{
+ "wf_hn_two_image_train": {
+  "file_name": "two_image_train.json",
+  "formatting": "sharegpt",
+  "columns": {
+   "messages": "messages",
+   "images": "images"
+  },
+  "tags": {
+   "role_tag": "role",
+   "content_tag": "content",
+   "user_tag": "user",
+   "assistant_tag": "assistant"
+  }
+ },
+ "wf_hn_single_frame_train": {
+  "file_name": "single_frame_train.json",
+  "formatting": "sharegpt",
+  "columns": {
+   "messages": "messages",
+   "images": "images"
+  },
+  "tags": {
+   "role_tag": "role",
+   "content_tag": "content",
+   "user_tag": "user",
+   "assistant_tag": "assistant"
+  }
+ },
+ "wf_hn_two_image_val": {
+  "file_name": "two_image_val.json",
+  "formatting": "sharegpt",
+  "columns": {
+   "messages": "messages",
+   "images": "images"
+  },
+  "tags": {
+   "role_tag": "role",
+   "content_tag": "content",
+   "user_tag": "user",
+   "assistant_tag": "assistant"
+  }
+ },
+ "wf_hn_single_frame_val": {
+  "file_name": "single_frame_val.json",
+  "formatting": "sharegpt",
+  "columns": {
+   "messages": "messages",
+   "images": "images"
+  },
+  "tags": {
+   "role_tag": "role",
+   "content_tag": "content",
+   "user_tag": "user",
+   "assistant_tag": "assistant"
+  }
+ }
+}

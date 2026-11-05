@@ -1,0 +1,211 @@
+{
+ "seed": 42,
+ "t_lo": 0.0,
+ "t_hi": 0.06752886730205279,
+ "lo_pct": 0.5,
+ "hi_pct": 0.9,
+ "shift_max_px512": 2.0,
+ "image_max_pixels": 1003520,
+ "threshold_basis": "6386 train pre-plume pairs with shift_px <= 2.0",
+ "scored_pairs": {
+  "train": 9432,
+  "val": 1182
+ },
+ "camera_motion_excluded": {
+  "train": 0,
+  "val": 0
+ },
+ "available_by_category": {
+  "train": {
+   "smoke_changed": 365,
+   "smoke_unchanged": 1322,
+   "clean_changed": 639,
+   "clean_unchanged": 3545,
+   "none (middle band)": 3561
+  },
+  "val": {
+   "smoke_changed": 19,
+   "smoke_unchanged": 249,
+   "clean_changed": 124,
+   "clean_unchanged": 414,
+   "none (middle band)": 376
+  }
+ },
+ "selected_by_category": {
+  "train": {
+   "smoke_changed": 365,
+   "smoke_unchanged": 365,
+   "clean_changed": 365,
+   "clean_unchanged": 365
+  },
+  "val": {
+   "smoke_changed": 19,
+   "smoke_unchanged": 19,
+   "clean_changed": 19,
+   "clean_unchanged": 19
+  }
+ },
+ "hard_negatives": {
+  "train": {
+   "count": 365,
+   "sequences": 35,
+   "event_groups": 20,
+   "gap_minutes": {
+    "1": 7,
+    "2": 19,
+    "3": 17,
+    "4": 42,
+    "5": 41,
+    "6": 52,
+    "7": 37,
+    "8": 52,
+    "9": 51,
+    "10": 47
+   },
+   "median_changed_fraction": 0.10404256781524927
+  },
+  "val": {
+   "count": 19,
+   "sequences": 6,
+   "event_groups": 5,
+   "gap_minutes": {
+    "1": 2,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 2,
+    "6": 4,
+    "7": 1,
+    "8": 5,
+    "10": 2
+   },
+   "median_changed_fraction": 0.09563700358072917
+  }
+ },
+ "sources": {},
+ "events": {
+  "train": [
+   "date:2016-06-04",
+   "date:2016-06-19",
+   "date:2016-07-11",
+   "date:2016-07-18",
+   "date:2016-11-13",
+   "date:2017-05-19",
+   "date:2017-06-13",
+   "date:2017-06-25",
+   "date:2017-06-27",
+   "date:2017-07-08",
+   "date:2017-07-11",
+   "date:2017-07-13",
+   "date:2017-08-21",
+   "date:2017-10-10",
+   "date:2017-10-26",
+   "date:2018-05-04",
+   "date:2018-05-17",
+   "date:2018-05-22",
+   "date:2018-06-05",
+   "date:2018-06-06",
+   "date:2018-06-12",
+   "date:2018-06-14",
+   "date:2018-07-06",
+   "date:2018-07-17",
+   "date:2018-07-23",
+   "date:2018-07-25",
+   "date:2018-07-27",
+   "date:2018-07-28",
+   "date:2019-07-12",
+   "date:2019-07-17",
+   "date:2019-07-28",
+   "date:2019-08-03",
+   "date:2019-08-05",
+   "date:2019-08-13",
+   "date:2019-08-25",
+   "date:2019-08-26",
+   "date:2019-10-03",
+   "date:2019-10-05",
+   "date:2019-10-06",
+   "date:2020-02-05",
+   "date:2020-06-01",
+   "event:2018-07-18-santa-ynez-west",
+   "event:2019-08-09-pinos-south",
+   "event:2019-08-25-san-miguel-west",
+   "event:2019-08-29-black-mountain-north",
+   "event:2019-08-29-pinos-east",
+   "event:2019-09-15-red-mountain-north",
+   "event:2019-10-03-otay-south",
+   "event:2020-06-11-skyline-san-diego",
+   "event:2020-06-14-drum-canyon",
+   "event:2020-06-18-otay-west-observed",
+   "event:2020-07-31-apple-2020",
+   "event:2020-08-08-olive-observed",
+   "event:2020-08-13-victoria-observed",
+   "event:2020-08-22-sloane",
+   "event:2020-08-28-border-west-of-otay",
+   "event:2020-08-29-mexico-east-of-otay",
+   "event:2020-10-13-cuyamaca-south",
+   "event:2020-11-05-round",
+   "event:2020-11-27-hawk",
+   "event:2020-12-16-chaparral-santee",
+   "event:2021-01-07-miguel",
+   "event:2021-02-04-toro-south",
+   "group:2019-09-24-25-conservative",
+   "group:2019-09-30-10-01-otay-border",
+   "group:2019-10-01-north-county-conservative",
+   "group:border-2019-08-14-conservative",
+   "group:holy-2018-conservative",
+   "group:mlo-2019-07-conservative",
+   "leakage:2020-03-06-generic-camera-cluster",
+   "leakage:2020-07-05-bm-w-wc-n",
+   "leakage:2020-08-06-springs-evening",
+   "leakage:2020-08-13-ranch2-skyline-context"
+  ],
+  "val": [
+   "cohort:2021-02-09-highpoint-toro",
+   "date:2017-06-09",
+   "date:2017-09-01",
+   "date:2017-10-21",
+   "date:2018-06-02",
+   "date:2018-07-26",
+   "date:2019-05-29",
+   "date:2019-06-29",
+   "event:2020-08-22-bratton",
+   "event:2021-07-11-woodson-east"
+  ]
+ },
+ "gap_minutes_all": {
+  "train": {
+   "1": 206,
+   "2": 142,
+   "3": 123,
+   "4": 141,
+   "5": 158,
+   "6": 139,
+   "7": 125,
+   "8": 145,
+   "9": 139,
+   "10": 142
+  },
+  "val": {
+   "1": 10,
+   "2": 12,
+   "3": 7,
+   "4": 7,
+   "5": 8,
+   "6": 8,
+   "7": 4,
+   "8": 11,
+   "9": 5,
+   "10": 4
+  }
+ },
+ "checks": {
+  "train_val_event_overlap": [],
+  "train_val_image_overlap": 0,
+  "train_val_image_or_reference_overlap": 0,
+  "splits_in_output": [
+   "train",
+   "val"
+  ]
+ },
+ "target_parser_roundtrip": "all generated assistant replies parse as ok/compliant/final with the exact boxes"
+}
