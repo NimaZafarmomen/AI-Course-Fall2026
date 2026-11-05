@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smoke frame review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f7;color:#20262d;font:15px system-ui,sans-serif}main{max-width:1600px;margin:auto;padding:26px}h1{font-size:23px;margin:0 0 6px}p{color:#59636d;margin:0 0 22px}.controls{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:20px}label{display:flex;gap:8px;align-items:center}select,button{font:inherit;border:1px solid #c4cbd2;background:white;border-radius:6px;padding:9px}select{max-width:100%}button{cursor:pointer}button:disabled{opacity:.4;cursor:default}input[type=range]{flex:1;min-width:150px;accent-color:#25725d}.navigation{display:flex;gap:12px;align-items:center;margin:0 0 18px}#position{min-width:75px;text-align:center;font-variant-numeric:tabular-nums}.comparison{display:grid;grid-template-columns:1fr 1fr;gap:18px}article{min-width:0;background:white;border:1px solid #dde1e5;border-radius:9px;overflow:hidden}header{padding:15px 17px;border-bottom:1px solid #e6e9eb;display:flex;align-items:center;justify-content:space-between;gap:8px}h2{font-size:16px;margin:0}.image-wrap{display:flex;align-items:center;justify-content:center;background:#e9edef;min-height:200px}a{display:block;width:100%;color:inherit}img{display:block;width:100%;height:60vh;object-fit:contain}.details{padding:13px 17px;font-size:13px;color:#58636e;line-height:1.7;overflow-wrap:anywhere}.badge{font-size:12px;background:#e2f1e9;color:#205c3f;padding:4px 9px;border-radius:20px;white-space:nowrap}.badge.rejected{color:#8a3f23;background:#fff0e5}#notice{padding:12px 0;color:#8a3f23}footer{margin-top:16px;font-size:13px;color:#66717c}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #75b7ff;outline-offset:2px}@media(max-width:700px){main{padding:16px}.comparison{grid-template-columns:1fr}img{height:auto;max-height:65vh}.controls label:first-child{display:block;width:100%}select{margin-top:6px;width:100%}}
+</style>
+<style>
+.review-tools{background:white;border:1px solid #dde1e5;border-radius:8px;padding:14px;margin-bottom:18px}.review-actions{display:flex;gap:9px;flex-wrap:wrap;align-items:center}.review-actions button[aria-pressed=true]{background:#205c3f;color:white;border-color:#205c3f}.counts{display:flex;gap:22px;flex-wrap:wrap;margin-bottom:12px;font-variant-numeric:tabular-nums}.review-actions input[type=file]{max-width:260px}#reviewMessage{margin-top:10px;color:#59636d;font-size:13px}#reviewLabel{margin-right:8px}#reviewFilter{width:auto;margin:0}
+</style>
+</head>
+<body>
+<main>
+<h1>Smoke frame review</h1>
+<p>Compare an earlier generated frame with its original annotated seed.</p>
+<div class="controls">
+  <label>Sequence <select id="sequence" aria-label="Sequence" disabled><option>Loading…</option></select></label>
+  <label><input id="acceptedOnly" type="checkbox"> Accepted frames only</label>
+  <span id="split"></span>
+  <label>Show <select id="reviewFilter"><option value="all">All frames</option><option value="reviewed">Reviewed</option><option value="unreviewed">Unreviewed</option></select></label>
+  <button id="randomFrame" disabled>Random frame</button>
+  <button id="randomEarlyFrame" disabled>Random 0–5 min frame</button>
+</div>
+<div class="review-tools">
+  <div class="counts" aria-live="polite"><strong id="totalReviewed">Reviewed: 0</strong><strong id="earlyReviewed">0–5 min reviewed: 0</strong><span id="labelCounts"></span></div>
+  <div class="review-actions">
+    <strong id="reviewLabel">Review this box:</strong>
+    <button class="judge" data-review="too small" aria-pressed="false" disabled>Too small</button>
+    <button class="judge" data-review="too large" aria-pressed="false" disabled>Too large</button>
+    <button class="judge" data-review="correct" aria-pressed="false" disabled>Correct</button>
+    <button id="clearReview" disabled>Clear review</button>
+    <button id="exportReviews" disabled>Export JSONL</button>
+    <label>Import JSONL <input id="importReviews" type="file" accept=".jsonl,.ndjson,application/x-ndjson" disabled></label>
+  </div>
+  <div id="reviewMessage" role="status">Reviews save in this browser. Export JSONL to keep a portable copy. Times are minutes since visible plume; early = 0 ≤ t &lt; 5.</div>
+</div>
+<div class="navigation">
+  <button id="previous" disabled>← Previous</button>
+  <input id="frame" type="range" min="0" max="0" value="0" aria-label="Generated frame" disabled>
+  <button id="next" disabled>Next →</button>
+  <span id="position" aria-live="polite">0 / 0</span>
+</div>
+<div id="notice" role="status"></div>
+<div class="comparison">
+  <article>
+    <header><h2 id="generatedTitle">Generated frame</h2><span id="status" class="badge"></span></header>
+    <div class="image-wrap"><a id="generatedLink" target="_blank" rel="noopener"><img id="generated" alt="Generated earlier frame with predicted box"></a></div>
+    <div id="generatedDetails" class="details"></div>
+  </article>
+  <article>
+    <header><h2 id="seedTitle">Seed frame</h2><span class="badge">Human seed</span></header>
+    <div class="image-wrap"><a id="seedLink" target="_blank" rel="noopener"><img id="seed" alt="Original seed frame with human box in cyan"></a></div>
+    <div id="seedDetails" class="details"></div>
+  </article>
+</div>
+<footer>Green = accepted SAM2 box · Cyan = human seed box. Confidence is SAM2 object presence, not label accuracy. Click an image for full size. Use ← / → to step through frames.</footer>
+</main>
+<script>
+const ReviewData=(()=>{
+  const labels=['too small','too large','correct'];
+  const key=row=>row.image_id;
+  function make(seq,frame,review){return {
+    sequence_name:seq.name,image_id:`figlib:${seq.name}/${frame.filename}`,
+    seed_image_id:`figlib:${seq.name}/${seq.seed.filename}`,
+    seed_frame_time_minutes:seq.seed.minutes,generated_frame_time_minutes:frame.minutes,review};}
+  function catalog(sequences){const map=new Map();for(const seq of sequences)for(const frame of seq.frames)
+    if(frame.accepted){const row=make(seq,frame,'correct');map.set(key(row),row);}return map;}
+  function validate(rows,known){
+    if(!Array.isArray(rows))throw Error('Expected review records.');
+    const result={};rows.forEach((row,i)=>{
+      const expected=known.get(row?.image_id);
+      if(!expected||!labels.includes(row.review))throw Error(`Record ${i+1}: unknown frame, missing box, or invalid review.`);
+      for(const field of ['sequence_name','seed_image_id','seed_frame_time_minutes','generated_frame_time_minutes'])
+        if(row[field]!==expected[field])throw Error(`Record ${i+1}: ${field} does not match the loaded results.`);
+      result[key(row)]={...expected,review:row.review};
+    });return result;
+  }
+  function parse(text,known){
+    const rows=text.replace(/^\uFEFF/,'').split(/\r?\n/).filter(line=>line.trim()).map((line,i)=>{
+      try{return JSON.parse(line);}catch{throw Error(`Invalid JSON on nonempty line ${i+1}.`);}
+    });return validate(rows,known);
+  }
+  function serialize(reviews){return Object.values(reviews)
+    .sort((a,b)=>a.sequence_name.localeCompare(b.sequence_name)||a.generated_frame_time_minutes-b.generated_frame_time_minutes)
+    .map(row=>JSON.stringify(row)).join('\n')+(Object.keys(reviews).length?'\n':'');}
+  function candidates(sequences,reviews,filter,early){
+    const pool=[];
+    sequences.forEach((seq,sequenceIndex)=>seq.frames.forEach(frame=>{
+      const reviewed=Boolean(reviews[`figlib:${seq.name}/${frame.filename}`]);
+      if(frame.accepted&&(!early||(frame.minutes>=0&&frame.minutes<5))&&
+          (filter==='all'||(filter==='reviewed'?reviewed:!reviewed)))pool.push({sequenceIndex,frame});
+    }));
+    return pool;
+  }
+  return {labels,key,make,catalog,validate,parse,serialize,candidates};
+})();
+</script>
+<script>
+const $=id=>document.getElementById(id);
+let sequences=[],frames=[],index=0;
+let reviews={},known=new Map();
+const storageKey='wildfire-sam2-reviews-v1';
+function currentSequence(){return sequences[Number($('sequence').value)];}
+function currentId(){const seq=currentSequence(),row=frames[index];return seq&&row?`figlib:${seq.name}/${row.filename}`:null;}
+function updateCounters(){
+  const rows=Object.values(reviews);
+  $('totalReviewed').textContent=`Reviewed: ${rows.length}`;
+  $('earlyReviewed').textContent=`0–5 min reviewed: ${rows.filter(r=>r.generated_frame_time_minutes>=0&&r.generated_frame_time_minutes<5).length}`;
+  $('labelCounts').textContent=ReviewData.labels.map(label=>`${label}: ${rows.filter(r=>r.review===label).length}`).join(' · ');
+  $('exportReviews').disabled=!rows.length;
+}
+function persist(){
+  try{localStorage.setItem(storageKey,JSON.stringify(Object.values(reviews)));return true;}
+  catch{$('reviewMessage').textContent='Browser storage is unavailable. Export JSONL before leaving this page.';return false;}
+}
+function filterFrames(){
+  const seq=currentSequence();if(!seq)return;
+  frames=seq.frames.filter(row=>{
+    const reviewed=Boolean(reviews[`figlib:${seq.name}/${row.filename}`]);
+    return (!$('acceptedOnly').checked||row.accepted)&&($('reviewFilter').value==='all'||($('reviewFilter').value==='reviewed'?reviewed:!reviewed));
+  });
+  index=Math.min(index,Math.max(0,frames.length-1));
+}
+const minutes=n=>`${Number(n).toFixed(2)} min`;
+const confidence=n=>`${(n*100).toFixed(1)}% confidence`;
+function showImage(id,link,src){$(id).hidden=!src;$(id).removeAttribute('src');$(link).removeAttribute('href');if(src){$(id).src=src;$(link).href=src;}}
+for(const id of ['generated','seed']) $(id).addEventListener('error',()=>{$('notice').textContent='An annotated image is missing. Check that the output folder includes annotated/*.jpg.';});
+function render(){
+  const row=frames[index];
+  $('frame').max=Math.max(0,frames.length-1);$('frame').value=index;$('frame').disabled=!frames.length;
+  $('previous').disabled=!row||index===0;$('next').disabled=!row||index===frames.length-1;
+  $('position').textContent=`${row?index+1:0} / ${frames.length}`;
+  $('notice').textContent=row?'':'No generated frames match this selection.';
+  showImage('generated','generatedLink',row?.image);
+  $('generatedTitle').textContent=row?`Generated · t = ${minutes(row.minutes)}`:'Generated frame';
+  $('generatedDetails').textContent=row?`${row.filename} · ${confidence(row.confidence)}${row.reason?' · '+row.reason.replaceAll('_',' '):''}`:'';
+  $('status').textContent=row?(row.accepted?'Accepted':'Rejected'):'';
+  $('status').className='badge'+(row&&!row.accepted?' rejected':'');
+  const review=reviews[currentId()];
+  document.querySelectorAll('.judge').forEach(button=>{button.disabled=!row?.accepted;button.setAttribute('aria-pressed',String(review?.review===button.dataset.review));});
+  $('clearReview').disabled=!review;
+  $('reviewLabel').textContent=!row?'Review this box:':!row.accepted?'No accepted box to review:':review?`Review: ${review.review}`:'Review this box:';
+  updateCounters();
+}
+function selectSequence(){
+  const seq=sequences[Number($('sequence').value)];if(!seq)return;
+  $('split').textContent=`${seq.split} · ${seq.frames.length} earlier frames`;
+  $('seedTitle').textContent=`Seed · t = ${minutes(seq.seed.minutes)}`;
+  $('seedDetails').textContent=`${seq.seed.filename} · Human box in cyan; SAM2 seed segmentation in green when accepted.`;
+  showImage('seed','seedLink',seq.seed.image);
+  index=0;filterFrames();render();
+}
+$('sequence').addEventListener('change',selectSequence);
+$('acceptedOnly').addEventListener('change',selectSequence);
+$('reviewFilter').addEventListener('change',selectSequence);
+function randomFrame(early){
+  let pool=ReviewData.candidates(sequences,reviews,$('reviewFilter').value,early);
+  if(pool.length>1)pool=pool.filter(item=>`figlib:${sequences[item.sequenceIndex].name}/${item.frame.filename}`!==currentId());
+  if(!pool.length){$('reviewMessage').textContent='No accepted frames match this random selection. Try changing Show to All frames.';return;}
+  const chosen=pool[Math.floor(Math.random()*pool.length)];
+  $('sequence').value=chosen.sequenceIndex;selectSequence();
+  index=frames.findIndex(frame=>frame.filename===chosen.frame.filename);render();
+  $('reviewMessage').textContent=`Random ${early?'0–5 minute ':''}accepted frame selected across all sequences (using the Show filter).`;
+}
+$('randomFrame').addEventListener('click',()=>randomFrame(false));
+$('randomEarlyFrame').addEventListener('click',()=>randomFrame(true));
+document.querySelectorAll('.judge').forEach(button=>button.addEventListener('click',()=>{
+  const seq=currentSequence(),row=frames[index];if(!row?.accepted)return;
+  const record=ReviewData.make(seq,row,button.dataset.review);reviews[record.image_id]=record;
+  const saved=persist();if(saved)$('reviewMessage').textContent=`Saved ${record.review}: ${row.filename}`;
+  filterFrames();render();
+}));
+$('clearReview').addEventListener('click',()=>{delete reviews[currentId()];if(persist())$('reviewMessage').textContent='Review removed.';filterFrames();render();});
+$('exportReviews').addEventListener('click',()=>{
+  const blob=new Blob([ReviewData.serialize(reviews)],{type:'application/x-ndjson;charset=utf-8'});
+  const link=document.createElement('a');const url=URL.createObjectURL(blob);link.href=url;
+  link.download=`sam2-reviews-${new Date().toISOString().slice(0,10)}.jsonl`;link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+});
+$('importReviews').addEventListener('change',async event=>{
+  const file=event.target.files[0];if(!file)return;
+  try{
+    const imported=ReviewData.parse(await file.text(),known);
+    reviews={...reviews,...imported};const saved=persist();filterFrames();render();
+    if(saved)$('reviewMessage').textContent=`Imported ${Object.keys(imported).length} unique reviews. Matching frame reviews were updated; others were kept.`;
+  }catch(error){$('reviewMessage').textContent=`Import rejected: ${error.message} No reviews were imported.`;}
+  finally{event.target.value='';}
+});
+$('frame').addEventListener('input',()=>{index=Number($('frame').value);render();});
+$('previous').addEventListener('click',()=>{if(index>0){index--;render();}});
+$('next').addEventListener('click',()=>{if(index<frames.length-1){index++;render();}});
+document.addEventListener('keydown',event=>{if(['SELECT','INPUT','TEXTAREA','BUTTON'].includes(event.target.tagName))return;if(event.key==='ArrowLeft'){$('previous').click();event.preventDefault();}if(event.key==='ArrowRight'){$('next').click();event.preventDefault();}});
+fetch('/api/sequences').then(response=>{if(!response.ok)throw Error('Unable to read results.');return response.json();}).then(data=>{
+  sequences=data;$('sequence').replaceChildren();
+  known=ReviewData.catalog(data);
+  try{reviews=ReviewData.validate(JSON.parse(localStorage.getItem(storageKey)||'[]'),known);}
+  catch{$('reviewMessage').textContent='Saved reviews could not be restored for these results. Import a matching JSONL file; the previous browser copy has not been changed.';}
+  $('importReviews').disabled=!data.length;
+  $('randomFrame').disabled=!data.length;
+  $('randomEarlyFrame').disabled=!data.length;
+  data.forEach((seq,i)=>{const option=document.createElement('option');option.value=i;option.textContent=seq.name;$('sequence').append(option);});
+  $('sequence').disabled=!data.length;
+  if(data.length)selectSequence();else{$('notice').textContent='No completed sequences found in the selected output folder.';}
+}).catch(error=>{$('notice').textContent=error.message+' Start scripts/serve_sam2_viewer.py and open its localhost URL.';});
+</script>
+</body>
+</html>
