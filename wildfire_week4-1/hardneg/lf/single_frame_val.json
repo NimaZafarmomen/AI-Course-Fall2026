@@ -1,0 +1,1902 @@
+[
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [1030, 492, 1055, 502], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20170901_FIRE_om-s-mobo-c/1504304319_+01080.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20170901_FIRE_om-s-mobo-c/1504304319_+01080.jpg",
+   "category": "smoke_changed",
+   "k": 7,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20190529_94Fire_om-n-mobo-c/1559165855_-01500.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20190529_94Fire_om-n-mobo-c/1559165855_-01500.jpg",
+   "category": "clean_unchanged",
+   "k": 7,
+   "split": "val",
+   "model_input_wh": [
+    1232,
+    812
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20200822_BrattonFire_lp-s-mobo-c/1598125625_-00540.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20200822_BrattonFire_lp-s-mobo-c/1598125625_-00540.jpg",
+   "category": "clean_changed",
+   "k": 5,
+   "split": "val",
+   "model_input_wh": [
+    1232,
+    812
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20210209_FIRE_hp-e-mobo-c/1612891827_-01140.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20210209_FIRE_hp-e-mobo-c/1612891827_-01140.jpg",
+   "category": "clean_changed",
+   "k": 6,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20180726_FIRE_so-n-mobo-c/1532622977_-00420.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20180726_FIRE_so-n-mobo-c/1532622977_-00420.jpg",
+   "category": "clean_unchanged",
+   "k": 1,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the centre looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [547, 463, 623, 495], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20170609_FIRE_sm-n-mobo-c/1497050667_+01020.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20170609_FIRE_sm-n-mobo-c/1497050667_+01020.jpg",
+   "category": "smoke_unchanged",
+   "k": 4,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [1015, 483, 1053, 503], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20170901_FIRE_om-s-mobo-c/1504303719_+00480.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20170901_FIRE_om-s-mobo-c/1504303719_+00480.jpg",
+   "category": "smoke_changed",
+   "k": 5,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20180602_FIRE_smer-tcs8-mobo-c/1527976795_-01440.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20180602_FIRE_smer-tcs8-mobo-c/1527976795_-01440.jpg",
+   "category": "clean_unchanged",
+   "k": 5,
+   "split": "val",
+   "model_input_wh": [
+    1232,
+    812
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20210209_FIRE_hp-e-mobo-c/1612891707_-01260.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20210209_FIRE_hp-e-mobo-c/1612891707_-01260.jpg",
+   "category": "clean_unchanged",
+   "k": 2,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20210209_FIRE_tp-w-mobo-c/1612893195_-01440.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20210209_FIRE_tp-w-mobo-c/1612893195_-01440.jpg",
+   "category": "clean_changed",
+   "k": 8,
+   "split": "val",
+   "model_input_wh": [
+    1232,
+    812
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20171021_FIRE_pi-e-mobo-c/1508615525_-00600.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20171021_FIRE_pi-e-mobo-c/1508615525_-00600.jpg",
+   "category": "clean_unchanged",
+   "k": 8,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20170609_FIRE_sm-n-mobo-c/1497048387_-01260.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20170609_FIRE_sm-n-mobo-c/1497048387_-01260.jpg",
+   "category": "clean_unchanged",
+   "k": 2,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20210209_FIRE_tp-w-mobo-c/1612892955_-01680.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20210209_FIRE_tp-w-mobo-c/1612892955_-01680.jpg",
+   "category": "clean_unchanged",
+   "k": 2,
+   "split": "val",
+   "model_input_wh": [
+    1232,
+    812
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [841, 374, 1075, 423], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20171021_FIRE_pi-e-mobo-c/1508617625_+01500.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20171021_FIRE_pi-e-mobo-c/1508617625_+01500.jpg",
+   "category": "smoke_unchanged",
+   "k": 8,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the left looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [135, 430, 194, 473], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20180602_Alison_sp-w-mobo-c/1527971492_+01500.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20180602_Alison_sp-w-mobo-c/1527971492_+01500.jpg",
+   "category": "smoke_unchanged",
+   "k": 5,
+   "split": "val",
+   "model_input_wh": [
+    1232,
+    812
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [1031, 383, 1112, 412], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20180602_Alison_sp-s-mobo-c/1527972030_+02040.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20180602_Alison_sp-s-mobo-c/1527972030_+02040.jpg",
+   "category": "smoke_unchanged",
+   "k": 6,
+   "split": "val",
+   "model_input_wh": [
+    1232,
+    812
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20200822_BrattonFire_lp-s-mobo-c/1598125685_-00480.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20200822_BrattonFire_lp-s-mobo-c/1598125685_-00480.jpg",
+   "category": "clean_changed",
+   "k": 8,
+   "split": "val",
+   "model_input_wh": [
+    1232,
+    812
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20180602_Alison_sp-w-mobo-c/1527969812_-00180.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20180602_Alison_sp-w-mobo-c/1527969812_-00180.jpg",
+   "category": "clean_unchanged",
+   "k": 2,
+   "split": "val",
+   "model_input_wh": [
+    1232,
+    812
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [999, 484, 1054, 503], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20170901_FIRE_om-s-mobo-c/1504304259_+01020.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20170901_FIRE_om-s-mobo-c/1504304259_+01020.jpg",
+   "category": "smoke_changed",
+   "k": 8,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20190629_FIRE_hp-n-mobo-c/1561832425_-00900.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20190629_FIRE_hp-n-mobo-c/1561832425_-00900.jpg",
+   "category": "clean_changed",
+   "k": 6,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20210711_FIRE_wc-e-mobo-c/1626025014_-01140.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20210711_FIRE_wc-e-mobo-c/1626025014_-01140.jpg",
+   "category": "clean_changed",
+   "k": 8,
+   "split": "val",
+   "model_input_wh": [
+    1232,
+    812
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20170901_FIRE_om-s-mobo-c/1504300959_-02280.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20170901_FIRE_om-s-mobo-c/1504300959_-02280.jpg",
+   "category": "clean_changed",
+   "k": 1,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [1020, 499, 1030, 506], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20170901_FIRE_om-s-mobo-c/1504303359_+00120.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20170901_FIRE_om-s-mobo-c/1504303359_+00120.jpg",
+   "category": "smoke_changed",
+   "k": 8,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [843, 383, 994, 417], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20171021_FIRE_pi-e-mobo-c/1508616845_+00720.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20171021_FIRE_pi-e-mobo-c/1508616845_+00720.jpg",
+   "category": "smoke_unchanged",
+   "k": 1,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [1034, 491, 1055, 502], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20170901_FIRE_om-s-mobo-c/1504304019_+00780.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20170901_FIRE_om-s-mobo-c/1504304019_+00780.jpg",
+   "category": "smoke_changed",
+   "k": 8,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20180726_FIRE_so-n-mobo-c/1532622197_-01200.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20180726_FIRE_so-n-mobo-c/1532622197_-01200.jpg",
+   "category": "clean_unchanged",
+   "k": 6,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [1019, 488, 1043, 502], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20170901_FIRE_om-s-mobo-c/1504303959_+00720.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20170901_FIRE_om-s-mobo-c/1504303959_+00720.jpg",
+   "category": "smoke_changed",
+   "k": 6,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20190529_94Fire_lp-s-mobo-c/1559166785_-00600.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20190529_94Fire_lp-s-mobo-c/1559166785_-00600.jpg",
+   "category": "clean_unchanged",
+   "k": 1,
+   "split": "val",
+   "model_input_wh": [
+    1232,
+    812
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [1084, 300, 1142, 338], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20180726_FIRE_so-w-mobo-c/1532623643_+00240.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20180726_FIRE_so-w-mobo-c/1532623643_+00240.jpg",
+   "category": "smoke_unchanged",
+   "k": 9,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [1025, 482, 1054, 502], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20170901_FIRE_om-s-mobo-c/1504304079_+00840.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20170901_FIRE_om-s-mobo-c/1504304079_+00840.jpg",
+   "category": "smoke_changed",
+   "k": 10,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [1033, 489, 1063, 504], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20170901_FIRE_om-s-mobo-c/1504303239_+00000.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20170901_FIRE_om-s-mobo-c/1504303239_+00000.jpg",
+   "category": "smoke_changed",
+   "k": 2,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [1037, 488, 1056, 504], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20170901_FIRE_om-s-mobo-c/1504303479_+00240.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20170901_FIRE_om-s-mobo-c/1504303479_+00240.jpg",
+   "category": "smoke_changed",
+   "k": 9,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [1003, 479, 1054, 502], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20170901_FIRE_om-s-mobo-c/1504303599_+00360.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20170901_FIRE_om-s-mobo-c/1504303599_+00360.jpg",
+   "category": "smoke_changed",
+   "k": 5,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [964, 422, 1183, 499], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20190529_94Fire_om-n-mobo-c/1559169455_+02100.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20190529_94Fire_om-n-mobo-c/1559169455_+02100.jpg",
+   "category": "smoke_unchanged",
+   "k": 10,
+   "split": "val",
+   "model_input_wh": [
+    1232,
+    812
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [1101, 308, 1145, 350], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20180726_FIRE_so-w-mobo-c/1532623403_+00000.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20180726_FIRE_so-w-mobo-c/1532623403_+00000.jpg",
+   "category": "smoke_unchanged",
+   "k": 3,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [1031, 490, 1053, 503], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20170901_FIRE_om-s-mobo-c/1504304499_+01260.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20170901_FIRE_om-s-mobo-c/1504304499_+01260.jpg",
+   "category": "smoke_changed",
+   "k": 9,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20200822_BrattonFire_lp-s-mobo-c/1598125325_-00840.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20200822_BrattonFire_lp-s-mobo-c/1598125325_-00840.jpg",
+   "category": "clean_changed",
+   "k": 4,
+   "split": "val",
+   "model_input_wh": [
+    1232,
+    812
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20210711_FIRE_wc-e-mobo-c/1626025794_-00360.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20210711_FIRE_wc-e-mobo-c/1626025794_-00360.jpg",
+   "category": "clean_changed",
+   "k": 5,
+   "split": "val",
+   "model_input_wh": [
+    1232,
+    812
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [961, 421, 1206, 499], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20190529_94Fire_om-n-mobo-c/1559168975_+01620.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20190529_94Fire_om-n-mobo-c/1559168975_+01620.jpg",
+   "category": "smoke_unchanged",
+   "k": 3,
+   "split": "val",
+   "model_input_wh": [
+    1232,
+    812
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the centre looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [521, 447, 632, 493], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20170609_FIRE_sm-n-mobo-c/1497050847_+01200.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20170609_FIRE_sm-n-mobo-c/1497050847_+01200.jpg",
+   "category": "smoke_unchanged",
+   "k": 4,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the left looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [34, 353, 69, 376], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20180726_FIRE_so-n-mobo-c/1532623457_+00060.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20180726_FIRE_so-n-mobo-c/1532623457_+00060.jpg",
+   "category": "smoke_unchanged",
+   "k": 3,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20190629_FIRE_hp-n-mobo-c/1561831285_-02040.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20190629_FIRE_hp-n-mobo-c/1561831285_-02040.jpg",
+   "category": "clean_changed",
+   "k": 6,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20190629_FIRE_hp-n-mobo-c/1561832485_-00840.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20190629_FIRE_hp-n-mobo-c/1561832485_-00840.jpg",
+   "category": "clean_changed",
+   "k": 8,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the left looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [302, 413, 404, 444], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20190629_FIRE_hp-n-mobo-c/1561834645_+01320.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20190629_FIRE_hp-n-mobo-c/1561834645_+01320.jpg",
+   "category": "smoke_changed",
+   "k": 1,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [1036, 492, 1053, 504], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20170901_FIRE_om-s-mobo-c/1504304379_+01140.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20170901_FIRE_om-s-mobo-c/1504304379_+01140.jpg",
+   "category": "smoke_changed",
+   "k": 2,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20190529_94Fire_lp-s-mobo-c/1559167265_-00120.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20190529_94Fire_lp-s-mobo-c/1559167265_-00120.jpg",
+   "category": "clean_unchanged",
+   "k": 7,
+   "split": "val",
+   "model_input_wh": [
+    1232,
+    812
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [842, 374, 1134, 419], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20171021_FIRE_pi-e-mobo-c/1508618525_+02400.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20171021_FIRE_pi-e-mobo-c/1508618525_+02400.jpg",
+   "category": "smoke_unchanged",
+   "k": 1,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the centre looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [370, 409, 559, 471], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20180602_FIRE_rm-n-mobo-c/1527980400_+01860.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20180602_FIRE_rm-n-mobo-c/1527980400_+01860.jpg",
+   "category": "smoke_unchanged",
+   "k": 3,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the left looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [304, 415, 409, 442], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20190629_FIRE_hp-n-mobo-c/1561834765_+01440.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20190629_FIRE_hp-n-mobo-c/1561834765_+01440.jpg",
+   "category": "smoke_unchanged",
+   "k": 1,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [1017, 488, 1053, 502], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20170901_FIRE_om-s-mobo-c/1504304199_+00960.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20170901_FIRE_om-s-mobo-c/1504304199_+00960.jpg",
+   "category": "smoke_changed",
+   "k": 2,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20180602_FIRE_rm-n-mobo-c/1527976980_-01560.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20180602_FIRE_rm-n-mobo-c/1527976980_-01560.jpg",
+   "category": "clean_unchanged",
+   "k": 2,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20171021_FIRE_pi-e-mobo-c/1508615345_-00780.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20171021_FIRE_pi-e-mobo-c/1508615345_-00780.jpg",
+   "category": "clean_unchanged",
+   "k": 9,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20210711_FIRE_wc-e-mobo-c/1626025554_-00600.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20210711_FIRE_wc-e-mobo-c/1626025554_-00600.jpg",
+   "category": "clean_changed",
+   "k": 7,
+   "split": "val",
+   "model_input_wh": [
+    1232,
+    812
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20180602_Alison_sp-s-mobo-c/1527968130_-01860.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20180602_Alison_sp-s-mobo-c/1527968130_-01860.jpg",
+   "category": "clean_unchanged",
+   "k": 4,
+   "split": "val",
+   "model_input_wh": [
+    1232,
+    812
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [1025, 480, 1055, 503], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20170901_FIRE_om-s-mobo-c/1504303539_+00300.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20170901_FIRE_om-s-mobo-c/1504303539_+00300.jpg",
+   "category": "smoke_changed",
+   "k": 9,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [1018, 488, 1054, 502], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20170901_FIRE_om-s-mobo-c/1504304139_+00900.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20170901_FIRE_om-s-mobo-c/1504304139_+00900.jpg",
+   "category": "smoke_changed",
+   "k": 4,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [1013, 480, 1052, 504], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20170901_FIRE_om-s-mobo-c/1504303899_+00660.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20170901_FIRE_om-s-mobo-c/1504303899_+00660.jpg",
+   "category": "smoke_changed",
+   "k": 4,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20170901_FIRE_om-s-mobo-c/1504301559_-01680.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20170901_FIRE_om-s-mobo-c/1504301559_-01680.jpg",
+   "category": "clean_changed",
+   "k": 2,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20190629_FIRE_hp-n-mobo-c/1561831345_-01980.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20190629_FIRE_hp-n-mobo-c/1561831345_-01980.jpg",
+   "category": "clean_changed",
+   "k": 3,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [832, 368, 1133, 416], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20171021_FIRE_pi-e-mobo-c/1508617865_+01740.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20171021_FIRE_pi-e-mobo-c/1508617865_+01740.jpg",
+   "category": "smoke_unchanged",
+   "k": 4,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20210209_FIRE_hp-e-mobo-c/1612891767_-01200.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20210209_FIRE_hp-e-mobo-c/1612891767_-01200.jpg",
+   "category": "clean_changed",
+   "k": 6,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20180726_FIRE_so-w-mobo-c/1532623223_-00180.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20180726_FIRE_so-w-mobo-c/1532623223_-00180.jpg",
+   "category": "clean_unchanged",
+   "k": 2,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20171021_FIRE_pi-e-mobo-c/1508613905_-02220.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20171021_FIRE_pi-e-mobo-c/1508613905_-02220.jpg",
+   "category": "clean_unchanged",
+   "k": 3,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20210209_FIRE_tp-w-mobo-c/1612892295_-02340.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20210209_FIRE_tp-w-mobo-c/1612892295_-02340.jpg",
+   "category": "clean_changed",
+   "k": 1,
+   "split": "val",
+   "model_input_wh": [
+    1232,
+    812
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20210711_FIRE_wc-e-mobo-c/1626025494_-00660.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20210711_FIRE_wc-e-mobo-c/1626025494_-00660.jpg",
+   "category": "clean_changed",
+   "k": 8,
+   "split": "val",
+   "model_input_wh": [
+    1232,
+    812
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20210209_FIRE_hp-e-mobo-c/1612892007_-00960.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20210209_FIRE_hp-e-mobo-c/1612892007_-00960.jpg",
+   "category": "clean_unchanged",
+   "k": 2,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the left looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [2, 343, 214, 394], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20180602_FIRE_smer-tcs8-mobo-c/1527980395_+02160.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20180602_FIRE_smer-tcs8-mobo-c/1527980395_+02160.jpg",
+   "category": "smoke_unchanged",
+   "k": 1,
+   "split": "val",
+   "model_input_wh": [
+    1232,
+    812
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the centre looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [552, 463, 614, 491], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20170609_FIRE_sm-n-mobo-c/1497050727_+01080.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20170609_FIRE_sm-n-mobo-c/1497050727_+01080.jpg",
+   "category": "smoke_unchanged",
+   "k": 3,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [1026, 489, 1056, 502], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20170901_FIRE_om-s-mobo-c/1504304439_+01200.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20170901_FIRE_om-s-mobo-c/1504304439_+01200.jpg",
+   "category": "smoke_changed",
+   "k": 8,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the left looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [4, 280, 149, 384], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20180726_FIRE_so-n-mobo-c/1532625137_+01740.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20180726_FIRE_so-n-mobo-c/1532625137_+01740.jpg",
+   "category": "smoke_unchanged",
+   "k": 1,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [1019, 487, 1054, 502], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20170901_FIRE_om-s-mobo-c/1504303659_+00420.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20170901_FIRE_om-s-mobo-c/1504303659_+00420.jpg",
+   "category": "smoke_changed",
+   "k": 2,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20200822_BrattonFire_lp-s-mobo-c/1598125445_-00720.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20200822_BrattonFire_lp-s-mobo-c/1598125445_-00720.jpg",
+   "category": "clean_changed",
+   "k": 10,
+   "split": "val",
+   "model_input_wh": [
+    1232,
+    812
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20170609_FIRE_sm-n-mobo-c/1497048747_-00900.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20170609_FIRE_sm-n-mobo-c/1497048747_-00900.jpg",
+   "category": "clean_unchanged",
+   "k": 6,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: A region in the right looks like a plume. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [677, 451, 1023, 536], \"label\": \"smoke\"}]"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20190529_94Fire_lp-s-mobo-c/1559169605_+02220.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20190529_94Fire_lp-s-mobo-c/1559169605_+02220.jpg",
+   "category": "smoke_unchanged",
+   "k": 5,
+   "split": "val",
+   "model_input_wh": [
+    1232,
+    812
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20170901_FIRE_om-s-mobo-c/1504302939_-00300.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20170901_FIRE_om-s-mobo-c/1504302939_-00300.jpg",
+   "category": "clean_changed",
+   "k": 10,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ },
+ {
+  "messages": [
+   {
+    "role": "user",
+    "content": "<image>\nThis image is a single frame (NOW) from a fixed camera. Answer in three steps, keeping the description brief. Step 1: Describe any region that looks like a new or growing plume, such as a new or enlarging region, or say that there is none. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+   },
+   {
+    "role": "assistant",
+    "content": "Step 1: No region looks like a new or growing plume. Step 2: There is nothing to classify as smoke. Step 3: []"
+   }
+  ],
+  "images": [
+   "/scratch/mengelh/Wildfire VLM/data/figlib/seq/20170609_FIRE_sm-n-mobo-c/1497049407_-00240.jpg"
+  ],
+  "meta": {
+   "image_id": "figlib:20170609_FIRE_sm-n-mobo-c/1497049407_-00240.jpg",
+   "category": "clean_unchanged",
+   "k": 5,
+   "split": "val",
+   "model_input_wh": [
+    1148,
+    868
+   ]
+  }
+ }
+]

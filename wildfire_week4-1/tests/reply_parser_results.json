@@ -1,0 +1,315 @@
+{
+ "cases": 50,
+ "passed": 50,
+ "failed": 0,
+ "by_expected_status": {
+  "ok": "27/27",
+  "no_final_json": "6/6",
+  "truncated_answer": "3/3",
+  "invalid_structure": "8/8",
+  "invalid_number": "4/4",
+  "invalid_geometry": "2/2"
+ },
+ "results": [
+  {
+   "case": "01 one smoke box",
+   "expected_status": "ok",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "02 empty array",
+   "expected_status": "ok",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "03 two boxes",
+   "expected_status": "ok",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "04 json code fence",
+   "expected_status": "ok",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "05 plain code fence",
+   "expected_status": "ok",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "06 empty array in fence",
+   "expected_status": "ok",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "07 float coordinates",
+   "expected_status": "ok",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "08 scientific notation",
+   "expected_status": "ok",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "09 box far outside any image is still valid",
+   "expected_status": "ok",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "10 extra keys ignored",
+   "expected_status": "ok",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "11 label missing is kept",
+   "expected_status": "ok",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "12 label null is kept",
+   "expected_status": "ok",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "13 label Smoke (case)",
+   "expected_status": "ok",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "14 unicode prose",
+   "expected_status": "ok",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "15 whitespace after answer",
+   "expected_status": "ok",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "16 bare box lists",
+   "expected_status": "ok",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "17 single object, no array",
+   "expected_status": "ok",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "18 single object with other label",
+   "expected_status": "ok",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "19 non-smoke label dropped",
+   "expected_status": "ok",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "20 mixed smoke and cloud",
+   "expected_status": "ok",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "21 empty-string label dropped",
+   "expected_status": "ok",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "22 text after the answer",
+   "expected_status": "ok",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "23 earlier [] then box",
+   "expected_status": "ok",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "24 earlier box then []",
+   "expected_status": "ok",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "25 prose brackets before answer",
+   "expected_status": "ok",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "26 answer sentence ending in []",
+   "expected_status": "ok",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "27 prose object before answer",
+   "expected_status": "ok",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "28 prose only",
+   "expected_status": "no_final_json",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "29 empty reply",
+   "expected_status": "no_final_json",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "30 whitespace reply",
+   "expected_status": "no_final_json",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "31 classification word only",
+   "expected_status": "no_final_json",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "32 object without bbox_2d",
+   "expected_status": "no_final_json",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "33 steps but no step 3 json",
+   "expected_status": "no_final_json",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "34 cut off inside first box",
+   "expected_status": "truncated_answer",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "35 earlier [] then cut-off box",
+   "expected_status": "truncated_answer",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "36 complete box then cut-off second",
+   "expected_status": "truncated_answer",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "37 single-quoted python repr",
+   "expected_status": "invalid_structure",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "38 trailing comma is not repaired",
+   "expected_status": "invalid_structure",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "39 wrong key box",
+   "expected_status": "invalid_structure",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "40 three coordinates",
+   "expected_status": "invalid_structure",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "41 five coordinates",
+   "expected_status": "invalid_structure",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "42 array of strings",
+   "expected_status": "invalid_structure",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "43 flat four numbers in prose",
+   "expected_status": "invalid_structure",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "44 doubly nested box",
+   "expected_status": "invalid_structure",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "45 string coordinates",
+   "expected_status": "invalid_number",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "46 null coordinate",
+   "expected_status": "invalid_number",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "47 boolean coordinate",
+   "expected_status": "invalid_number",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "48 NaN coordinate",
+   "expected_status": "invalid_number",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "49 x2 before x1",
+   "expected_status": "invalid_geometry",
+   "pass": true,
+   "errors": []
+  },
+  {
+   "case": "50 one bad box voids the reply",
+   "expected_status": "invalid_geometry",
+   "pass": true,
+   "errors": []
+  }
+ ]
+}
