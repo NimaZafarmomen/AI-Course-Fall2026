@@ -1,0 +1,20 @@
+{
+ "hint": "change",
+ "adapter": null,
+ "n": 400,
+ "positives": 200,
+ "negatives": 200,
+ "accuracy": 0.6775,
+ "smoke_recall": 0.68,
+ "false_alarms": "65 / 200",
+ "false_alarm_rate": 0.325,
+ "positive_miou": 0.07152075203850895,
+ "localization_hit_rate": 0.455,
+ "invalid_replies": 1,
+ "targets_without_reference_no_hint": 3,
+ "hint_k_counts": {
+  "3": 383,
+  "1": 14,
+  "None": 3
+ }
+}

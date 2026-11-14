@@ -1,0 +1,14 @@
+{
+ "hint": "none",
+ "adapter": null,
+ "n": 400,
+ "positives": 200,
+ "negatives": 200,
+ "accuracy": 0.72,
+ "smoke_recall": 0.53,
+ "false_alarms": "18 / 200",
+ "false_alarm_rate": 0.09,
+ "positive_miou": 0.13607402689258738,
+ "localization_hit_rate": 0.475,
+ "invalid_replies": 2
+}
