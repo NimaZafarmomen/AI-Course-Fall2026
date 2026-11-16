@@ -1,0 +1,22 @@
+{
+ "train": {
+  "kept": 2412,
+  "of": 3075,
+  "breakdown": {
+   "human_original|kept=True": 1268,
+   "sam2_hindsight_reviewed_correct|kept=False": 1,
+   "human_seed|kept=True": 23,
+   "negative_hard|kept=False": 662,
+   "negative_ordinary|kept=True": 1121
+  }
+ },
+ "val": {
+  "kept": 364,
+  "of": 383,
+  "breakdown": {
+   "human_original|kept=True": 200,
+   "negative_hard|kept=False": 19,
+   "negative_ordinary|kept=True": 164
+  }
+ }
+}

@@ -1,0 +1,923 @@
+[INFO|hub.py:411] 2026-11-16 15:28:58,938 >> Offline mode: forcing local_files_only=True
+[INFO|tokenization_utils_base.py:1879] 2026-11-16 15:28:58,964 >> Offline mode: forcing local_files_only=True
+[INFO|tokenization_utils_base.py:2021] 2026-11-16 15:28:58,969 >> loading file vocab.json
+[INFO|tokenization_utils_base.py:2021] 2026-11-16 15:28:58,969 >> loading file merges.txt
+[INFO|tokenization_utils_base.py:2021] 2026-11-16 15:28:58,969 >> loading file tokenizer.json
+[INFO|tokenization_utils_base.py:2021] 2026-11-16 15:28:58,969 >> loading file added_tokens.json
+[INFO|tokenization_utils_base.py:2021] 2026-11-16 15:28:58,969 >> loading file special_tokens_map.json
+[INFO|tokenization_utils_base.py:2021] 2026-11-16 15:28:58,969 >> loading file tokenizer_config.json
+[INFO|tokenization_utils_base.py:2021] 2026-11-16 15:28:58,969 >> loading file chat_template.jinja
+[INFO|tokenization_utils_base.py:2299] 2026-11-16 15:28:59,274 >> Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+[INFO|hub.py:411] 2026-11-16 15:28:59,274 >> Offline mode: forcing local_files_only=True
+[INFO|hub.py:411] 2026-11-16 15:28:59,275 >> Offline mode: forcing local_files_only=True
+[INFO|image_processing_base.py:323] 2026-11-16 15:28:59,276 >> Offline mode: forcing local_files_only=True
+[INFO|image_processing_base.py:378] 2026-11-16 15:28:59,279 >> loading configuration file /scratch/apergan/models/Qwen2.5-VL-3B-Instruct/preprocessor_config.json
+[INFO|image_processing_base.py:323] 2026-11-16 15:28:59,293 >> Offline mode: forcing local_files_only=True
+[INFO|image_processing_base.py:378] 2026-11-16 15:28:59,293 >> loading configuration file /scratch/apergan/models/Qwen2.5-VL-3B-Instruct/preprocessor_config.json
+[INFO|image_processing_base.py:433] 2026-11-16 15:28:59,318 >> Image processor Qwen2VLImageProcessorFast {
+  "crop_size": null,
+  "data_format": "channels_first",
+  "default_to_square": true,
+  "device": null,
+  "do_center_crop": null,
+  "do_convert_rgb": true,
+  "do_normalize": true,
+  "do_rescale": true,
+  "do_resize": true,
+  "image_mean": [
+    0.48145466,
+    0.4578275,
+    0.40821073
+  ],
+  "image_processor_type": "Qwen2VLImageProcessorFast",
+  "image_std": [
+    0.26862954,
+    0.26130258,
+    0.27577711
+  ],
+  "input_data_format": null,
+  "max_pixels": 12845056,
+  "merge_size": 2,
+  "min_pixels": 3136,
+  "patch_size": 14,
+  "processor_class": "Qwen2_5_VLProcessor",
+  "resample": 3,
+  "rescale_factor": 0.00392156862745098,
+  "return_tensors": null,
+  "size": {
+    "longest_edge": 12845056,
+    "shortest_edge": 3136
+  },
+  "temporal_patch_size": 2
+}
+
+[INFO|tokenization_utils_base.py:1879] 2026-11-16 15:28:59,318 >> Offline mode: forcing local_files_only=True
+[INFO|tokenization_utils_base.py:2021] 2026-11-16 15:28:59,319 >> loading file vocab.json
+[INFO|tokenization_utils_base.py:2021] 2026-11-16 15:28:59,319 >> loading file merges.txt
+[INFO|tokenization_utils_base.py:2021] 2026-11-16 15:28:59,319 >> loading file tokenizer.json
+[INFO|tokenization_utils_base.py:2021] 2026-11-16 15:28:59,319 >> loading file added_tokens.json
+[INFO|tokenization_utils_base.py:2021] 2026-11-16 15:28:59,319 >> loading file special_tokens_map.json
+[INFO|tokenization_utils_base.py:2021] 2026-11-16 15:28:59,319 >> loading file tokenizer_config.json
+[INFO|tokenization_utils_base.py:2021] 2026-11-16 15:28:59,319 >> loading file chat_template.jinja
+[INFO|tokenization_utils_base.py:2299] 2026-11-16 15:28:59,555 >> Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+[INFO|video_processing_utils.py:551] 2026-11-16 15:28:59,558 >> Offline mode: forcing local_files_only=True
+[WARNING|logging.py:328] 2026-11-16 15:28:59,559 >> You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+[INFO|video_processing_utils.py:627] 2026-11-16 15:28:59,559 >> loading configuration file /scratch/apergan/models/Qwen2.5-VL-3B-Instruct/preprocessor_config.json
+[INFO|hub.py:411] 2026-11-16 15:28:59,559 >> Offline mode: forcing local_files_only=True
+[INFO|configuration_utils.py:696] 2026-11-16 15:28:59,560 >> loading configuration file /scratch/apergan/models/Qwen2.5-VL-3B-Instruct/config.json
+[INFO|configuration_utils.py:770] 2026-11-16 15:28:59,564 >> Model config Qwen2_5_VLConfig {
+  "architectures": [
+    "Qwen2_5_VLForConditionalGeneration"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 2048,
+  "image_token_id": 151655,
+  "initializer_range": 0.02,
+  "intermediate_size": 11008,
+  "max_position_embeddings": 128000,
+  "max_window_layers": 70,
+  "model_type": "qwen2_5_vl",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 36,
+  "num_key_value_heads": 2,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": {
+    "mrope_section": [
+      16,
+      24,
+      24
+    ],
+    "rope_type": "default",
+    "type": "default"
+  },
+  "rope_theta": 1000000.0,
+  "sliding_window": 32768,
+  "text_config": {
+    "architectures": [
+      "Qwen2_5_VLForConditionalGeneration"
+    ],
+    "attention_dropout": 0.0,
+    "bos_token_id": 151643,
+    "eos_token_id": 151645,
+    "hidden_act": "silu",
+    "hidden_size": 2048,
+    "image_token_id": null,
+    "initializer_range": 0.02,
+    "intermediate_size": 11008,
+    "max_position_embeddings": 128000,
+    "max_window_layers": 70,
+    "model_type": "qwen2_5_vl_text",
+    "num_attention_heads": 16,
+    "num_hidden_layers": 36,
+    "num_key_value_heads": 2,
+    "rms_norm_eps": 1e-06,
+    "rope_scaling": {
+      "mrope_section": [
+        16,
+        24,
+        24
+      ],
+      "rope_type": "default",
+      "type": "default"
+    },
+    "rope_theta": 1000000.0,
+    "sliding_window": 32768,
+    "tie_word_embeddings": true,
+    "torch_dtype": "bfloat16",
+    "use_cache": true,
+    "use_sliding_window": false,
+    "video_token_id": null,
+    "vision_end_token_id": 151653,
+    "vision_start_token_id": 151652,
+    "vision_token_id": 151654,
+    "vocab_size": 151936
+  },
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.52.4",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "video_token_id": 151656,
+  "vision_config": {
+    "depth": 32,
+    "fullatt_block_indexes": [
+      7,
+      15,
+      23,
+      31
+    ],
+    "hidden_act": "silu",
+    "hidden_size": 1280,
+    "in_channels": 3,
+    "in_chans": 3,
+    "initializer_range": 0.02,
+    "intermediate_size": 3420,
+    "model_type": "qwen2_5_vl",
+    "num_heads": 16,
+    "out_hidden_size": 2048,
+    "patch_size": 14,
+    "spatial_merge_size": 2,
+    "spatial_patch_size": 14,
+    "temporal_patch_size": 2,
+    "tokens_per_second": 2,
+    "window_size": 112
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652,
+  "vision_token_id": 151654,
+  "vocab_size": 151936
+}
+
+[INFO|video_processing_utils.py:551] 2026-11-16 15:28:59,567 >> Offline mode: forcing local_files_only=True
+[INFO|video_processing_utils.py:627] 2026-11-16 15:28:59,568 >> loading configuration file /scratch/apergan/models/Qwen2.5-VL-3B-Instruct/preprocessor_config.json
+[INFO|video_processing_utils.py:683] 2026-11-16 15:28:59,568 >> Video processor Qwen2VLVideoProcessor {
+  "_valid_kwargs_names": [
+    "do_convert_rgb",
+    "do_resize",
+    "size",
+    "size_divisor",
+    "default_to_square",
+    "resample",
+    "do_rescale",
+    "rescale_factor",
+    "do_normalize",
+    "image_mean",
+    "image_std",
+    "do_pad",
+    "do_center_crop",
+    "crop_size",
+    "data_format",
+    "input_data_format",
+    "device",
+    "min_pixels",
+    "max_pixels",
+    "patch_size",
+    "temporal_patch_size",
+    "merge_size"
+  ],
+  "crop_size": null,
+  "data_format": "channels_first",
+  "default_to_square": true,
+  "device": null,
+  "do_center_crop": null,
+  "do_convert_rgb": true,
+  "do_normalize": true,
+  "do_pad": null,
+  "do_rescale": true,
+  "do_resize": true,
+  "image_mean": [
+    0.48145466,
+    0.4578275,
+    0.40821073
+  ],
+  "image_processor_type": "Qwen2VLImageProcessor",
+  "image_std": [
+    0.26862954,
+    0.26130258,
+    0.27577711
+  ],
+  "input_data_format": null,
+  "max_pixels": 12845056,
+  "merge_size": 2,
+  "min_pixels": 3136,
+  "model_valid_processing_keys": [
+    "do_convert_rgb",
+    "do_resize",
+    "size",
+    "size_divisor",
+    "default_to_square",
+    "resample",
+    "do_rescale",
+    "rescale_factor",
+    "do_normalize",
+    "image_mean",
+    "image_std",
+    "do_pad",
+    "do_center_crop",
+    "crop_size",
+    "data_format",
+    "input_data_format",
+    "device",
+    "min_pixels",
+    "max_pixels",
+    "patch_size",
+    "temporal_patch_size",
+    "merge_size"
+  ],
+  "patch_size": 14,
+  "processor_class": "Qwen2_5_VLProcessor",
+  "resample": 3,
+  "rescale_factor": 0.00392156862745098,
+  "size": {
+    "longest_edge": 12845056,
+    "shortest_edge": 3136
+  },
+  "size_divisor": null,
+  "temporal_patch_size": 2,
+  "video_processor_type": "Qwen2VLVideoProcessor"
+}
+
+[INFO|processing_utils.py:759] 2026-11-16 15:28:59,568 >> Offline mode: forcing local_files_only=True
+[INFO|processing_utils.py:990] 2026-11-16 15:28:59,974 >> Processor Qwen2_5_VLProcessor:
+- image_processor: Qwen2VLImageProcessorFast {
+  "crop_size": null,
+  "data_format": "channels_first",
+  "default_to_square": true,
+  "device": null,
+  "do_center_crop": null,
+  "do_convert_rgb": true,
+  "do_normalize": true,
+  "do_rescale": true,
+  "do_resize": true,
+  "image_mean": [
+    0.48145466,
+    0.4578275,
+    0.40821073
+  ],
+  "image_processor_type": "Qwen2VLImageProcessorFast",
+  "image_std": [
+    0.26862954,
+    0.26130258,
+    0.27577711
+  ],
+  "input_data_format": null,
+  "max_pixels": 12845056,
+  "merge_size": 2,
+  "min_pixels": 3136,
+  "patch_size": 14,
+  "processor_class": "Qwen2_5_VLProcessor",
+  "resample": 3,
+  "rescale_factor": 0.00392156862745098,
+  "return_tensors": null,
+  "size": {
+    "longest_edge": 12845056,
+    "shortest_edge": 3136
+  },
+  "temporal_patch_size": 2
+}
+
+- tokenizer: Qwen2TokenizerFast(name_or_path='/scratch/apergan/models/Qwen2.5-VL-3B-Instruct', vocab_size=151643, model_max_length=131072, is_fast=True, padding_side='right', truncation_side='right', special_tokens={'eos_token': '<|im_end|>', 'pad_token': '<|endoftext|>', 'additional_special_tokens': ['<|im_start|>', '<|im_end|>', '<|object_ref_start|>', '<|object_ref_end|>', '<|box_start|>', '<|box_end|>', '<|quad_start|>', '<|quad_end|>', '<|vision_start|>', '<|vision_end|>', '<|vision_pad|>', '<|image_pad|>', '<|video_pad|>']}, clean_up_tokenization_spaces=False, added_tokens_decoder={
+	151643: AddedToken("<|endoftext|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151644: AddedToken("<|im_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151645: AddedToken("<|im_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151646: AddedToken("<|object_ref_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151647: AddedToken("<|object_ref_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151648: AddedToken("<|box_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151649: AddedToken("<|box_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151650: AddedToken("<|quad_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151651: AddedToken("<|quad_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151652: AddedToken("<|vision_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151653: AddedToken("<|vision_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151654: AddedToken("<|vision_pad|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151655: AddedToken("<|image_pad|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151656: AddedToken("<|video_pad|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151657: AddedToken("<tool_call>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151658: AddedToken("</tool_call>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151659: AddedToken("<|fim_prefix|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151660: AddedToken("<|fim_middle|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151661: AddedToken("<|fim_suffix|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151662: AddedToken("<|fim_pad|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151663: AddedToken("<|repo_name|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151664: AddedToken("<|file_sep|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+}
+)
+- video_processor: Qwen2VLVideoProcessor {
+  "_valid_kwargs_names": [
+    "do_convert_rgb",
+    "do_resize",
+    "size",
+    "size_divisor",
+    "default_to_square",
+    "resample",
+    "do_rescale",
+    "rescale_factor",
+    "do_normalize",
+    "image_mean",
+    "image_std",
+    "do_pad",
+    "do_center_crop",
+    "crop_size",
+    "data_format",
+    "input_data_format",
+    "device",
+    "min_pixels",
+    "max_pixels",
+    "patch_size",
+    "temporal_patch_size",
+    "merge_size"
+  ],
+  "crop_size": null,
+  "data_format": "channels_first",
+  "default_to_square": true,
+  "device": null,
+  "do_center_crop": null,
+  "do_convert_rgb": true,
+  "do_normalize": true,
+  "do_pad": null,
+  "do_rescale": true,
+  "do_resize": true,
+  "image_mean": [
+    0.48145466,
+    0.4578275,
+    0.40821073
+  ],
+  "image_processor_type": "Qwen2VLImageProcessor",
+  "image_std": [
+    0.26862954,
+    0.26130258,
+    0.27577711
+  ],
+  "input_data_format": null,
+  "max_pixels": 12845056,
+  "merge_size": 2,
+  "min_pixels": 3136,
+  "model_valid_processing_keys": [
+    "do_convert_rgb",
+    "do_resize",
+    "size",
+    "size_divisor",
+    "default_to_square",
+    "resample",
+    "do_rescale",
+    "rescale_factor",
+    "do_normalize",
+    "image_mean",
+    "image_std",
+    "do_pad",
+    "do_center_crop",
+    "crop_size",
+    "data_format",
+    "input_data_format",
+    "device",
+    "min_pixels",
+    "max_pixels",
+    "patch_size",
+    "temporal_patch_size",
+    "merge_size"
+  ],
+  "patch_size": 14,
+  "processor_class": "Qwen2_5_VLProcessor",
+  "resample": 3,
+  "rescale_factor": 0.00392156862745098,
+  "size": {
+    "longest_edge": 12845056,
+    "shortest_edge": 3136
+  },
+  "size_divisor": null,
+  "temporal_patch_size": 2,
+  "video_processor_type": "Qwen2VLVideoProcessor"
+}
+
+
+{
+  "processor_class": "Qwen2_5_VLProcessor"
+}
+
+[INFO|hub.py:411] 2026-11-16 15:29:00,385 >> Offline mode: forcing local_files_only=True
+[INFO|configuration_utils.py:696] 2026-11-16 15:29:00,386 >> loading configuration file /scratch/apergan/models/Qwen2.5-VL-3B-Instruct/config.json
+[INFO|configuration_utils.py:770] 2026-11-16 15:29:00,387 >> Model config Qwen2_5_VLConfig {
+  "architectures": [
+    "Qwen2_5_VLForConditionalGeneration"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 2048,
+  "image_token_id": 151655,
+  "initializer_range": 0.02,
+  "intermediate_size": 11008,
+  "max_position_embeddings": 128000,
+  "max_window_layers": 70,
+  "model_type": "qwen2_5_vl",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 36,
+  "num_key_value_heads": 2,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": {
+    "mrope_section": [
+      16,
+      24,
+      24
+    ],
+    "rope_type": "default",
+    "type": "default"
+  },
+  "rope_theta": 1000000.0,
+  "sliding_window": 32768,
+  "text_config": {
+    "architectures": [
+      "Qwen2_5_VLForConditionalGeneration"
+    ],
+    "attention_dropout": 0.0,
+    "bos_token_id": 151643,
+    "eos_token_id": 151645,
+    "hidden_act": "silu",
+    "hidden_size": 2048,
+    "image_token_id": null,
+    "initializer_range": 0.02,
+    "intermediate_size": 11008,
+    "max_position_embeddings": 128000,
+    "max_window_layers": 70,
+    "model_type": "qwen2_5_vl_text",
+    "num_attention_heads": 16,
+    "num_hidden_layers": 36,
+    "num_key_value_heads": 2,
+    "rms_norm_eps": 1e-06,
+    "rope_scaling": {
+      "mrope_section": [
+        16,
+        24,
+        24
+      ],
+      "rope_type": "default",
+      "type": "default"
+    },
+    "rope_theta": 1000000.0,
+    "sliding_window": 32768,
+    "tie_word_embeddings": true,
+    "torch_dtype": "bfloat16",
+    "use_cache": true,
+    "use_sliding_window": false,
+    "video_token_id": null,
+    "vision_end_token_id": 151653,
+    "vision_start_token_id": 151652,
+    "vision_token_id": 151654,
+    "vocab_size": 151936
+  },
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.52.4",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "video_token_id": 151656,
+  "vision_config": {
+    "depth": 32,
+    "fullatt_block_indexes": [
+      7,
+      15,
+      23,
+      31
+    ],
+    "hidden_act": "silu",
+    "hidden_size": 1280,
+    "in_channels": 3,
+    "in_chans": 3,
+    "initializer_range": 0.02,
+    "intermediate_size": 3420,
+    "model_type": "qwen2_5_vl",
+    "num_heads": 16,
+    "out_hidden_size": 2048,
+    "patch_size": 14,
+    "spatial_merge_size": 2,
+    "spatial_patch_size": 14,
+    "temporal_patch_size": 2,
+    "tokens_per_second": 2,
+    "window_size": 112
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652,
+  "vision_token_id": 151654,
+  "vocab_size": 151936
+}
+
+[INFO|modeling_utils.py:4319] 2026-11-16 15:29:00,598 >> Offline mode: forcing local_files_only=True
+[INFO|modeling_utils.py:1148] 2026-11-16 15:29:00,599 >> loading weights file /scratch/apergan/models/Qwen2.5-VL-3B-Instruct/model.safetensors.index.json
+[INFO|modeling_utils.py:2241] 2026-11-16 15:29:00,600 >> Instantiating Qwen2_5_VLForConditionalGeneration model under default dtype torch.bfloat16.
+[INFO|configuration_utils.py:1135] 2026-11-16 15:29:00,603 >> Generate config GenerationConfig {
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "use_cache": false
+}
+
+[INFO|modeling_utils.py:2241] 2026-11-16 15:29:00,603 >> Instantiating Qwen2_5_VisionTransformerPretrainedModel model under default dtype torch.bfloat16.
+[INFO|modeling_utils.py:2241] 2026-11-16 15:29:00,876 >> Instantiating Qwen2_5_VLTextModel model under default dtype torch.bfloat16.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:05<00:05,  5.79s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:10<00:00,  5.21s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:10<00:00,  5.30s/it]
+[INFO|modeling_utils.py:5131] 2026-11-16 15:29:11,537 >> All model checkpoint weights were used when initializing Qwen2_5_VLForConditionalGeneration.
+
+[INFO|modeling_utils.py:5139] 2026-11-16 15:29:11,537 >> All the weights of Qwen2_5_VLForConditionalGeneration were initialized from the model checkpoint at /scratch/apergan/models/Qwen2.5-VL-3B-Instruct.
+If your task is similar to the task the model of the checkpoint was trained on, you can already use Qwen2_5_VLForConditionalGeneration for predictions without further training.
+[INFO|configuration_utils.py:1088] 2026-11-16 15:29:11,546 >> loading configuration file /scratch/apergan/models/Qwen2.5-VL-3B-Instruct/generation_config.json
+[INFO|configuration_utils.py:1135] 2026-11-16 15:29:11,546 >> Generate config GenerationConfig {
+  "bos_token_id": 151643,
+  "do_sample": true,
+  "eos_token_id": [
+    151645,
+    151643
+  ],
+  "pad_token_id": 151643,
+  "repetition_penalty": 1.05,
+  "temperature": 1e-06
+}
+
+Detected kernel version 4.18.0, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+[INFO|trainer.py:756] 2026-11-16 15:29:12,190 >> Using auto half precision backend
+[INFO|trainer.py:2409] 2026-11-16 15:29:12,481 >> ***** Running training *****
+[INFO|trainer.py:2410] 2026-11-16 15:29:12,481 >>   Num examples = 2,412
+[INFO|trainer.py:2411] 2026-11-16 15:29:12,481 >>   Num Epochs = 2
+[INFO|trainer.py:2412] 2026-11-16 15:29:12,481 >>   Instantaneous batch size per device = 2
+[INFO|trainer.py:2415] 2026-11-16 15:29:12,481 >>   Total train batch size (w. parallel, distributed & accumulation) = 16
+[INFO|trainer.py:2416] 2026-11-16 15:29:12,481 >>   Gradient Accumulation steps = 8
+[INFO|trainer.py:2417] 2026-11-16 15:29:12,481 >>   Total optimization steps = 302
+[INFO|trainer.py:2418] 2026-11-16 15:29:12,486 >>   Number of trainable parameters = 29,933,568
+  0%|          | 0/302 [00:00<?, ?it/s][WARNING|logging.py:328] 2026-11-16 15:29:16,408 >> `loss_type=None` was set in the config but it is unrecognised.Using the default loss: `ForCausalLMLoss`.
+  0%|          | 1/302 [00:14<1:14:03, 14.76s/it]  1%|          | 2/302 [00:26<1:05:24, 13.08s/it]  1%|          | 3/302 [00:38<1:02:15, 12.49s/it]  1%|▏         | 4/302 [00:50<1:00:42, 12.22s/it]  2%|▏         | 5/302 [01:02<59:52, 12.10s/it]    2%|▏         | 6/302 [01:14<59:46, 12.12s/it]  2%|▏         | 7/302 [01:26<59:29, 12.10s/it]  3%|▎         | 8/302 [01:38<58:42, 11.98s/it]  3%|▎         | 9/302 [01:49<58:13, 11.92s/it]  3%|▎         | 10/302 [02:01<57:40, 11.85s/it]                                                  3%|▎         | 10/302 [02:01<57:40, 11.85s/it]  4%|▎         | 11/302 [02:13<57:16, 11.81s/it]  4%|▍         | 12/302 [02:25<56:59, 11.79s/it]  4%|▍         | 13/302 [02:37<57:04, 11.85s/it]  5%|▍         | 14/302 [02:48<56:35, 11.79s/it]  5%|▍         | 15/302 [03:00<56:24, 11.79s/it]  5%|▌         | 16/302 [03:12<56:13, 11.80s/it]  6%|▌         | 17/302 [03:24<56:00, 11.79s/it]  6%|▌         | 18/302 [03:35<55:46, 11.78s/it]  6%|▋         | 19/302 [03:47<55:38, 11.80s/it]  7%|▋         | 20/302 [03:59<55:32, 11.82s/it]                                                  7%|▋         | 20/302 [03:59<55:32, 11.82s/it]  7%|▋         | 21/302 [04:11<55:23, 11.83s/it]  7%|▋         | 22/302 [04:23<55:06, 11.81s/it]  8%|▊         | 23/302 [04:34<54:46, 11.78s/it]  8%|▊         | 24/302 [04:46<54:29, 11.76s/it]  8%|▊         | 25/302 [04:58<54:22, 11.78s/it]  9%|▊         | 26/302 [05:10<54:14, 11.79s/it]  9%|▉         | 27/302 [05:21<54:02, 11.79s/it]  9%|▉         | 28/302 [05:33<53:51, 11.79s/it] 10%|▉         | 29/302 [05:45<53:31, 11.76s/it] 10%|▉         | 30/302 [05:57<53:16, 11.75s/it]                                                 10%|▉         | 30/302 [05:57<53:16, 11.75s/it] 10%|█         | 31/302 [06:09<53:12, 11.78s/it] 11%|█         | 32/302 [06:20<52:53, 11.76s/it] 11%|█         | 33/302 [06:32<52:44, 11.76s/it] 11%|█▏        | 34/302 [06:44<52:37, 11.78s/it] 12%|█▏        | 35/302 [06:56<52:16, 11.75s/it] 12%|█▏        | 36/302 [07:07<52:01, 11.73s/it] 12%|█▏        | 37/302 [07:19<51:50, 11.74s/it] 13%|█▎        | 38/302 [07:31<51:37, 11.73s/it] 13%|█▎        | 39/302 [07:43<51:34, 11.77s/it] 13%|█▎        | 40/302 [07:54<51:35, 11.82s/it]                                                 13%|█▎        | 40/302 [07:54<51:35, 11.82s/it] 14%|█▎        | 41/302 [08:06<51:16, 11.79s/it] 14%|█▍        | 42/302 [08:18<50:53, 11.75s/it] 14%|█▍        | 43/302 [08:30<50:43, 11.75s/it] 15%|█▍        | 44/302 [08:41<50:33, 11.76s/it] 15%|█▍        | 45/302 [08:53<50:27, 11.78s/it] 15%|█▌        | 46/302 [09:05<50:35, 11.86s/it] 16%|█▌        | 47/302 [09:17<50:25, 11.87s/it] 16%|█▌        | 48/302 [09:29<50:00, 11.81s/it] 16%|█▌        | 49/302 [09:40<49:37, 11.77s/it] 17%|█▋        | 50/302 [09:52<49:25, 11.77s/it]                                                 17%|█▋        | 50/302 [09:52<49:25, 11.77s/it] 17%|█▋        | 51/302 [10:04<49:10, 11.75s/it] 17%|█▋        | 52/302 [10:16<48:49, 11.72s/it] 18%|█▊        | 53/302 [10:27<48:30, 11.69s/it] 18%|█▊        | 54/302 [10:39<48:25, 11.71s/it] 18%|█▊        | 55/302 [10:51<48:25, 11.76s/it] 19%|█▊        | 56/302 [11:03<48:09, 11.75s/it] 19%|█▉        | 57/302 [11:14<48:01, 11.76s/it] 19%|█▉        | 58/302 [11:26<47:42, 11.73s/it] 20%|█▉        | 59/302 [11:38<47:28, 11.72s/it] 20%|█▉        | 60/302 [11:50<47:32, 11.79s/it]                                                 20%|█▉        | 60/302 [11:50<47:32, 11.79s/it] 20%|██        | 61/302 [12:01<47:08, 11.74s/it] 21%|██        | 62/302 [12:13<46:56, 11.73s/it] 21%|██        | 63/302 [12:25<46:41, 11.72s/it] 21%|██        | 64/302 [12:37<46:34, 11.74s/it] 22%|██▏       | 65/302 [12:48<46:14, 11.71s/it] 22%|██▏       | 66/302 [13:00<46:02, 11.70s/it] 22%|██▏       | 67/302 [13:12<45:55, 11.73s/it] 23%|██▎       | 68/302 [13:23<45:45, 11.73s/it] 23%|██▎       | 69/302 [13:35<45:33, 11.73s/it] 23%|██▎       | 70/302 [13:47<45:24, 11.74s/it]                                                 23%|██▎       | 70/302 [13:47<45:24, 11.74s/it] 24%|██▎       | 71/302 [13:59<45:14, 11.75s/it] 24%|██▍       | 72/302 [14:10<45:05, 11.76s/it] 24%|██▍       | 73/302 [14:22<45:11, 11.84s/it] 25%|██▍       | 74/302 [14:34<44:49, 11.80s/it] 25%|██▍       | 75/302 [14:46<44:29, 11.76s/it] 25%|██▌       | 76/302 [14:58<44:16, 11.75s/it] 25%|██▌       | 77/302 [15:09<44:00, 11.73s/it] 26%|██▌       | 78/302 [15:21<43:48, 11.73s/it] 26%|██▌       | 79/302 [15:33<43:39, 11.75s/it] 26%|██▋       | 80/302 [15:45<43:44, 11.82s/it]                                                 26%|██▋       | 80/302 [15:45<43:44, 11.82s/it] 27%|██▋       | 81/302 [15:56<43:23, 11.78s/it] 27%|██▋       | 82/302 [16:08<43:06, 11.76s/it] 27%|██▋       | 83/302 [16:20<42:49, 11.73s/it] 28%|██▊       | 84/302 [16:32<42:41, 11.75s/it] 28%|██▊       | 85/302 [16:43<42:25, 11.73s/it] 28%|██▊       | 86/302 [16:55<42:32, 11.82s/it] 29%|██▉       | 87/302 [17:07<42:25, 11.84s/it] 29%|██▉       | 88/302 [17:19<42:10, 11.82s/it] 29%|██▉       | 89/302 [17:31<41:51, 11.79s/it] 30%|██▉       | 90/302 [17:42<41:30, 11.75s/it]                                                 30%|██▉       | 90/302 [17:42<41:30, 11.75s/it] 30%|███       | 91/302 [17:54<41:20, 11.75s/it] 30%|███       | 92/302 [18:06<41:04, 11.74s/it] 31%|███       | 93/302 [18:17<40:49, 11.72s/it] 31%|███       | 94/302 [18:29<40:44, 11.75s/it] 31%|███▏      | 95/302 [18:41<40:30, 11.74s/it] 32%|███▏      | 96/302 [18:53<40:17, 11.74s/it] 32%|███▏      | 97/302 [19:05<40:09, 11.75s/it] 32%|███▏      | 98/302 [19:16<39:54, 11.74s/it] 33%|███▎      | 99/302 [19:28<39:45, 11.75s/it] 33%|███▎      | 100/302 [19:40<39:37, 11.77s/it]                                                  33%|███▎      | 100/302 [19:40<39:37, 11.77s/it] 33%|███▎      | 101/302 [19:52<39:24, 11.76s/it] 34%|███▍      | 102/302 [20:03<39:08, 11.74s/it] 34%|███▍      | 103/302 [20:15<38:56, 11.74s/it] 34%|███▍      | 104/302 [20:27<38:40, 11.72s/it] 35%|███▍      | 105/302 [20:38<38:27, 11.71s/it] 35%|███▌      | 106/302 [20:50<38:19, 11.73s/it] 35%|███▌      | 107/302 [21:02<38:19, 11.79s/it] 36%|███▌      | 108/302 [21:14<38:05, 11.78s/it] 36%|███▌      | 109/302 [21:26<37:53, 11.78s/it] 36%|███▋      | 110/302 [21:37<37:39, 11.77s/it]                                                  36%|███▋      | 110/302 [21:37<37:39, 11.77s/it] 37%|███▋      | 111/302 [21:49<37:27, 11.77s/it] 37%|███▋      | 112/302 [22:01<37:15, 11.76s/it] 37%|███▋      | 113/302 [22:13<37:12, 11.81s/it] 38%|███▊      | 114/302 [22:25<36:55, 11.78s/it] 38%|███▊      | 115/302 [22:36<36:48, 11.81s/it] 38%|███▊      | 116/302 [22:48<36:33, 11.79s/it] 39%|███▊      | 117/302 [23:00<36:17, 11.77s/it] 39%|███▉      | 118/302 [23:12<36:04, 11.76s/it] 39%|███▉      | 119/302 [23:23<35:48, 11.74s/it] 40%|███▉      | 120/302 [23:35<35:48, 11.81s/it]                                                  40%|███▉      | 120/302 [23:35<35:48, 11.81s/it] 40%|████      | 121/302 [23:47<35:34, 11.79s/it] 40%|████      | 122/302 [23:59<35:18, 11.77s/it] 41%|████      | 123/302 [24:11<35:06, 11.77s/it] 41%|████      | 124/302 [24:22<34:53, 11.76s/it] 41%|████▏     | 125/302 [24:34<34:41, 11.76s/it] 42%|████▏     | 126/302 [24:46<34:27, 11.74s/it] 42%|████▏     | 127/302 [24:58<34:26, 11.81s/it] 42%|████▏     | 128/302 [25:09<34:09, 11.78s/it] 43%|████▎     | 129/302 [25:21<33:57, 11.78s/it] 43%|████▎     | 130/302 [25:33<33:44, 11.77s/it]                                                  43%|████▎     | 130/302 [25:33<33:44, 11.77s/it] 43%|████▎     | 131/302 [25:45<33:29, 11.75s/it] 44%|████▎     | 132/302 [25:56<33:17, 11.75s/it] 44%|████▍     | 133/302 [26:08<33:04, 11.74s/it] 44%|████▍     | 134/302 [26:20<32:48, 11.72s/it] 45%|████▍     | 135/302 [26:32<32:37, 11.72s/it] 45%|████▌     | 136/302 [26:43<32:32, 11.76s/it] 45%|████▌     | 137/302 [26:55<32:25, 11.79s/it] 46%|████▌     | 138/302 [27:07<32:15, 11.80s/it] 46%|████▌     | 139/302 [27:19<31:54, 11.75s/it] 46%|████▋     | 140/302 [27:30<31:42, 11.74s/it]                                                  46%|████▋     | 140/302 [27:30<31:42, 11.74s/it] 47%|████▋     | 141/302 [27:42<31:33, 11.76s/it] 47%|████▋     | 142/302 [27:54<31:20, 11.75s/it] 47%|████▋     | 143/302 [28:06<31:08, 11.75s/it] 48%|████▊     | 144/302 [28:18<31:01, 11.78s/it] 48%|████▊     | 145/302 [28:29<30:49, 11.78s/it] 48%|████▊     | 146/302 [28:41<30:30, 11.73s/it] 49%|████▊     | 147/302 [28:53<30:24, 11.77s/it] 49%|████▉     | 148/302 [29:05<30:15, 11.79s/it] 49%|████▉     | 149/302 [29:16<30:01, 11.77s/it] 50%|████▉     | 150/302 [29:28<29:51, 11.78s/it]                                                  50%|████▉     | 150/302 [29:28<29:51, 11.78s/it] 50%|█████     | 151/302 [29:37<27:25, 10.90s/it][INFO|trainer.py:3993] 2026-11-16 15:58:49,982 >> Saving model checkpoint to /scratch/apergan/adapter_A/checkpoint-151
+[INFO|hub.py:411] 2026-11-16 15:58:50,033 >> Offline mode: forcing local_files_only=True
+[INFO|configuration_utils.py:696] 2026-11-16 15:58:50,034 >> loading configuration file /scratch/apergan/models/Qwen2.5-VL-3B-Instruct/config.json
+[INFO|configuration_utils.py:770] 2026-11-16 15:58:50,035 >> Model config Qwen2_5_VLConfig {
+  "architectures": [
+    "Qwen2_5_VLForConditionalGeneration"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 2048,
+  "image_token_id": 151655,
+  "initializer_range": 0.02,
+  "intermediate_size": 11008,
+  "max_position_embeddings": 128000,
+  "max_window_layers": 70,
+  "model_type": "qwen2_5_vl",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 36,
+  "num_key_value_heads": 2,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": {
+    "mrope_section": [
+      16,
+      24,
+      24
+    ],
+    "rope_type": "default",
+    "type": "default"
+  },
+  "rope_theta": 1000000.0,
+  "sliding_window": 32768,
+  "text_config": {
+    "architectures": [
+      "Qwen2_5_VLForConditionalGeneration"
+    ],
+    "attention_dropout": 0.0,
+    "bos_token_id": 151643,
+    "eos_token_id": 151645,
+    "hidden_act": "silu",
+    "hidden_size": 2048,
+    "image_token_id": null,
+    "initializer_range": 0.02,
+    "intermediate_size": 11008,
+    "max_position_embeddings": 128000,
+    "max_window_layers": 70,
+    "model_type": "qwen2_5_vl_text",
+    "num_attention_heads": 16,
+    "num_hidden_layers": 36,
+    "num_key_value_heads": 2,
+    "rms_norm_eps": 1e-06,
+    "rope_scaling": {
+      "mrope_section": [
+        16,
+        24,
+        24
+      ],
+      "rope_type": "default",
+      "type": "default"
+    },
+    "rope_theta": 1000000.0,
+    "sliding_window": 32768,
+    "tie_word_embeddings": true,
+    "torch_dtype": "bfloat16",
+    "use_cache": true,
+    "use_sliding_window": false,
+    "video_token_id": null,
+    "vision_end_token_id": 151653,
+    "vision_start_token_id": 151652,
+    "vision_token_id": 151654,
+    "vocab_size": 151936
+  },
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.52.4",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "video_token_id": 151656,
+  "vision_config": {
+    "depth": 32,
+    "fullatt_block_indexes": [
+      7,
+      15,
+      23,
+      31
+    ],
+    "hidden_act": "silu",
+    "hidden_size": 1280,
+    "in_channels": 3,
+    "in_chans": 3,
+    "initializer_range": 0.02,
+    "intermediate_size": 3420,
+    "model_type": "qwen2_5_vl",
+    "num_heads": 16,
+    "out_hidden_size": 2048,
+    "patch_size": 14,
+    "spatial_merge_size": 2,
+    "spatial_patch_size": 14,
+    "temporal_patch_size": 2,
+    "tokens_per_second": 2,
+    "window_size": 112
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652,
+  "vision_token_id": 151654,
+  "vocab_size": 151936
+}
+
+[INFO|tokenization_utils_base.py:2356] 2026-11-16 15:58:50,472 >> chat template saved in /scratch/apergan/adapter_A/checkpoint-151/chat_template.jinja
+[INFO|tokenization_utils_base.py:2525] 2026-11-16 15:58:50,476 >> tokenizer config file saved in /scratch/apergan/adapter_A/checkpoint-151/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2534] 2026-11-16 15:58:50,481 >> Special tokens file saved in /scratch/apergan/adapter_A/checkpoint-151/special_tokens_map.json
+[INFO|image_processing_base.py:260] 2026-11-16 15:58:51,330 >> Image processor saved in /scratch/apergan/adapter_A/checkpoint-151/preprocessor_config.json
+[INFO|tokenization_utils_base.py:2356] 2026-11-16 15:58:51,333 >> chat template saved in /scratch/apergan/adapter_A/checkpoint-151/chat_template.jinja
+[INFO|tokenization_utils_base.py:2525] 2026-11-16 15:58:51,340 >> tokenizer config file saved in /scratch/apergan/adapter_A/checkpoint-151/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2534] 2026-11-16 15:58:51,343 >> Special tokens file saved in /scratch/apergan/adapter_A/checkpoint-151/special_tokens_map.json
+[INFO|video_processing_utils.py:491] 2026-11-16 15:58:51,495 >> Video processor saved in /scratch/apergan/adapter_A/checkpoint-151/video_preprocessor_config.json
+[INFO|processing_utils.py:674] 2026-11-16 15:58:51,830 >> chat template saved in /scratch/apergan/adapter_A/checkpoint-151/chat_template.jinja
+ 50%|█████     | 152/302 [29:51<29:31, 11.81s/it] 51%|█████     | 153/302 [30:03<29:26, 11.85s/it] 51%|█████     | 154/302 [30:15<29:13, 11.85s/it] 51%|█████▏    | 155/302 [30:26<28:57, 11.82s/it] 52%|█████▏    | 156/302 [30:38<28:44, 11.81s/it] 52%|█████▏    | 157/302 [30:50<28:25, 11.76s/it] 52%|█████▏    | 158/302 [31:02<28:13, 11.76s/it] 53%|█████▎    | 159/302 [31:13<28:02, 11.77s/it] 53%|█████▎    | 160/302 [31:25<27:57, 11.81s/it]                                                  53%|█████▎    | 160/302 [31:25<27:57, 11.81s/it] 53%|█████▎    | 161/302 [31:37<27:40, 11.78s/it] 54%|█████▎    | 162/302 [31:49<27:33, 11.81s/it] 54%|█████▍    | 163/302 [32:01<27:20, 11.81s/it] 54%|█████▍    | 164/302 [32:13<27:09, 11.81s/it] 55%|█████▍    | 165/302 [32:24<26:56, 11.80s/it] 55%|█████▍    | 166/302 [32:36<26:49, 11.83s/it] 55%|█████▌    | 167/302 [32:48<26:36, 11.82s/it] 56%|█████▌    | 168/302 [33:00<26:23, 11.82s/it] 56%|█████▌    | 169/302 [33:12<26:10, 11.81s/it] 56%|█████▋    | 170/302 [33:23<25:57, 11.80s/it]                                                  56%|█████▋    | 170/302 [33:23<25:57, 11.80s/it] 57%|█████▋    | 171/302 [33:35<25:48, 11.82s/it] 57%|█████▋    | 172/302 [33:47<25:38, 11.84s/it] 57%|█████▋    | 173/302 [33:59<25:24, 11.81s/it] 58%|█████▊    | 174/302 [34:11<25:12, 11.82s/it] 58%|█████▊    | 175/302 [34:22<24:53, 11.76s/it] 58%|█████▊    | 176/302 [34:34<24:43, 11.77s/it] 59%|█████▊    | 177/302 [34:46<24:30, 11.76s/it] 59%|█████▉    | 178/302 [34:58<24:18, 11.77s/it] 59%|█████▉    | 179/302 [35:09<24:07, 11.77s/it] 60%|█████▉    | 180/302 [35:21<24:04, 11.84s/it]                                                  60%|█████▉    | 180/302 [35:21<24:04, 11.84s/it] 60%|█████▉    | 181/302 [35:33<23:47, 11.80s/it] 60%|██████    | 182/302 [35:45<23:35, 11.79s/it] 61%|██████    | 183/302 [35:57<23:21, 11.78s/it] 61%|██████    | 184/302 [36:08<23:07, 11.76s/it] 61%|██████▏   | 185/302 [36:20<22:58, 11.78s/it] 62%|██████▏   | 186/302 [36:32<22:46, 11.78s/it] 62%|██████▏   | 187/302 [36:44<22:38, 11.82s/it] 62%|██████▏   | 188/302 [36:56<22:23, 11.79s/it] 63%|██████▎   | 189/302 [37:07<22:11, 11.78s/it] 63%|██████▎   | 190/302 [37:19<22:00, 11.79s/it]                                                  63%|██████▎   | 190/302 [37:19<22:00, 11.79s/it] 63%|██████▎   | 191/302 [37:31<21:50, 11.81s/it] 64%|██████▎   | 192/302 [37:43<21:38, 11.81s/it] 64%|██████▍   | 193/302 [37:55<21:22, 11.76s/it] 64%|██████▍   | 194/302 [38:06<21:11, 11.77s/it] 65%|██████▍   | 195/302 [38:18<21:00, 11.78s/it] 65%|██████▍   | 196/302 [38:30<20:49, 11.79s/it] 65%|██████▌   | 197/302 [38:42<20:36, 11.77s/it] 66%|██████▌   | 198/302 [38:54<20:26, 11.80s/it] 66%|██████▌   | 199/302 [39:05<20:14, 11.79s/it] 66%|██████▌   | 200/302 [39:17<20:07, 11.84s/it]                                                  66%|██████▌   | 200/302 [39:17<20:07, 11.84s/it] 67%|██████▋   | 201/302 [39:29<19:54, 11.83s/it] 67%|██████▋   | 202/302 [39:41<19:37, 11.78s/it] 67%|██████▋   | 203/302 [39:52<19:25, 11.78s/it] 68%|██████▊   | 204/302 [40:04<19:12, 11.76s/it] 68%|██████▊   | 205/302 [40:16<19:01, 11.77s/it] 68%|██████▊   | 206/302 [40:28<18:56, 11.84s/it] 69%|██████▊   | 207/302 [40:40<18:49, 11.89s/it] 69%|██████▉   | 208/302 [40:52<18:37, 11.89s/it] 69%|██████▉   | 209/302 [41:04<18:21, 11.85s/it] 70%|██████▉   | 210/302 [41:15<18:05, 11.80s/it]                                                  70%|██████▉   | 210/302 [41:15<18:05, 11.80s/it] 70%|██████▉   | 211/302 [41:27<17:52, 11.79s/it] 70%|███████   | 212/302 [41:39<17:40, 11.78s/it] 71%|███████   | 213/302 [41:51<17:25, 11.75s/it] 71%|███████   | 214/302 [42:02<17:16, 11.78s/it] 71%|███████   | 215/302 [42:14<17:01, 11.74s/it] 72%|███████▏  | 216/302 [42:26<16:51, 11.76s/it] 72%|███████▏  | 217/302 [42:38<16:38, 11.75s/it] 72%|███████▏  | 218/302 [42:49<16:27, 11.76s/it] 73%|███████▎  | 219/302 [43:01<16:14, 11.74s/it] 73%|███████▎  | 220/302 [43:13<16:07, 11.80s/it]                                                  73%|███████▎  | 220/302 [43:13<16:07, 11.80s/it] 73%|███████▎  | 221/302 [43:25<15:54, 11.79s/it] 74%|███████▎  | 222/302 [43:37<15:44, 11.80s/it] 74%|███████▍  | 223/302 [43:48<15:31, 11.79s/it] 74%|███████▍  | 224/302 [44:00<15:19, 11.79s/it] 75%|███████▍  | 225/302 [44:12<15:06, 11.77s/it] 75%|███████▍  | 226/302 [44:24<14:53, 11.76s/it] 75%|███████▌  | 227/302 [44:36<14:46, 11.82s/it] 75%|███████▌  | 228/302 [44:47<14:32, 11.79s/it] 76%|███████▌  | 229/302 [44:59<14:20, 11.79s/it] 76%|███████▌  | 230/302 [45:11<14:08, 11.78s/it]                                                  76%|███████▌  | 230/302 [45:11<14:08, 11.78s/it] 76%|███████▋  | 231/302 [45:23<13:55, 11.76s/it] 77%|███████▋  | 232/302 [45:34<13:45, 11.79s/it] 77%|███████▋  | 233/302 [45:46<13:35, 11.82s/it] 77%|███████▋  | 234/302 [45:58<13:23, 11.81s/it] 78%|███████▊  | 235/302 [46:10<13:08, 11.77s/it] 78%|███████▊  | 236/302 [46:21<12:55, 11.75s/it] 78%|███████▊  | 237/302 [46:33<12:43, 11.75s/it] 79%|███████▉  | 238/302 [46:45<12:32, 11.76s/it] 79%|███████▉  | 239/302 [46:57<12:20, 11.76s/it] 79%|███████▉  | 240/302 [47:08<12:08, 11.74s/it]                                                  79%|███████▉  | 240/302 [47:08<12:08, 11.74s/it] 80%|███████▉  | 241/302 [47:20<11:57, 11.75s/it] 80%|████████  | 242/302 [47:32<11:46, 11.77s/it] 80%|████████  | 243/302 [47:44<11:33, 11.75s/it] 81%|████████  | 244/302 [47:56<11:22, 11.77s/it] 81%|████████  | 245/302 [48:07<11:11, 11.78s/it] 81%|████████▏ | 246/302 [48:19<10:59, 11.78s/it] 82%|████████▏ | 247/302 [48:31<10:49, 11.82s/it] 82%|████████▏ | 248/302 [48:43<10:37, 11.80s/it] 82%|████████▏ | 249/302 [48:55<10:24, 11.78s/it] 83%|████████▎ | 250/302 [49:06<10:13, 11.79s/it]                                                  83%|████████▎ | 250/302 [49:06<10:13, 11.79s/it] 83%|████████▎ | 251/302 [49:18<10:01, 11.79s/it] 83%|████████▎ | 252/302 [49:30<09:48, 11.78s/it] 84%|████████▍ | 253/302 [49:42<09:35, 11.75s/it] 84%|████████▍ | 254/302 [49:53<09:22, 11.73s/it] 84%|████████▍ | 255/302 [50:05<09:11, 11.73s/it] 85%|████████▍ | 256/302 [50:17<09:01, 11.77s/it] 85%|████████▌ | 257/302 [50:29<08:49, 11.76s/it] 85%|████████▌ | 258/302 [50:40<08:36, 11.74s/it] 86%|████████▌ | 259/302 [50:52<08:24, 11.74s/it] 86%|████████▌ | 260/302 [51:04<08:16, 11.82s/it]                                                  86%|████████▌ | 260/302 [51:04<08:16, 11.82s/it] 86%|████████▋ | 261/302 [51:16<08:03, 11.80s/it] 87%|████████▋ | 262/302 [51:28<07:51, 11.79s/it] 87%|████████▋ | 263/302 [51:39<07:39, 11.78s/it] 87%|████████▋ | 264/302 [51:51<07:28, 11.82s/it] 88%|████████▊ | 265/302 [52:03<07:15, 11.77s/it] 88%|████████▊ | 266/302 [52:15<07:03, 11.77s/it] 88%|████████▊ | 267/302 [52:26<06:52, 11.79s/it] 89%|████████▊ | 268/302 [52:38<06:40, 11.79s/it] 89%|████████▉ | 269/302 [52:50<06:28, 11.77s/it] 89%|████████▉ | 270/302 [53:02<06:16, 11.78s/it]                                                  89%|████████▉ | 270/302 [53:02<06:16, 11.78s/it] 90%|████████▉ | 271/302 [53:13<06:04, 11.76s/it] 90%|█████████ | 272/302 [53:25<05:52, 11.76s/it] 90%|█████████ | 273/302 [53:37<05:42, 11.81s/it] 91%|█████████ | 274/302 [53:49<05:30, 11.82s/it] 91%|█████████ | 275/302 [54:01<05:18, 11.81s/it] 91%|█████████▏| 276/302 [54:13<05:06, 11.80s/it] 92%|█████████▏| 277/302 [54:24<04:55, 11.80s/it] 92%|█████████▏| 278/302 [54:36<04:42, 11.79s/it] 92%|█████████▏| 279/302 [54:48<04:30, 11.76s/it] 93%|█████████▎| 280/302 [55:00<04:18, 11.76s/it]                                                  93%|█████████▎| 280/302 [55:00<04:18, 11.76s/it] 93%|█████████▎| 281/302 [55:11<04:06, 11.75s/it] 93%|█████████▎| 282/302 [55:23<03:55, 11.76s/it] 94%|█████████▎| 283/302 [55:35<03:42, 11.71s/it] 94%|█████████▍| 284/302 [55:46<03:30, 11.71s/it] 94%|█████████▍| 285/302 [55:58<03:18, 11.70s/it] 95%|█████████▍| 286/302 [56:10<03:07, 11.73s/it] 95%|█████████▌| 287/302 [56:22<02:56, 11.78s/it] 95%|█████████▌| 288/302 [56:34<02:45, 11.79s/it] 96%|█████████▌| 289/302 [56:45<02:33, 11.79s/it] 96%|█████████▌| 290/302 [56:57<02:21, 11.80s/it]                                                  96%|█████████▌| 290/302 [56:57<02:21, 11.80s/it] 96%|█████████▋| 291/302 [57:09<02:09, 11.77s/it] 97%|█████████▋| 292/302 [57:21<01:57, 11.78s/it] 97%|█████████▋| 293/302 [57:32<01:45, 11.77s/it] 97%|█████████▋| 294/302 [57:44<01:34, 11.81s/it] 98%|█████████▊| 295/302 [57:56<01:22, 11.80s/it] 98%|█████████▊| 296/302 [58:08<01:10, 11.81s/it] 98%|█████████▊| 297/302 [58:20<00:58, 11.79s/it] 99%|█████████▊| 298/302 [58:31<00:47, 11.79s/it] 99%|█████████▉| 299/302 [58:43<00:35, 11.77s/it] 99%|█████████▉| 300/302 [58:55<00:23, 11.78s/it]                                                  99%|█████████▉| 300/302 [58:55<00:23, 11.78s/it]100%|█████████▉| 301/302 [59:07<00:11, 11.79s/it]100%|██████████| 302/302 [59:16<00:00, 10.92s/it][INFO|trainer.py:3993] 2026-11-16 16:28:28,729 >> Saving model checkpoint to /scratch/apergan/adapter_A/checkpoint-302
+[INFO|hub.py:411] 2026-11-16 16:28:28,770 >> Offline mode: forcing local_files_only=True
+[INFO|configuration_utils.py:696] 2026-11-16 16:28:28,771 >> loading configuration file /scratch/apergan/models/Qwen2.5-VL-3B-Instruct/config.json
+[INFO|configuration_utils.py:770] 2026-11-16 16:28:28,772 >> Model config Qwen2_5_VLConfig {
+  "architectures": [
+    "Qwen2_5_VLForConditionalGeneration"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 2048,
+  "image_token_id": 151655,
+  "initializer_range": 0.02,
+  "intermediate_size": 11008,
+  "max_position_embeddings": 128000,
+  "max_window_layers": 70,
+  "model_type": "qwen2_5_vl",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 36,
+  "num_key_value_heads": 2,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": {
+    "mrope_section": [
+      16,
+      24,
+      24
+    ],
+    "rope_type": "default",
+    "type": "default"
+  },
+  "rope_theta": 1000000.0,
+  "sliding_window": 32768,
+  "text_config": {
+    "architectures": [
+      "Qwen2_5_VLForConditionalGeneration"
+    ],
+    "attention_dropout": 0.0,
+    "bos_token_id": 151643,
+    "eos_token_id": 151645,
+    "hidden_act": "silu",
+    "hidden_size": 2048,
+    "image_token_id": null,
+    "initializer_range": 0.02,
+    "intermediate_size": 11008,
+    "max_position_embeddings": 128000,
+    "max_window_layers": 70,
+    "model_type": "qwen2_5_vl_text",
+    "num_attention_heads": 16,
+    "num_hidden_layers": 36,
+    "num_key_value_heads": 2,
+    "rms_norm_eps": 1e-06,
+    "rope_scaling": {
+      "mrope_section": [
+        16,
+        24,
+        24
+      ],
+      "rope_type": "default",
+      "type": "default"
+    },
+    "rope_theta": 1000000.0,
+    "sliding_window": 32768,
+    "tie_word_embeddings": true,
+    "torch_dtype": "bfloat16",
+    "use_cache": true,
+    "use_sliding_window": false,
+    "video_token_id": null,
+    "vision_end_token_id": 151653,
+    "vision_start_token_id": 151652,
+    "vision_token_id": 151654,
+    "vocab_size": 151936
+  },
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.52.4",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "video_token_id": 151656,
+  "vision_config": {
+    "depth": 32,
+    "fullatt_block_indexes": [
+      7,
+      15,
+      23,
+      31
+    ],
+    "hidden_act": "silu",
+    "hidden_size": 1280,
+    "in_channels": 3,
+    "in_chans": 3,
+    "initializer_range": 0.02,
+    "intermediate_size": 3420,
+    "model_type": "qwen2_5_vl",
+    "num_heads": 16,
+    "out_hidden_size": 2048,
+    "patch_size": 14,
+    "spatial_merge_size": 2,
+    "spatial_patch_size": 14,
+    "temporal_patch_size": 2,
+    "tokens_per_second": 2,
+    "window_size": 112
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652,
+  "vision_token_id": 151654,
+  "vocab_size": 151936
+}
+
+[INFO|tokenization_utils_base.py:2356] 2026-11-16 16:28:29,207 >> chat template saved in /scratch/apergan/adapter_A/checkpoint-302/chat_template.jinja
+[INFO|tokenization_utils_base.py:2525] 2026-11-16 16:28:29,211 >> tokenizer config file saved in /scratch/apergan/adapter_A/checkpoint-302/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2534] 2026-11-16 16:28:29,216 >> Special tokens file saved in /scratch/apergan/adapter_A/checkpoint-302/special_tokens_map.json
+[INFO|image_processing_base.py:260] 2026-11-16 16:28:30,087 >> Image processor saved in /scratch/apergan/adapter_A/checkpoint-302/preprocessor_config.json
+[INFO|tokenization_utils_base.py:2356] 2026-11-16 16:28:30,101 >> chat template saved in /scratch/apergan/adapter_A/checkpoint-302/chat_template.jinja
+[INFO|tokenization_utils_base.py:2525] 2026-11-16 16:28:30,116 >> tokenizer config file saved in /scratch/apergan/adapter_A/checkpoint-302/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2534] 2026-11-16 16:28:30,120 >> Special tokens file saved in /scratch/apergan/adapter_A/checkpoint-302/special_tokens_map.json
+[INFO|video_processing_utils.py:491] 2026-11-16 16:28:30,328 >> Video processor saved in /scratch/apergan/adapter_A/checkpoint-302/video_preprocessor_config.json
+[INFO|processing_utils.py:674] 2026-11-16 16:28:30,670 >> chat template saved in /scratch/apergan/adapter_A/checkpoint-302/chat_template.jinja
+[INFO|trainer.py:2676] 2026-11-16 16:28:30,670 >> 
+
+Training completed. Do not forget to share your model on huggingface.co/models =)
+
+
+                                                 100%|██████████| 302/302 [59:18<00:00, 10.92s/it]100%|██████████| 302/302 [59:18<00:00, 11.78s/it]
+[INFO|image_processing_base.py:260] 2026-11-16 16:28:30,681 >> Image processor saved in /scratch/apergan/adapter_A/preprocessor_config.json
+[INFO|tokenization_utils_base.py:2356] 2026-11-16 16:28:30,685 >> chat template saved in /scratch/apergan/adapter_A/chat_template.jinja
+[INFO|tokenization_utils_base.py:2525] 2026-11-16 16:28:30,689 >> tokenizer config file saved in /scratch/apergan/adapter_A/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2534] 2026-11-16 16:28:30,692 >> Special tokens file saved in /scratch/apergan/adapter_A/special_tokens_map.json
+[INFO|video_processing_utils.py:491] 2026-11-16 16:28:30,885 >> Video processor saved in /scratch/apergan/adapter_A/video_preprocessor_config.json
+[INFO|processing_utils.py:674] 2026-11-16 16:28:31,222 >> chat template saved in /scratch/apergan/adapter_A/chat_template.jinja
+[INFO|trainer.py:3993] 2026-11-16 16:28:31,223 >> Saving model checkpoint to /scratch/apergan/adapter_A
+[INFO|hub.py:411] 2026-11-16 16:28:31,250 >> Offline mode: forcing local_files_only=True
+[INFO|configuration_utils.py:696] 2026-11-16 16:28:31,251 >> loading configuration file /scratch/apergan/models/Qwen2.5-VL-3B-Instruct/config.json
+[INFO|configuration_utils.py:770] 2026-11-16 16:28:31,253 >> Model config Qwen2_5_VLConfig {
+  "architectures": [
+    "Qwen2_5_VLForConditionalGeneration"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 2048,
+  "image_token_id": 151655,
+  "initializer_range": 0.02,
+  "intermediate_size": 11008,
+  "max_position_embeddings": 128000,
+  "max_window_layers": 70,
+  "model_type": "qwen2_5_vl",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 36,
+  "num_key_value_heads": 2,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": {
+    "mrope_section": [
+      16,
+      24,
+      24
+    ],
+    "rope_type": "default",
+    "type": "default"
+  },
+  "rope_theta": 1000000.0,
+  "sliding_window": 32768,
+  "text_config": {
+    "architectures": [
+      "Qwen2_5_VLForConditionalGeneration"
+    ],
+    "attention_dropout": 0.0,
+    "bos_token_id": 151643,
+    "eos_token_id": 151645,
+    "hidden_act": "silu",
+    "hidden_size": 2048,
+    "image_token_id": null,
+    "initializer_range": 0.02,
+    "intermediate_size": 11008,
+    "max_position_embeddings": 128000,
+    "max_window_layers": 70,
+    "model_type": "qwen2_5_vl_text",
+    "num_attention_heads": 16,
+    "num_hidden_layers": 36,
+    "num_key_value_heads": 2,
+    "rms_norm_eps": 1e-06,
+    "rope_scaling": {
+      "mrope_section": [
+        16,
+        24,
+        24
+      ],
+      "rope_type": "default",
+      "type": "default"
+    },
+    "rope_theta": 1000000.0,
+    "sliding_window": 32768,
+    "tie_word_embeddings": true,
+    "torch_dtype": "bfloat16",
+    "use_cache": true,
+    "use_sliding_window": false,
+    "video_token_id": null,
+    "vision_end_token_id": 151653,
+    "vision_start_token_id": 151652,
+    "vision_token_id": 151654,
+    "vocab_size": 151936
+  },
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.52.4",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "video_token_id": 151656,
+  "vision_config": {
+    "depth": 32,
+    "fullatt_block_indexes": [
+      7,
+      15,
+      23,
+      31
+    ],
+    "hidden_act": "silu",
+    "hidden_size": 1280,
+    "in_channels": 3,
+    "in_chans": 3,
+    "initializer_range": 0.02,
+    "intermediate_size": 3420,
+    "model_type": "qwen2_5_vl",
+    "num_heads": 16,
+    "out_hidden_size": 2048,
+    "patch_size": 14,
+    "spatial_merge_size": 2,
+    "spatial_patch_size": 14,
+    "temporal_patch_size": 2,
+    "tokens_per_second": 2,
+    "window_size": 112
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652,
+  "vision_token_id": 151654,
+  "vocab_size": 151936
+}
+
+[INFO|tokenization_utils_base.py:2356] 2026-11-16 16:28:31,509 >> chat template saved in /scratch/apergan/adapter_A/chat_template.jinja
+[INFO|tokenization_utils_base.py:2525] 2026-11-16 16:28:31,517 >> tokenizer config file saved in /scratch/apergan/adapter_A/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2534] 2026-11-16 16:28:31,521 >> Special tokens file saved in /scratch/apergan/adapter_A/special_tokens_map.json
+[INFO|modelcard.py:450] 2026-11-16 16:28:31,716 >> Dropping the following result as it does not have all the necessary fields:
+{'task': {'name': 'Causal Language Modeling', 'type': 'text-generation'}}

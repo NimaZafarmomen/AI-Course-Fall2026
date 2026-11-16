@@ -1,0 +1,43 @@
+{
+  "status": "no_overlaps_with_supplied_mining_files",
+  "dataset": "/scratch/apergan/week4_datasets/dataset_20261116T185037Z_715363",
+  "mining_inputs": [
+    {
+      "path": "/scratch/apergan/mining_single/predictions_0.jsonl",
+      "sha256": "79d4f75022a1463b30e2edd3ae765dfb9aad65932e6d916d5dc1fad2a3eba312"
+    },
+    {
+      "path": "/scratch/apergan/mining_single/predictions_1.jsonl",
+      "sha256": "a5a8e4c15714d27a97af6799244e51a8cb3c3bcece4bf16c187c5aede5b735ce"
+    },
+    {
+      "path": "/scratch/apergan/mining_single/predictions_2.jsonl",
+      "sha256": "b4bd4b0f47b1263aecddaa564e2394ff2e99cead31c2815a5716fa2d433b4a7a"
+    },
+    {
+      "path": "/scratch/apergan/mining_single/predictions_3.jsonl",
+      "sha256": "8b3af0479b2e82c00f3fc5e4928a58c6667fcc1591ce398cd255498e6a916477"
+    }
+  ],
+  "mining_records": 6424,
+  "mined_hard_records": 735,
+  "unique_mined_hard_images": 735,
+  "splits": {
+    "train": {
+      "arm_a_examples": 2412,
+      "negative_examples": 1121,
+      "overlap_examples": 0,
+      "overlap_unique_images": 0,
+      "overlaps": []
+    },
+    "val": {
+      "arm_a_examples": 364,
+      "negative_examples": 164,
+      "overlap_examples": 0,
+      "overlap_unique_images": 0,
+      "overlaps": []
+    }
+  },
+  "limitation": "No overlaps means none against supplied files only; verify all relevant mining shards and runs were provided.",
+  "total_overlap_examples": 0
+}

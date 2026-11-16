@@ -1,0 +1,37 @@
+### Arm A: NOW only, human boxes and ordinary negatives.
+### Copy this file and replace all three paths before running.
+### Training parameters follow arm_d/train_D_lora.yaml.
+### Evaluation is disabled because week4_val_A overlaps the frozen dev set.
+model_name_or_path: /REPLACE_WITH_QWEN_3B_MODEL_PATH
+trust_remote_code: true
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_rank: 16
+lora_alpha: 32
+lora_dropout: 0.05
+lora_target: all
+freeze_vision_tower: true
+template: qwen2_vl
+dataset_dir: /REPLACE_WITH_DATASET_DIR
+media_dir: /REPLACE_WITH_DATASET_DIR
+dataset: week4_train_A
+image_max_pixels: 1003520
+image_min_pixels: 3136
+cutoff_len: 4096
+preprocessing_num_workers: 4
+dataloader_num_workers: 2
+output_dir: /REPLACE_WITH_NEW_ADAPTER_OUTPUT_DIR
+overwrite_output_dir: false
+per_device_train_batch_size: 2
+gradient_accumulation_steps: 8
+learning_rate: 1.0e-4
+num_train_epochs: 2.0
+lr_scheduler_type: cosine
+warmup_ratio: 0.05
+bf16: true
+seed: 42
+logging_steps: 10
+eval_strategy: "no"
+save_strategy: epoch
+report_to: none
