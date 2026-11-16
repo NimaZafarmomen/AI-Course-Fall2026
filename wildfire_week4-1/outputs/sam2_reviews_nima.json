@@ -1,0 +1,706 @@
+{
+  "schema": "wf4_hindsight_review_v1",
+  "fingerprint": "86f46e853ff1903700c87741bb558e5e8d858be3ad1b534e8d2d59397cdad6d9",
+  "reviews": [
+    {
+      "image_id": "figlib:20190915_FIRE_rm-n-mobo-c/1568584140_+01620.jpg",
+      "verdict": "correct",
+      "reviewer": "Clement Susanto",
+      "note": "",
+      "reviewed_at": "2026-11-08T23:16:30.206Z"
+    },
+    {
+      "image_id": "figlib:20191003_FIRE_om-s-mobo-c/1570143819_+01378.jpg",
+      "verdict": "too_large",
+      "reviewer": "Clement Susanto",
+      "note": "Smoke is very faint, but seems to be much smaller than the bounding box.",
+      "reviewed_at": "2026-11-08T23:17:13.786Z"
+    },
+    {
+      "image_id": "figlib:20200206_FIRE_ml-s-mobo-c/1581011715_+00600.jpg",
+      "verdict": "wrong",
+      "reviewer": "Clement Susanto",
+      "note": "Box does not fully cover smoke on the right, then is unsure about ending point on left.",
+      "reviewed_at": "2026-11-08T23:48:42.709Z"
+    },
+    {
+      "image_id": "figlib:20200611_skyline_lp-n-mobo-c/1591902721_+02160.jpg",
+      "verdict": "correct",
+      "reviewer": "Clement Susanto",
+      "note": "",
+      "reviewed_at": "2026-11-08T23:48:48.147Z"
+    },
+    {
+      "image_id": "figlib:20200614_DrumCanyon_syp-w-mobo-c/1592165929_+01680.jpg",
+      "verdict": "correct",
+      "reviewer": "Clement Susanto",
+      "note": "",
+      "reviewed_at": "2026-11-08T23:48:51.548Z"
+    },
+    {
+      "image_id": "figlib:20200807_AppleFire-backfire-operation_hp-n-mobo-c/1596820165_+01680.jpg",
+      "verdict": "correct",
+      "reviewer": "Clement Susanto",
+      "note": "",
+      "reviewed_at": "2026-11-08T23:48:55.475Z"
+    },
+    {
+      "image_id": "figlib:20200808_OliveFire_wc-e-mobo-c/1596909380_+00840.jpg",
+      "verdict": "too_large",
+      "reviewer": "Clement Susanto",
+      "note": "Box covers much more than smoke",
+      "reviewed_at": "2026-11-08T23:49:20.510Z"
+    },
+    {
+      "image_id": "figlib:20200813_VictoriaFire_lp-n-mobo-c/1597362421_+00840.jpg",
+      "verdict": "correct",
+      "reviewer": "Clement Susanto",
+      "note": "",
+      "reviewed_at": "2026-11-08T23:49:57.596Z"
+    },
+    {
+      "image_id": "figlib:20200822_BrattonFire_lp-e-mobo-c/1598127843_+01680.jpg",
+      "verdict": "too_small",
+      "reviewer": "Clement Susanto",
+      "note": "More faint smoke extends outside of box",
+      "reviewed_at": "2026-11-08T23:50:22.254Z"
+    },
+    {
+      "image_id": "figlib:20200822_SloaneFire_lp-n-mobo-c/1598131381_+01500.jpg",
+      "verdict": "correct",
+      "reviewer": "Clement Susanto",
+      "note": "",
+      "reviewed_at": "2026-11-08T23:50:27.692Z"
+    },
+    {
+      "image_id": "figlib:20200828_BorderFire_om-w-mobo-c/1598630501_+01180.jpg",
+      "verdict": "correct",
+      "reviewer": "Clement Susanto",
+      "note": "",
+      "reviewed_at": "2026-11-08T23:50:31.383Z"
+    },
+    {
+      "image_id": "figlib:20200829_inside-Mexico_mlo-s-mobo-c/1598723963_+00480.jpg",
+      "verdict": "correct",
+      "reviewer": "Clement Susanto",
+      "note": "",
+      "reviewed_at": "2026-11-08T23:50:34.072Z"
+    },
+    {
+      "image_id": "figlib:20201105_Roundfire_pi-s-mobo-c/1604615167_+00540.jpg",
+      "verdict": "correct",
+      "reviewer": "Clement Susanto",
+      "note": "",
+      "reviewed_at": "2026-11-08T23:50:37.324Z"
+    },
+    {
+      "image_id": "figlib:20201127_Hawkfire_pi-w-mobo-c/1606511709_+01560.jpg",
+      "verdict": "correct",
+      "reviewer": "Clement Susanto",
+      "note": "",
+      "reviewed_at": "2026-11-08T23:50:41.668Z"
+    },
+    {
+      "image_id": "figlib:20201216_ChaparralFire_om-n-mobo-c/1608156635_+02160.jpg",
+      "verdict": "correct",
+      "reviewer": "Clement Susanto",
+      "note": "",
+      "reviewed_at": "2026-11-08T23:50:44.226Z"
+    },
+    {
+      "image_id": "figlib:20210107_Miguelfire_om-w-mobo-c/1610046101_+01800.jpg",
+      "verdict": "correct",
+      "reviewer": "Clement Susanto",
+      "note": "",
+      "reviewed_at": "2026-11-08T23:50:46.825Z"
+    },
+    {
+      "image_id": "figlib:20210204_FIRE_tp-s-mobo-c/1612465813_+00060.jpg",
+      "verdict": "too_large",
+      "reviewer": "Clement Susanto",
+      "note": "Smoke not found inside box, may be extremely small",
+      "reviewed_at": "2026-11-08T23:51:20.366Z"
+    },
+    {
+      "image_id": "figlib:20210711_FIRE_wc-e-mobo-c/1626026934_+00780.jpg",
+      "verdict": "correct",
+      "reviewer": "Clement Susanto",
+      "note": "",
+      "reviewed_at": "2026-11-08T23:51:23.782Z"
+    },
+    {
+      "image_id": "figlib:20190924_FIRE_bl-s-mobo-c/1569364013_+01920.jpg",
+      "verdict": "correct",
+      "reviewer": "Clement Susanto",
+      "note": "",
+      "reviewed_at": "2026-11-08T23:51:27.568Z"
+    },
+    {
+      "image_id": "figlib:20191001_FIRE_rm-w-mobo-c/1569957066_+01320.jpg",
+      "verdict": "correct",
+      "reviewer": "Clement Susanto",
+      "note": "",
+      "reviewed_at": "2026-11-08T23:51:34.568Z"
+    },
+    {
+      "image_id": "figlib:20190814_Border_lp-s-mobo/1565821805_+01920.jpg",
+      "verdict": "correct",
+      "reviewer": "Clement Susanto",
+      "note": "",
+      "reviewed_at": "2026-11-08T23:51:40.720Z"
+    },
+    {
+      "image_id": "figlib:20180806_FIRE_mg-s-mobo-c/1533577238_+00780.jpg",
+      "verdict": "correct",
+      "reviewer": "Clement Susanto",
+      "note": "",
+      "reviewed_at": "2026-11-08T23:51:43.831Z"
+    },
+    {
+      "image_id": "figlib:20190714_PinosSouth_pi-s-mobo-c/1563124087_+01500.jpg",
+      "verdict": "correct",
+      "reviewer": "Clement Susanto",
+      "note": "",
+      "reviewed_at": "2026-11-08T23:51:54.722Z"
+    },
+    {
+      "image_id": "figlib:20200306_FIRE_mlo-n-mobo-c/1583517919_+02040.jpg",
+      "verdict": "correct",
+      "reviewer": "Clement Susanto",
+      "note": "",
+      "reviewed_at": "2026-11-08T23:51:57.991Z"
+    },
+    {
+      "image_id": "figlib:20200705_FIRE_bm-w-mobo-c/1593984819_+01560.jpg",
+      "verdict": "wrong",
+      "reviewer": "Clement Susanto",
+      "note": "Not completely sure, but there seems to be some smoke away from box",
+      "reviewed_at": "2026-11-08T23:52:45.192Z"
+    },
+    {
+      "image_id": "figlib:20200806_SpringsFire_om-n-mobo-c/1596765875_+01800.jpg",
+      "verdict": "correct",
+      "reviewer": "Clement Susanto",
+      "note": "",
+      "reviewed_at": "2026-11-08T23:52:49.370Z"
+    },
+    {
+      "image_id": "figlib:20200813_Ranch2Fire_sjh-n-mobo-c/1597358378_+02160.jpg",
+      "verdict": "correct",
+      "reviewer": "Clement Susanto",
+      "note": "",
+      "reviewed_at": "2026-11-08T23:52:52.033Z"
+    },
+    {
+      "image_id": "figlib:20210209_FIRE_hp-e-mobo-c/1612894347_+01380.jpg",
+      "verdict": "correct",
+      "reviewer": "Clement Susanto",
+      "note": "",
+      "reviewed_at": "2026-11-08T23:52:56.164Z"
+    },
+    {
+      "image_id": "figlib:20160711_FIRE_ml-n-mobo-c/1468266671_+00600.jpg",
+      "verdict": "too_small",
+      "reviewer": "Clement Susanto",
+      "note": "Impossible to see inside box",
+      "reviewed_at": "2026-11-08T23:53:12.425Z"
+    },
+    {
+      "image_id": "figlib:20160718_FIRE_lp-n-iqeye/1468873452_+00480.jpg",
+      "verdict": "too_large",
+      "reviewer": "Clement Susanto",
+      "note": "Smoke unclear",
+      "reviewed_at": "2026-11-08T23:54:47.362Z"
+    },
+    {
+      "image_id": "figlib:20161113_FIRE_bm-n-mobo-c/1479067113_+00180.jpg",
+      "verdict": "too_large",
+      "reviewer": "Clement Susanto",
+      "note": "Smoke unclear, not sure if present at all",
+      "reviewed_at": "2026-11-08T23:55:04.434Z"
+    },
+    {
+      "image_id": "figlib:20170609_FIRE_sm-n-mobo-c/1497049647_+00000.jpg",
+      "verdict": "too_large",
+      "reviewer": "Clement Susanto",
+      "note": "Smoke unclear, not sure if visible at all",
+      "reviewed_at": "2026-11-08T23:55:24.974Z"
+    },
+    {
+      "image_id": "figlib:20170625_FIRE_mg-s-iqeye/1498416078_+00000.jpg",
+      "verdict": "too_small",
+      "reviewer": "Clement Susanto",
+      "note": "Too small to see inside box",
+      "reviewed_at": "2026-11-08T23:55:46.318Z"
+    },
+    {
+      "image_id": "figlib:20210209_FIRE_hp-e-mobo-c/1612893207_+00240.jpg",
+      "verdict": "too_small",
+      "reviewer": "Max_Engelhorn",
+      "note": "Sample is okay but might cause confusion",
+      "reviewed_at": "2026-11-13T15:09:22.684Z"
+    },
+    {
+      "image_id": "figlib:20160619_FIRE_pi-s-mobo-c/1466359567_+00000.jpg",
+      "verdict": "correct",
+      "reviewer": "Max_Engelhorn",
+      "note": "could be smog, so would flag it as correct",
+      "reviewed_at": "2026-11-13T15:10:36.718Z"
+    },
+    {
+      "image_id": "figlib:20160711_FIRE_ml-n-mobo-c/1468266311_+00240.jpg",
+      "verdict": "too_small",
+      "reviewer": "Max_Engelhorn",
+      "note": "I can't see if smoke is actually in the bounding box",
+      "reviewed_at": "2026-11-13T15:11:19.191Z"
+    },
+    {
+      "image_id": "figlib:20160718_FIRE_lp-n-iqeye/1468873212_+00240.jpg",
+      "verdict": "too_large",
+      "reviewer": "Max_Engelhorn",
+      "note": "I see a plume in the mist and think filling out the entire mist might be a little confusing",
+      "reviewed_at": "2026-11-13T15:13:38.124Z"
+    },
+    {
+      "image_id": "figlib:20161113_FIRE_bm-n-mobo-c/1479067053_+00120.jpg",
+      "verdict": "correct",
+      "reviewer": "Max_Engelhorn",
+      "note": "",
+      "reviewed_at": "2026-11-13T15:13:44.783Z"
+    },
+    {
+      "image_id": "figlib:20170609_FIRE_sm-n-mobo-c/1497049767_+00120.jpg",
+      "verdict": "wrong",
+      "reviewer": "Max_Engelhorn",
+      "note": "I do not see a plume",
+      "reviewed_at": "2026-11-13T15:14:14.277Z"
+    },
+    {
+      "image_id": "figlib:20170625_FIRE_mg-s-iqeye/1498416138_+00060.jpg",
+      "verdict": "too_small",
+      "reviewer": "Max_Engelhorn",
+      "note": "unsure if bounding box actually encloses smoke",
+      "reviewed_at": "2026-11-13T15:15:03.297Z"
+    },
+    {
+      "image_id": "figlib:20170708_Whittier_syp-n-mobo-c/1499546263_+00000.jpg",
+      "verdict": "too_small",
+      "reviewer": "Max_Engelhorn",
+      "note": "I think i see smoke but the bounding box is not big enough",
+      "reviewed_at": "2026-11-13T15:15:35.205Z"
+    },
+    {
+      "image_id": "figlib:20170711_FIRE_bl-e-mobo-c/1499806311_+00180.jpg",
+      "verdict": "too_small",
+      "reviewer": "Max_Engelhorn",
+      "note": "I don't think the bounding box is big enough plus with the background the sample might not be good to use",
+      "reviewed_at": "2026-11-13T15:16:46.890Z"
+    },
+    {
+      "image_id": "figlib:20170713_FIRE_smer-tcs8-mobo-c/1499981275_+00240.jpg",
+      "verdict": "wrong",
+      "reviewer": "Max_Engelhorn",
+      "note": "I do not see a plume !",
+      "reviewed_at": "2026-11-13T15:17:18.264Z"
+    },
+    {
+      "image_id": "figlib:20170821_FIRE_lo-s-mobo-c/1503350003_+00000.jpg",
+      "verdict": "too_small",
+      "reviewer": "Max_Engelhorn",
+      "note": "Unable to properly ascertain if the bounding box clearly capture smoke or not",
+      "reviewed_at": "2026-11-13T15:18:03.196Z"
+    },
+    {
+      "image_id": "figlib:20171010_FIRE_rm-e-mobo-c/1507672742_+00120.jpg",
+      "verdict": "too_small",
+      "reviewer": "Max_Engelhorn",
+      "note": "Might not be smoke bounding box is a little to small",
+      "reviewed_at": "2026-11-13T15:18:38.277Z"
+    },
+    {
+      "image_id": "figlib:20171021_FIRE_pi-e-mobo-c/1508616125_+00000.jpg",
+      "verdict": "correct",
+      "reviewer": "Max_Engelhorn",
+      "note": "While bounding box is quite large it does capture  smaller smoke clouds in the mix",
+      "reviewed_at": "2026-11-13T15:19:08.924Z"
+    },
+    {
+      "image_id": "figlib:20171026_FIRE_smer-tcs8-mobo-c/1509046075_+00000.jpg",
+      "verdict": "too_small",
+      "reviewer": "Max_Engelhorn",
+      "note": "I think there is smoke but its hard to tell with the bounding box",
+      "reviewed_at": "2026-11-13T15:19:32.478Z"
+    },
+    {
+      "image_id": "figlib:20180504_FIRE_rm-n-mobo-c/1525470300_+00180.jpg",
+      "verdict": "correct",
+      "reviewer": "Max_Engelhorn",
+      "note": "",
+      "reviewed_at": "2026-11-13T15:19:56.621Z"
+    },
+    {
+      "image_id": "figlib:20180517_FIRE_rm-n-mobo-c/1526593860_+00000.jpg",
+      "verdict": "correct",
+      "reviewer": "Max_Engelhorn",
+      "note": "",
+      "reviewed_at": "2026-11-13T15:20:07.226Z"
+    },
+    {
+      "image_id": "figlib:20180602_Alison_sp-s-mobo-c/1527970230_+00240.jpg",
+      "verdict": "correct",
+      "reviewer": "Max_Engelhorn",
+      "note": "a little small but its fine",
+      "reviewed_at": "2026-11-13T15:20:33.732Z"
+    },
+    {
+      "image_id": "figlib:20180605_FIRE_rm-w-mobo-c/1528231206_+00000.jpg",
+      "verdict": "too_small",
+      "reviewer": "Max_Engelhorn",
+      "note": "Smoke but the bounding box should be bigger",
+      "reviewed_at": "2026-11-13T15:23:21.920Z"
+    },
+    {
+      "image_id": "figlib:20180606_FIRE_lo-s-mobo-c/1528304543_+00060.jpg",
+      "verdict": "correct",
+      "reviewer": "Max_Engelhorn",
+      "note": "",
+      "reviewed_at": "2026-11-13T15:23:28.545Z"
+    },
+    {
+      "image_id": "figlib:20180612_FIRE_smer-tcs9-mobo-c/1528841157_+00000.jpg",
+      "verdict": "too_small",
+      "reviewer": "Max_Engelhorn",
+      "note": "there is smoke I think but bounding box is too small",
+      "reviewed_at": "2026-11-13T15:24:16.193Z"
+    },
+    {
+      "image_id": "figlib:20180614_Bridle_hp-n-mobo-c/1529020705_+00000.jpg",
+      "verdict": "wrong",
+      "reviewer": "Max_Engelhorn",
+      "note": "There is high key no smoke",
+      "reviewed_at": "2026-11-13T15:25:08.516Z"
+    },
+    {
+      "image_id": "figlib:20180706_FIRE_sm-e-mobo-c/1530897089_+00180.jpg",
+      "verdict": "correct",
+      "reviewer": "Max_Engelhorn",
+      "note": "",
+      "reviewed_at": "2026-11-13T15:25:53.665Z"
+    },
+    {
+      "image_id": "figlib:20190529_94Fire_lp-s-mobo-c/1559167385_+00000.jpg",
+      "verdict": "correct",
+      "reviewer": "Max_Engelhorn",
+      "note": "smaller secondary example",
+      "reviewed_at": "2026-11-13T15:26:33.979Z"
+    },
+    {
+      "image_id": "figlib:20190712_CottonwoodFire_lp-s-mobo-c/1562941325_+00060.jpg",
+      "verdict": "wrong",
+      "reviewer": "Max_Engelhorn",
+      "note": "could be mist/fog . I just looks like mist gathering in a valley",
+      "reviewed_at": "2026-11-13T15:27:28.246Z"
+    },
+    {
+      "image_id": "figlib:20190717_FIRE_pi-w-mobo-c/1563403749_+00000.jpg",
+      "verdict": "too_small",
+      "reviewer": "Max_Engelhorn",
+      "note": "might be smoke but to hard to tell with that bounding box",
+      "reviewed_at": "2026-11-13T15:28:20.040Z"
+    },
+    {
+      "image_id": "figlib:20190803_OtaySouth_lp-s-mobo/1564869485_+00060.jpg",
+      "verdict": "correct",
+      "reviewer": "Max_Engelhorn",
+      "note": "",
+      "reviewed_at": "2026-11-13T15:28:31.593Z"
+    },
+    {
+      "image_id": "figlib:20190813_FIRE_69bravo-e-mobo-c/1565731424_+00240.jpg",
+      "verdict": "correct",
+      "reviewer": "Max_Engelhorn",
+      "note": "",
+      "reviewed_at": "2026-11-13T15:28:43.259Z"
+    },
+    {
+      "image_id": "figlib:20191005_FIRE_bm-e-mobo-c/1570310315_+00060.jpg",
+      "verdict": "correct",
+      "reviewer": "Max_Engelhorn",
+      "note": "",
+      "reviewed_at": "2026-11-13T15:28:57.441Z"
+    },
+    {
+      "image_id": "figlib:20191006_FIRE_ml-w-mobo-c/1570384219_+00182.jpg",
+      "verdict": "correct",
+      "reviewer": "Max_Engelhorn",
+      "note": "",
+      "reviewed_at": "2026-11-13T15:29:02.252Z"
+    },
+    {
+      "image_id": "figlib:20200601_WILDLAND-DRILLS_mlo-e-mobo-c/1591044741_+00000.jpg",
+      "verdict": "too_small",
+      "reviewer": "Max_Engelhorn",
+      "note": "i think there is smoke but the bounding box is missing some of the smoke",
+      "reviewed_at": "2026-11-13T15:29:26.213Z"
+    },
+    {
+      "image_id": "figlib:20190809_PinosSouth_pi-s-mobo/1565372347_+00240.jpg",
+      "verdict": "correct",
+      "reviewer": "Max_Engelhorn",
+      "note": "",
+      "reviewed_at": "2026-11-13T15:29:48.548Z"
+    },
+    {
+      "image_id": "figlib:20190915_FIRE_rm-n-mobo-c/1568582760_+00240.jpg",
+      "verdict": "too_large",
+      "reviewer": "Max_Engelhorn",
+      "note": "There might be a small smoke cloud but hard to tell and the bounding box greatly overexaggerates its space",
+      "reviewed_at": "2026-11-13T15:31:14.478Z"
+    },
+    {
+      "image_id": "figlib:20191003_FIRE_om-s-mobo-c/1570142739_+00298.jpg",
+      "verdict": "correct",
+      "reviewer": "Max_Engelhorn",
+      "note": "",
+      "reviewed_at": "2026-11-13T15:31:29.987Z"
+    },
+    {
+      "image_id": "figlib:20200206_FIRE_ml-s-mobo-c/1581011295_+00180.jpg",
+      "verdict": "too_large",
+      "reviewer": "Max_Engelhorn",
+      "note": "Not only is the bounding box to large , it is also incorrect and actually missing the actual smoke on the right side of the of the image",
+      "reviewed_at": "2026-11-13T15:33:16.725Z"
+    },
+    {
+      "image_id": "figlib:20200614_DrumCanyon_syp-w-mobo-c/1592164429_+00180.jpg",
+      "verdict": "wrong",
+      "reviewer": "Archer Pergande",
+      "note": "There is no clearly visible smoke in this image.",
+      "reviewed_at": "2026-11-13T21:45:05.006Z"
+    },
+    {
+      "image_id": "figlib:20200807_AppleFire-backfire-operation_hp-n-mobo-c/1596818485_+00000.jpg",
+      "verdict": "correct",
+      "reviewer": "Archer Pergande",
+      "note": "",
+      "reviewed_at": "2026-11-13T21:45:33.993Z"
+    },
+    {
+      "image_id": "figlib:20200808_OliveFire_wc-e-mobo-c/1596908721_+00181.jpg",
+      "verdict": "wrong",
+      "reviewer": "Archer Pergande",
+      "note": "No clearly visible smoke in this image. Seems to be mostly fog.",
+      "reviewed_at": "2026-11-13T21:45:54.308Z"
+    },
+    {
+      "image_id": "figlib:20200813_VictoriaFire_lp-n-mobo-c/1597361641_+00060.jpg",
+      "verdict": "too_large",
+      "reviewer": "Archer Pergande",
+      "note": "There does seem to be a small smoke cloud in the bottom left of the box, although the entire box encloses too much space.",
+      "reviewed_at": "2026-11-13T21:46:38.120Z"
+    },
+    {
+      "image_id": "figlib:20200822_BrattonFire_lp-s-mobo-c/1598126345_+00180.jpg",
+      "verdict": "correct",
+      "reviewer": "Archer Pergande",
+      "note": "",
+      "reviewed_at": "2026-11-13T21:46:48.780Z"
+    },
+    {
+      "image_id": "figlib:20200822_SloaneFire_lp-n-mobo-c/1598129881_+00000.jpg",
+      "verdict": "wrong",
+      "reviewer": "Archer Pergande",
+      "note": "I believe this is a camera lens defect, not actual smoke.",
+      "reviewed_at": "2026-11-13T21:47:16.972Z"
+    },
+    {
+      "image_id": "figlib:20210209_FIRE_hp-e-mobo-c/1612894587_+01620.jpg",
+      "verdict": "correct",
+      "reviewer": "Archer Pergande",
+      "note": "",
+      "reviewed_at": "2026-11-13T21:47:22.026Z"
+    },
+    {
+      "image_id": "figlib:20160711_FIRE_ml-n-mobo-c/1468266731_+00660.jpg",
+      "verdict": "wrong",
+      "reviewer": "Archer Pergande",
+      "note": "I can not determine what is in the box, but is is most likely a mountain top and not smoke.",
+      "reviewed_at": "2026-11-13T21:47:51.153Z"
+    },
+    {
+      "image_id": "figlib:20160718_FIRE_lp-n-iqeye/1468873812_+00840.jpg",
+      "verdict": "too_large",
+      "reviewer": "Archer Pergande",
+      "note": "There is a smoke cloud in the box to the left. Box extends too far to the right.",
+      "reviewed_at": "2026-11-13T21:48:30.725Z"
+    },
+    {
+      "image_id": "figlib:20161113_FIRE_bm-n-mobo-c/1479067413_+00480.jpg",
+      "verdict": "wrong",
+      "reviewer": "Archer Pergande",
+      "note": "I do not perceive any smoke in the box.",
+      "reviewed_at": "2026-11-13T21:48:59.596Z"
+    },
+    {
+      "image_id": "figlib:20170609_FIRE_sm-n-mobo-c/1497049947_+00300.jpg",
+      "verdict": "wrong",
+      "reviewer": "Archer Pergande",
+      "note": "Indeterminable. I believe the box contains the mountain side and not any smoke.",
+      "reviewed_at": "2026-11-13T21:50:05.430Z"
+    },
+    {
+      "image_id": "figlib:20170613_FIRE_hp-n-mobo-c/1497380665_+00420.jpg",
+      "verdict": "wrong",
+      "reviewer": "Archer Pergande",
+      "note": "No smoke within the bounding box.",
+      "reviewed_at": "2026-11-13T21:50:18.616Z"
+    },
+    {
+      "image_id": "figlib:20170625_BBM_bm-n-mobo/1498418133_+01740.jpg",
+      "verdict": "correct",
+      "reviewer": "Archer Pergande",
+      "note": "",
+      "reviewed_at": "2026-11-13T21:50:24.236Z"
+    },
+    {
+      "image_id": "figlib:20170708_Whittier_syp-n-mobo-c/1499546323_+00060.jpg",
+      "verdict": "wrong",
+      "reviewer": "Archer Pergande",
+      "note": "No smoke within the bounding box",
+      "reviewed_at": "2026-11-13T21:50:39.125Z"
+    },
+    {
+      "image_id": "figlib:20170711_FIRE_sm-n-mobo-c/1499807367_+00900.jpg",
+      "verdict": "correct",
+      "reviewer": "Archer Pergande",
+      "note": "",
+      "reviewed_at": "2026-11-13T21:50:42.751Z"
+    },
+    {
+      "image_id": "figlib:20170821_FIRE_lo-s-mobo-c/1503350123_+00120.jpg",
+      "verdict": "wrong",
+      "reviewer": "Archer Pergande",
+      "note": "Hard to determine what the bounding box is enclosing. Does not appear to be smoke.",
+      "reviewed_at": "2026-11-13T21:51:10.937Z"
+    },
+    {
+      "image_id": "figlib:20171010_FIRE_hp-w-mobo-c/1507672531_+00060.jpg",
+      "verdict": "wrong",
+      "reviewer": "Archer Pergande",
+      "note": "Bounding box does not contain any smoke.",
+      "reviewed_at": "2026-11-13T21:51:23.443Z"
+    },
+    {
+      "image_id": "figlib:20171021_FIRE_pi-e-mobo-c/1508616185_+00060.jpg",
+      "verdict": "wrong",
+      "reviewer": "Archer Pergande",
+      "note": "Model is confusing fog and landscape with a far distance from camera as smoke.",
+      "reviewed_at": "2026-11-13T21:52:06.761Z"
+    },
+    {
+      "image_id": "figlib:20180504_FIRE_rm-n-mobo-c/1525470240_+00120.jpg",
+      "verdict": "wrong",
+      "reviewer": "Archer Pergande",
+      "note": "Box contains the side of a mountain, no smoke.",
+      "reviewed_at": "2026-11-13T21:52:23.790Z"
+    },
+    {
+      "image_id": "figlib:20180517_FIRE_smer-tcs10-mobo-c/1526593799_+00000.jpg",
+      "verdict": "wrong",
+      "reviewer": "Archer Pergande",
+      "note": "Box does not contain any smoke, seems to be fog.",
+      "reviewed_at": "2026-11-13T21:52:44.728Z"
+    },
+    {
+      "image_id": "figlib:20180602_Alison_sp-s-mobo-c/1527970050_+00060.jpg",
+      "verdict": "wrong",
+      "reviewer": "Archer Pergande",
+      "note": "Hard to determine what the box is encasing, definitely not smoke.",
+      "reviewed_at": "2026-11-13T21:53:04.091Z"
+    },
+    {
+      "image_id": "figlib:20180606_FIRE_lo-s-mobo-c/1528304483_+00000.jpg",
+      "verdict": "wrong",
+      "reviewer": "Archer Pergande",
+      "note": "Fog and distance is being confused as smoke.",
+      "reviewed_at": "2026-11-13T21:53:29.014Z"
+    },
+    {
+      "image_id": "figlib:20180614_FIRE_hp-s-mobo-c/1529013449_+01500.jpg",
+      "verdict": "wrong",
+      "reviewer": "Archer Pergande",
+      "note": "Hard to determine what box is encasing, definitely not smoke.",
+      "reviewed_at": "2026-11-13T21:53:44.328Z"
+    },
+    {
+      "image_id": "figlib:20180706_FIRE_sm-e-mobo-c/1530898829_+01920.jpg",
+      "verdict": "correct",
+      "reviewer": "Archer Pergande",
+      "note": "",
+      "reviewed_at": "2026-11-13T21:53:53.848Z"
+    },
+    {
+      "image_id": "figlib:20180728_FIRE_rm-w-mobo-c/1532817546_+01920.jpg",
+      "verdict": "correct",
+      "reviewer": "Archer Pergande",
+      "note": "",
+      "reviewed_at": "2026-11-13T21:53:58.130Z"
+    },
+    {
+      "image_id": "figlib:20190712_CottonwoodFire_lp-s-mobo-c/1562942525_+01260.jpg",
+      "verdict": "wrong",
+      "reviewer": "Archer Pergande",
+      "note": "Box encloses either a body of water or cloud, does not appear to be smoke.",
+      "reviewed_at": "2026-11-13T21:54:29.559Z"
+    },
+    {
+      "image_id": "figlib:20190803_OtaySouth_lp-s-mobo/1564869725_+00300.jpg",
+      "verdict": "wrong",
+      "reviewer": "Archer Pergande",
+      "note": "Box contains fog, not smoke.",
+      "reviewed_at": "2026-11-13T21:54:43.013Z"
+    },
+    {
+      "image_id": "figlib:20190813_FIRE_69bravo-e-mobo-c/1565733344_+02160.jpg",
+      "verdict": "correct",
+      "reviewer": "Archer Pergande",
+      "note": "",
+      "reviewed_at": "2026-11-13T21:54:48.848Z"
+    },
+    {
+      "image_id": "figlib:20191005_FIRE_bm-e-mobo-c/1570310555_+00300.jpg",
+      "verdict": "correct",
+      "reviewer": "Archer Pergande",
+      "note": "",
+      "reviewed_at": "2026-11-13T21:55:02.223Z"
+    },
+    {
+      "image_id": "figlib:20191006_FIRE_pi-s-mobo-c/1570387627_+01858.jpg",
+      "verdict": "correct",
+      "reviewer": "Archer Pergande",
+      "note": "",
+      "reviewed_at": "2026-11-13T21:55:06.933Z"
+    },
+    {
+      "image_id": "figlib:20180718_FIRE_syp-w-mobo-c/1531941709_+01140.jpg",
+      "verdict": "wrong",
+      "reviewer": "Archer Pergande",
+      "note": "Box appears to be enclosing a part of a cloud, not smoke.",
+      "reviewed_at": "2026-11-13T21:55:35.421Z"
+    },
+    {
+      "image_id": "figlib:20190809_PinosSouth_pi-s-mobo/1565373787_+01680.jpg",
+      "verdict": "wrong",
+      "reviewer": "Archer Pergande",
+      "note": "Box is enclosing a far away mountainside, however, it does seem similar to a smoke cloud.",
+      "reviewed_at": "2026-11-13T21:56:29.577Z"
+    },
+    {
+      "image_id": "figlib:20170711_FIRE_sdsc-e-mobo-c/1499806791_+00180.jpg",
+      "verdict": "correct",
+      "reviewer": "Clement Susanto",
+      "note": "",
+      "reviewed_at": "2026-11-15T04:04:25.449Z"
+    }
+  ]
+}
