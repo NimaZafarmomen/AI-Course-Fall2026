@@ -1,0 +1,340 @@
+[
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "BEFORE:\n<image>\nNOW:\n<image>\nTwo images from the same fixed camera follow. Image 1 (BEFORE) was taken 5 minutes before image 2 (NOW). Look for smoke in image 2 (NOW) only; use image 1 only as a reference for what the scene looked like earlier. Coordinates refer to image 2 (NOW). Answer in three steps, keeping the description brief. Step 1: Describe what appeared or grew between the earlier frame (BEFORE) and NOW, such as a new or enlarging region, or say that nothing did. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: A smoke-like region is visible in the left of NOW, and smoke was already present in BEFORE. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [135, 430, 194, 473], \"label\": \"smoke\"}]"
+      }
+    ],
+    "images": [
+      "/scratch/csusant/wildfire/data/figlib_full315/images/20180602_Alison_sp-w-mobo-c/1527971192_+01200.jpg",
+      "/scratch/csusant/wildfire/data/figlib_full315/images/20180602_Alison_sp-w-mobo-c/1527971492_+01500.jpg"
+    ],
+    "meta": {
+      "image_id": "figlib:20180602_Alison_sp-w-mobo-c/1527971492_+01500.jpg",
+      "category": "smoke_unchanged",
+      "k": 5,
+      "split": "val",
+      "model_input_wh": [
+        1232,
+        812
+      ]
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "BEFORE:\n<image>\nNOW:\n<image>\nTwo images from the same fixed camera follow. Image 1 (BEFORE) was taken 10 minutes before image 2 (NOW). Look for smoke in image 2 (NOW) only; use image 1 only as a reference for what the scene looked like earlier. Coordinates refer to image 2 (NOW). Answer in three steps, keeping the description brief. Step 1: Describe what appeared or grew between the earlier frame (BEFORE) and NOW, such as a new or enlarging region, or say that nothing did. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: A smoke-like region is visible in the right of NOW, and smoke was already present in BEFORE. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [964, 422, 1183, 499], \"label\": \"smoke\"}]"
+      }
+    ],
+    "images": [
+      "/scratch/csusant/wildfire/data/figlib_full315/images/20190529_94Fire_om-n-mobo-c/1559168855_+01500.jpg",
+      "/scratch/csusant/wildfire/data/figlib_full315/images/20190529_94Fire_om-n-mobo-c/1559169455_+02100.jpg"
+    ],
+    "meta": {
+      "image_id": "figlib:20190529_94Fire_om-n-mobo-c/1559169455_+02100.jpg",
+      "category": "smoke_unchanged",
+      "k": 10,
+      "split": "val",
+      "model_input_wh": [
+        1232,
+        812
+      ]
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "BEFORE:\n<image>\nNOW:\n<image>\nTwo images from the same fixed camera follow. Image 1 (BEFORE) was taken 3 minutes before image 2 (NOW). Look for smoke in image 2 (NOW) only; use image 1 only as a reference for what the scene looked like earlier. Coordinates refer to image 2 (NOW). Answer in three steps, keeping the description brief. Step 1: Describe what appeared or grew between the earlier frame (BEFORE) and NOW, such as a new or enlarging region, or say that nothing did. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: A new region has appeared in the right of NOW that is not in BEFORE. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [1101, 308, 1145, 350], \"label\": \"smoke\"}]"
+      }
+    ],
+    "images": [
+      "/scratch/csusant/wildfire/data/figlib_full315/images/20180726_FIRE_so-w-mobo-c/1532623223_-00180.jpg",
+      "/scratch/csusant/wildfire/data/figlib_full315/images/20180726_FIRE_so-w-mobo-c/1532623403_+00000.jpg"
+    ],
+    "meta": {
+      "image_id": "figlib:20180726_FIRE_so-w-mobo-c/1532623403_+00000.jpg",
+      "category": "smoke_unchanged",
+      "k": 3,
+      "split": "val",
+      "model_input_wh": [
+        1148,
+        868
+      ]
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "BEFORE:\n<image>\nNOW:\n<image>\nTwo images from the same fixed camera follow. Image 1 (BEFORE) was taken 1 minutes before image 2 (NOW). Look for smoke in image 2 (NOW) only; use image 1 only as a reference for what the scene looked like earlier. Coordinates refer to image 2 (NOW). Answer in three steps, keeping the description brief. Step 1: Describe what appeared or grew between the earlier frame (BEFORE) and NOW, such as a new or enlarging region, or say that nothing did. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: A smoke-like region is visible in the left of NOW, and smoke was already present in BEFORE. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [2, 343, 214, 394], \"label\": \"smoke\"}]"
+      }
+    ],
+    "images": [
+      "/scratch/csusant/wildfire/data/figlib_full315/images/20180602_FIRE_smer-tcs8-mobo-c/1527980335_+02100.jpg",
+      "/scratch/csusant/wildfire/data/figlib_full315/images/20180602_FIRE_smer-tcs8-mobo-c/1527980395_+02160.jpg"
+    ],
+    "meta": {
+      "image_id": "figlib:20180602_FIRE_smer-tcs8-mobo-c/1527980395_+02160.jpg",
+      "category": "smoke_unchanged",
+      "k": 1,
+      "split": "val",
+      "model_input_wh": [
+        1232,
+        812
+      ]
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "BEFORE:\n<image>\nNOW:\n<image>\nTwo images from the same fixed camera follow. Image 1 (BEFORE) was taken 1 minutes before image 2 (NOW). Look for smoke in image 2 (NOW) only; use image 1 only as a reference for what the scene looked like earlier. Coordinates refer to image 2 (NOW). Answer in three steps, keeping the description brief. Step 1: Describe what appeared or grew between the earlier frame (BEFORE) and NOW, such as a new or enlarging region, or say that nothing did. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: Nothing new appeared between BEFORE and NOW. Step 2: There is nothing to classify as smoke. Step 3: []"
+      }
+    ],
+    "images": [
+      "/scratch/csusant/wildfire/data/figlib_full315/images/20190529_94Fire_lp-s-mobo-c/1559166725_-00660.jpg",
+      "/scratch/csusant/wildfire/data/figlib_full315/images/20190529_94Fire_lp-s-mobo-c/1559166785_-00600.jpg"
+    ],
+    "meta": {
+      "image_id": "figlib:20190529_94Fire_lp-s-mobo-c/1559166785_-00600.jpg",
+      "category": "clean_unchanged",
+      "k": 1,
+      "split": "val",
+      "model_input_wh": [
+        1232,
+        812
+      ]
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "BEFORE:\n<image>\nNOW:\n<image>\nTwo images from the same fixed camera follow. Image 1 (BEFORE) was taken 3 minutes before image 2 (NOW). Look for smoke in image 2 (NOW) only; use image 1 only as a reference for what the scene looked like earlier. Coordinates refer to image 2 (NOW). Answer in three steps, keeping the description brief. Step 1: Describe what appeared or grew between the earlier frame (BEFORE) and NOW, such as a new or enlarging region, or say that nothing did. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: A smoke-like region is visible in the right of NOW, and smoke was already present in BEFORE. Step 2: It matches the description of smoke, a plume rising from a fixed point and expanding, so I treat it as smoke. Step 3: [{\"bbox_2d\": [961, 421, 1206, 499], \"label\": \"smoke\"}]"
+      }
+    ],
+    "images": [
+      "/scratch/csusant/wildfire/data/figlib_full315/images/20190529_94Fire_om-n-mobo-c/1559168795_+01440.jpg",
+      "/scratch/csusant/wildfire/data/figlib_full315/images/20190529_94Fire_om-n-mobo-c/1559168975_+01620.jpg"
+    ],
+    "meta": {
+      "image_id": "figlib:20190529_94Fire_om-n-mobo-c/1559168975_+01620.jpg",
+      "category": "smoke_unchanged",
+      "k": 3,
+      "split": "val",
+      "model_input_wh": [
+        1232,
+        812
+      ]
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "BEFORE:\n<image>\nNOW:\n<image>\nTwo images from the same fixed camera follow. Image 1 (BEFORE) was taken 1 minutes before image 2 (NOW). Look for smoke in image 2 (NOW) only; use image 1 only as a reference for what the scene looked like earlier. Coordinates refer to image 2 (NOW). Answer in three steps, keeping the description brief. Step 1: Describe what appeared or grew between the earlier frame (BEFORE) and NOW, such as a new or enlarging region, or say that nothing did. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: Parts of the scene differ between BEFORE and NOW, but no region is a new plume rising from a fixed point. Step 2: The differences are confusers and not smoke. Step 3: []"
+      }
+    ],
+    "images": [
+      "/scratch/csusant/wildfire/data/figlib_full315/images/20210209_FIRE_tp-w-mobo-c/1612892235_-02400.jpg",
+      "/scratch/csusant/wildfire/data/figlib_full315/images/20210209_FIRE_tp-w-mobo-c/1612892295_-02340.jpg"
+    ],
+    "meta": {
+      "image_id": "figlib:20210209_FIRE_tp-w-mobo-c/1612892295_-02340.jpg",
+      "category": "clean_changed",
+      "k": 1,
+      "split": "val",
+      "model_input_wh": [
+        1232,
+        812
+      ]
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "BEFORE:\n<image>\nNOW:\n<image>\nTwo images from the same fixed camera follow. Image 1 (BEFORE) was taken 1 minutes before image 2 (NOW). Look for smoke in image 2 (NOW) only; use image 1 only as a reference for what the scene looked like earlier. Coordinates refer to image 2 (NOW). Answer in three steps, keeping the description brief. Step 1: Describe what appeared or grew between the earlier frame (BEFORE) and NOW, such as a new or enlarging region, or say that nothing did. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: Parts of the scene differ between BEFORE and NOW, but no region is a new plume rising from a fixed point. Step 2: The differences are confusers and not smoke. Step 3: []"
+      }
+    ],
+    "images": [
+      "/scratch/csusant/wildfire/data/figlib_full315/images/20170901_FIRE_om-s-mobo-c/1504300899_-02340.jpg",
+      "/scratch/csusant/wildfire/data/figlib_full315/images/20170901_FIRE_om-s-mobo-c/1504300959_-02280.jpg"
+    ],
+    "meta": {
+      "image_id": "figlib:20170901_FIRE_om-s-mobo-c/1504300959_-02280.jpg",
+      "category": "clean_changed",
+      "k": 1,
+      "split": "val",
+      "model_input_wh": [
+        1148,
+        868
+      ]
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "BEFORE:\n<image>\nNOW:\n<image>\nTwo images from the same fixed camera follow. Image 1 (BEFORE) was taken 5 minutes before image 2 (NOW). Look for smoke in image 2 (NOW) only; use image 1 only as a reference for what the scene looked like earlier. Coordinates refer to image 2 (NOW). Answer in three steps, keeping the description brief. Step 1: Describe what appeared or grew between the earlier frame (BEFORE) and NOW, such as a new or enlarging region, or say that nothing did. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: Nothing new appeared between BEFORE and NOW. Step 2: There is nothing to classify as smoke. Step 3: []"
+      }
+    ],
+    "images": [
+      "/scratch/csusant/wildfire/data/figlib_full315/images/20180602_FIRE_smer-tcs8-mobo-c/1527976495_-01740.jpg",
+      "/scratch/csusant/wildfire/data/figlib_full315/images/20180602_FIRE_smer-tcs8-mobo-c/1527976795_-01440.jpg"
+    ],
+    "meta": {
+      "image_id": "figlib:20180602_FIRE_smer-tcs8-mobo-c/1527976795_-01440.jpg",
+      "category": "clean_unchanged",
+      "k": 5,
+      "split": "val",
+      "model_input_wh": [
+        1232,
+        812
+      ]
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "BEFORE:\n<image>\nNOW:\n<image>\nTwo images from the same fixed camera follow. Image 1 (BEFORE) was taken 5 minutes before image 2 (NOW). Look for smoke in image 2 (NOW) only; use image 1 only as a reference for what the scene looked like earlier. Coordinates refer to image 2 (NOW). Answer in three steps, keeping the description brief. Step 1: Describe what appeared or grew between the earlier frame (BEFORE) and NOW, such as a new or enlarging region, or say that nothing did. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: Nothing new appeared between BEFORE and NOW. Step 2: There is nothing to classify as smoke. Step 3: []"
+      }
+    ],
+    "images": [
+      "/scratch/csusant/wildfire/data/figlib_full315/images/20170609_FIRE_sm-n-mobo-c/1497049107_-00540.jpg",
+      "/scratch/csusant/wildfire/data/figlib_full315/images/20170609_FIRE_sm-n-mobo-c/1497049407_-00240.jpg"
+    ],
+    "meta": {
+      "image_id": "figlib:20170609_FIRE_sm-n-mobo-c/1497049407_-00240.jpg",
+      "category": "clean_unchanged",
+      "k": 5,
+      "split": "val",
+      "model_input_wh": [
+        1148,
+        868
+      ]
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "BEFORE:\n<image>\nNOW:\n<image>\nTwo images from the same fixed camera follow. Image 1 (BEFORE) was taken 5 minutes before image 2 (NOW). Look for smoke in image 2 (NOW) only; use image 1 only as a reference for what the scene looked like earlier. Coordinates refer to image 2 (NOW). Answer in three steps, keeping the description brief. Step 1: Describe what appeared or grew between the earlier frame (BEFORE) and NOW, such as a new or enlarging region, or say that nothing did. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: Parts of the scene differ between BEFORE and NOW, but no region is a new plume rising from a fixed point. Step 2: The differences are confusers and not smoke. Step 3: []"
+      }
+    ],
+    "images": [
+      "/scratch/csusant/wildfire/data/figlib_full315/images/20210711_FIRE_wc-e-mobo-c/1626025494_-00660.jpg",
+      "/scratch/csusant/wildfire/data/figlib_full315/images/20210711_FIRE_wc-e-mobo-c/1626025794_-00360.jpg"
+    ],
+    "meta": {
+      "image_id": "figlib:20210711_FIRE_wc-e-mobo-c/1626025794_-00360.jpg",
+      "category": "clean_changed",
+      "k": 5,
+      "split": "val",
+      "model_input_wh": [
+        1232,
+        812
+      ]
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "BEFORE:\n<image>\nNOW:\n<image>\nTwo images from the same fixed camera follow. Image 1 (BEFORE) was taken 10 minutes before image 2 (NOW). Look for smoke in image 2 (NOW) only; use image 1 only as a reference for what the scene looked like earlier. Coordinates refer to image 2 (NOW). Answer in three steps, keeping the description brief. Step 1: Describe what appeared or grew between the earlier frame (BEFORE) and NOW, such as a new or enlarging region, or say that nothing did. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: Parts of the scene differ between BEFORE and NOW, but no region is a new plume rising from a fixed point. Step 2: The differences are confusers and not smoke. Step 3: []"
+      }
+    ],
+    "images": [
+      "/scratch/csusant/wildfire/data/figlib_full315/images/20200822_BrattonFire_lp-s-mobo-c/1598124845_-01320.jpg",
+      "/scratch/csusant/wildfire/data/figlib_full315/images/20200822_BrattonFire_lp-s-mobo-c/1598125445_-00720.jpg"
+    ],
+    "meta": {
+      "image_id": "figlib:20200822_BrattonFire_lp-s-mobo-c/1598125445_-00720.jpg",
+      "category": "clean_changed",
+      "k": 10,
+      "split": "val",
+      "model_input_wh": [
+        1232,
+        812
+      ]
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "BEFORE:\n<image>\nNOW:\n<image>\nTwo images from the same fixed camera follow. Image 1 (BEFORE) was taken 5 minutes before image 2 (NOW). Look for smoke in image 2 (NOW) only; use image 1 only as a reference for what the scene looked like earlier. Coordinates refer to image 2 (NOW). Answer in three steps, keeping the description brief. Step 1: Describe what appeared or grew between the earlier frame (BEFORE) and NOW, such as a new or enlarging region, or say that nothing did. Step 2: Decide whether each such region is smoke or a confuser. Smoke rises from a fixed point near the ground and expands. Confusers such as cloud, fog, haze, dust, and glare drift or change uniformly instead. Step 3: End your reply with the box of each smoke region only, as a JSON array of objects, each with \"bbox_2d\": [x1, y1, x2, y2] and \"label\": \"smoke\", using absolute pixel coordinates in the image supplied to the model. The coordinates are the top-left and bottom-right corners. If there is no smoke, end with []."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: Parts of the scene differ between BEFORE and NOW, but no region is a new plume rising from a fixed point. Step 2: The differences are confusers and not smoke. Step 3: []"
+      }
+    ],
+    "images": [
+      "/scratch/csusant/wildfire/data/figlib_full315/images/20200822_BrattonFire_lp-s-mobo-c/1598125325_-00840.jpg",
+      "/scratch/csusant/wildfire/data/figlib_full315/images/20200822_BrattonFire_lp-s-mobo-c/1598125625_-00540.jpg"
+    ],
+    "meta": {
+      "image_id": "figlib:20200822_BrattonFire_lp-s-mobo-c/1598125625_-00540.jpg",
+      "category": "clean_changed",
+      "k": 5,
+      "split": "val",
+      "model_input_wh": [
+        1232,
+        812
+      ]
+    }
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "manifest": "/home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week4-1/manifests/figlib_dev400.jsonl",
+  "manifest_sha256": "48475afa8c972695d19e8b2962519e1770a591350742930ef22e75697c7b9f44",
+  "model": "/scratch/csusant/wildfire/models/Qwen2.5-VL-3B-Instruct",
+  "adapter": "/scratch/csusant/wildfire/week4_finish_results/adapter_D_provisional",
+  "k_minutes": 3,
+  "reference_policy": "at or before t-3 min, within one additional minute; skip missing",
+  "max_pixels": 1003520,
+  "requested": 400,
+  "reference_status": {
+    "missing_reference": 14,
+    "exact": 369,
+    "substitute": 17
+  },
+  "decision_policy": "smoke inferred from valid final boxes; independent decision/box agreement unavailable"
+}

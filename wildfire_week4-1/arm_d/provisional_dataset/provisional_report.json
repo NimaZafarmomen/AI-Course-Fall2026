@@ -1,0 +1,67 @@
+{
+  "status": "provisional",
+  "seed": 42,
+  "dev_manifest_sha256": "48475afa8c972695d19e8b2962519e1770a591350742930ef22e75697c7b9f44",
+  "image_root": "/scratch/csusant/wildfire/data/figlib_full315/images",
+  "splits": {
+    "train": {
+      "source": "/home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week4-1/hardneg/lf/two_image_train.json",
+      "source_sha256": "8cca914cedc622fcb194b5a58ab36edf5940d5c8344279d80a536dc3e1a81628",
+      "source_rows": 1460,
+      "eligible_by_category": {
+        "clean_changed": 112,
+        "clean_unchanged": 192,
+        "smoke_changed": 142,
+        "smoke_unchanged": 183
+      },
+      "selected_by_category": {
+        "smoke_unchanged": 112,
+        "clean_changed": 112,
+        "smoke_changed": 112,
+        "clean_unchanged": 112
+      },
+      "selected_by_gap": {
+        "5": 112,
+        "3": 87,
+        "10": 119,
+        "1": 130
+      },
+      "excluded": {
+        "other_gap": 831
+      }
+    },
+    "val": {
+      "source": "/home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week4-1/hardneg/lf/two_image_val.json",
+      "source_sha256": "3f5787b5a15bf19bef440ac4c76a9387f9190646bbd3c8188132c2af0b32ef08",
+      "source_rows": 76,
+      "eligible_by_category": {
+        "clean_changed": 5,
+        "clean_unchanged": 3,
+        "smoke_changed": 0,
+        "smoke_unchanged": 5
+      },
+      "selected_by_category": {
+        "smoke_unchanged": 5,
+        "clean_unchanged": 3,
+        "clean_changed": 5
+      },
+      "selected_by_gap": {
+        "5": 5,
+        "10": 2,
+        "3": 2,
+        "1": 4
+      },
+      "excluded": {
+        "other_gap": 47,
+        "dev_image_or_reference": 16
+      }
+    }
+  },
+  "limitations": [
+    "Earlier export; final review gate and updated propagation not applied.",
+    "Uses earlier hard-negative selection, not the requested single-image re-mining.",
+    "Filters existing pairs to k=1,3,5,10; references were not newly drawn at random.",
+    "Downsampled to balance the four categories; not the final shared B/D/E sample set.",
+    "The repository dev manifest hash differs from the hash in the task instructions; confirm the agreed manifest."
+  ]
+}
