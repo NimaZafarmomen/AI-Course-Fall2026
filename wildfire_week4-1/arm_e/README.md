@@ -31,19 +31,19 @@ The local `data/figlib/seq` lacks post-onset frames, and the other copies were p
 ## Torch blocker RESOLVED (2026-11-17)
 `torch/bin/*` was empty in envs `lf` and `vlm` (cause unknown); restored from the torch 2.13.0+cu126 wheel.
 
-## Waiting for
-- (Obsolete after the SAM2 drop, only needed to document the gate) Clement: merged 100-review JSON (`wf4_hindsight_review_v1`, same fingerprint) and whether the 80/10 gate passed.
-- Archer: date of SAM2 rerun / updated labels (a change after export means re-export).
-- Nima: locked training settings (and any README/pipeline changes).
+## Status of inputs (2026-11-17)
+- Clement's merged reviews: no longer needed for training (SAM2 dropped); used only to document the failed gate.
+- Nima's settings: Arm D's config was used. Archer's SAM2 rerun: also failed the gate and is not used.
+- Remaining for the team: train/eval Arms A, B, D on the new datasets and compare with E (not done here). Dataset images and `adapter_E` are NOT in git; they live under `/scratch/mengelh/Wildfire VLM/week4_finish_results/` (needs read access for teammates).
 
-## How to finish once inputs arrive
-Env: `/scratch/mengelh/Wildfire VLM/envs/vlm`; set `TORCH_DISABLE_NATIVE_JIT=1` (no C compiler for Triton).
-1. Replace `labels/hard_negatives.jsonl` in a working copy of the Nima zip root with the single-image mining hard negatives; set `image_root` in its config.json to `/scratch/mengelh/Wildfire VLM/data/figlib/seq`.
-2. `wildfire_finish_week4.py finalize --review <merged.json>` -> `dataset_<ts>/` (two_image, single, counts, hard negatives).
-3. `python add_arm_e.py --dataset dataset_<ts>` (E = single + hint, identical samples/answers).
-4. `python export_arm_a.py --dataset dataset_<ts>` (A = human boxes + non-hard negatives subset).
-5. Set DATASET_DIR in `train_E_lora.yaml` (apply Nima's settings), train with LLaMA-Factory, then `eval_dev.py --hint change --adapter <dir>`.
+## How it was run (reproduce)
+Env: `/scratch/mengelh/Wildfire VLM/envs/vlm` (needs `peft` 0.18.1 for eval) and `envs/lf` for training; set `TORCH_DISABLE_NATIVE_JIT=1`.
+1. Working copy `week4_finish_results/final_nosam2/` of the Nima zip: single-image-mining hard negatives, SAM2 skipped, `image_root` = `/scratch/mengelh/Wildfire VLM/data/figlib_full/seq`.
+2. `python code/wildfire_finish_week4.py finalize --project . --results . --review manual_review/reviews_merged.json` -> `dataset_20261117T180900Z_aa3dfa/`.
+3. `python add_arm_e.py --dataset <dataset>` (E = single + hint); `python export_arm_a.py --dataset <dataset>` (A).
+4. `llamafactory-cli train datasets_20261117T180900Z_aa3dfa/train_E_resolved.yaml` (dataset paths are local to this machine).
+5. `python eval_dev.py --root <week4_finish_a100_..._d9b3b9 extracted zip> --out results/dev_E_trained --hint change --adapter <adapter_E>`.
 
 ## Files
-`mine_single_image.py`, `eval_dev.py`, `change_hint.py`, `add_arm_e.py`, `export_arm_a.py`, `train_E_lora.yaml`, `results/`.
-Note: the zip's `finalize` was not run yet; no dry run with real reviews exists. Do not fabricate reviews.
+`mine_single_image.py`, `eval_dev.py`, `change_hint.py`, `add_arm_e.py`, `export_arm_a.py`, `train_E_lora.yaml`, `results/` (zero-shot, control, `dev_E_trained/`), `datasets_20261117T180900Z_aa3dfa/` (dataset JSONs, reports, resolved config; no images).
+Note: the merged-review `finalize` ran with SAM2 labels skipped, so "manual quality passed = False" is expected. Do not fabricate reviews.
