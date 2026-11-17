@@ -1,0 +1,20 @@
+{
+ "hint": "change",
+ "adapter": "/scratch/mengelh/Wildfire VLM/week4_finish_results/adapter_E",
+ "n": 400,
+ "positives": 200,
+ "negatives": 200,
+ "accuracy": 0.745,
+ "smoke_recall": 0.545,
+ "false_alarms": "11 / 200",
+ "false_alarm_rate": 0.055,
+ "positive_miou": 0.18655403378617613,
+ "localization_hit_rate": 0.48,
+ "invalid_replies": 0,
+ "targets_without_reference_no_hint": 3,
+ "hint_k_counts": {
+  "3": 383,
+  "1": 14,
+  "None": 3
+ }
+}

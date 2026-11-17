@@ -15,7 +15,7 @@ B, D, E share identical samples, answers and hard negatives. Release rule (Cleme
 | Single-image re-mining | DONE: `mine_single_image.py` -> `week4_finish_results/mining_single/` (3B, NOW only, native prompt). 6,424 pairs (5,730 train / 694 val), 0 invalid replies. Hard negatives (parsed box on a pre-plume NOW): **657 train, 68 val = 725** (46 events, 78 sequences; gaps k=1:212, 3:222, 5:163, 10:128). Nima's earlier two-image pass found only 57 train / 1 val; 50 of those also appear here. Category counts per dataset follow after the export. |
 | Review frames 1-33 | Max done; JSON sent to Clement |
 | Four datasets A/B/D/E + counts | DONE (2026-11-17, SAM2 labels dropped, gate failed). Folder `week4_finish_results/final_nosam2/dataset_20261117T180900Z_aa3dfa`. B/D (single/two_image): 3,068 train / 383 val. E (single + hint): 3,068 / 383, same samples and answers. A: 2,411 train / 366 val (657 train + 17 val hard negatives excluded). Train categories: change_without_smoke 814, new_smoke 322, no_change_no_smoke 966, persistent_smoke 966. Val: 60 / 19 / 123 / 181. Exported hard negatives: 657 train, 17 val (68 val mined, 51 not exported). 383 of 400 frozen dev targets exported (rest in `validation.json`). `finalize` reports manual quality passed = False (expected). |
-| E adapter/config | BLOCKED: `train_E_resolved.yaml` ready (Arm D settings), but `import torch` fails in envs `lf` and `vlm` (`torch/bin/torch_shm_manager` missing, dirs emptied 2026-11-17 ~09:20). Restore `torch/bin/*` from the torch 2.13.0+cu126 wheel or reinstall, then `llamafactory-cli train week4_finish_results/train_E_resolved.yaml`, then `eval_dev.py --hint change --adapter <dir>`. NOT trained or evaluated yet. |
+| E adapter + dev eval | DONE (2026-11-17). Trained LoRA with Arm D settings (2 epochs, 384 steps, final eval loss 0.1956); adapter at `/scratch/mengelh/Wildfire VLM/week4_finish_results/adapter_E` (not in git). Dev eval with change hint (`results/dev_E_trained/`, 400 targets): acc 0.745, recall 0.545, false alarms 11/200, positive mIoU 0.187, hit rate 0.48, 0 invalid replies. Compare zero-shot E: acc 0.678 / recall 0.68 / FA 65 / mIoU 0.072 / hit 0.455; no-hint control: 0.72 / 0.53 / FA 18 / 0.136 / 0.475. Needed `peft` 0.18.1 installed in `envs/vlm` and torch/bin restored. Not compared to trained A/B/D here. |
 
 ## DECISION (2026-11-17): SAM2 hindsight labels are dropped from all arms
 The 80%/10% release gate failed, and the team (Clement) confirmed that no SAM2 hindsight labels go into training.
@@ -28,8 +28,8 @@ The 80%/10% release gate failed, and the team (Clement) confirmed that no SAM2 h
 ## Image blocker RESOLVED (2026-11-17)
 The local `data/figlib/seq` lacks post-onset frames, and the other copies were permission denied. The 210 needed sequences were re-downloaded from the public HPWREN tarballs (`scripts/download_figlib.sh` source) into `data/figlib_full/seq` (all `+` frames present). `final_nosam2/config.json` `image_root` and `add_arm_e.py` `SEQ` now point there (original config saved as `config.json.bak_imageroot`). `mine_single_image.py` and `eval_dev.py` still use the old path (pre-plume only; fine for their targets). Pipeline run: finalize -> add_arm_e.py -> export_arm_a.py, all successful.
 
-## Current blocker (2026-11-17): torch broken in both envs
-See the E adapter row above. Not yet trained.
+## Torch blocker RESOLVED (2026-11-17)
+`torch/bin/*` was empty in envs `lf` and `vlm` (cause unknown); restored from the torch 2.13.0+cu126 wheel.
 
 ## Waiting for
 - (Obsolete after the SAM2 drop, only needed to document the gate) Clement: merged 100-review JSON (`wf4_hindsight_review_v1`, same fingerprint) and whether the 80/10 gate passed.
