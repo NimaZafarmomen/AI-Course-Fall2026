@@ -1,0 +1,106 @@
+{
+  "all_week4_requirements_complete": false,
+  "available_data_export_complete": true,
+  "category_counts_available": {
+    "train": {
+      "change_without_smoke": 814,
+      "new_smoke": 322,
+      "no_change_no_smoke": 4916,
+      "persistent_smoke": 2785
+    },
+    "val": {
+      "change_without_smoke": 60,
+      "new_smoke": 19,
+      "no_change_no_smoke": 123,
+      "persistent_smoke": 181
+    }
+  },
+  "category_counts_exported": {
+    "train": {
+      "change_without_smoke": 814,
+      "new_smoke": 322,
+      "no_change_no_smoke": 966,
+      "persistent_smoke": 966
+    },
+    "val": {
+      "change_without_smoke": 60,
+      "new_smoke": 19,
+      "no_change_no_smoke": 123,
+      "persistent_smoke": 181
+    }
+  },
+  "coverage_policy": "available validated labels only; unresolved positives are not negatives",
+  "dataset_folder": "/scratch/mengelh/Wildfire VLM/week4_finish_results/final_nosam2/dataset_20261117T180900Z_aa3dfa",
+  "dev_sha256": "bb7a909b8f67c33fcbbba7f47a8786e637347ecafbd3e7829c950976a52e6259",
+  "exported_hard_negative_counts": {
+    "train": 657,
+    "val": 17
+  },
+  "frozen_dev_targets_exported": 383,
+  "frozen_dev_targets_not_exported": [
+    "figlib:20170901_FIRE_om-s-mobo-c/1504300899_-02340.jpg",
+    "figlib:20170901_FIRE_om-s-mobo-c/1504300959_-02280.jpg",
+    "figlib:20171021_FIRE_pi-e-mobo-c/1508613845_-02280.jpg",
+    "figlib:20180602_FIRE_rm-n-mobo-c/1527976260_-02280.jpg",
+    "figlib:20180602_FIRE_smer-tcs9-mobo-c/1527975957_-02280.jpg",
+    "figlib:20180726_FIRE_so-n-mobo-c/1532621117_-02280.jpg",
+    "figlib:20190529_94Fire_om-n-mobo-c/1559165075_-02280.jpg",
+    "figlib:20190629_FIRE_hp-n-mobo-c/1561830985_-02340.jpg",
+    "figlib:20190629_FIRE_hp-n-mobo-c/1561831045_-02280.jpg",
+    "figlib:20200206_FIRE_ml-s-mobo-c/1581008715_-02400.jpg",
+    "figlib:20200822_BrattonFire_lp-e-mobo-c/1598123823_-02340.jpg",
+    "figlib:20200822_BrattonFire_lp-s-mobo-c/1598123765_-02400.jpg",
+    "figlib:20200822_BrattonFire_lp-s-mobo-c/1598123825_-02340.jpg",
+    "figlib:20210209_FIRE_hp-e-mobo-c/1612890627_-02340.jpg",
+    "figlib:20210209_FIRE_tp-w-mobo-c/1612892235_-02400.jpg",
+    "figlib:20210711_FIRE_wc-e-mobo-c/1626023814_-02340.jpg",
+    "figlib:20210711_FIRE_wc-e-mobo-c/1626023874_-02280.jpg"
+  ],
+  "gap_counts_by_split": {
+    "train": {
+      "1": 708,
+      "10": 805,
+      "3": 764,
+      "5": 791
+    },
+    "val": {
+      "3": 383
+    }
+  },
+  "hard_negative_counts": {
+    "train": 657,
+    "val": 68
+  },
+  "manual_quality": {
+    "count": 100,
+    "counts": {
+      "correct": 48,
+      "too_large": 11,
+      "too_small": 15,
+      "wrong": 26
+    },
+    "early_count": 53,
+    "manual_reviews_sha256": "9dfc52bc26221a4b70f1138da15ae4a1688b646e13cf002862f06c99392d1343",
+    "percentages": {
+      "correct": 48.0,
+      "too_large": 11.0,
+      "too_small": 15.0,
+      "wrong": 26.0
+    },
+    "predeclared_gate": {
+      "max_wrong_fraction": 0.1,
+      "min_correct_fraction": 0.8
+    },
+    "quality_gate_passed": false,
+    "sample_requirement_met": true
+  },
+  "missing_train_categories": [],
+  "pending_seed_records": 42,
+  "ready_for_week5_review": false,
+  "seed_review_blocks_available_data_export": false,
+  "skipped_pairs": {
+    "unknown_smoke_or_box": 3849
+  },
+  "test_images_used_for_training_or_mining": 0,
+  "test_sha256": "f6195b9519721cfc4aca5b11adb5797bd78ada63bb29ab277eab7ebd21c19ef6"
+}

@@ -18,7 +18,7 @@ sys.path.insert(0, str(HERE))
 import change_hint as H
 from PIL import Image
 
-SEQ = Path("/scratch/mengelh/Wildfire VLM/data/figlib/seq")
+SEQ = Path("/scratch/mengelh/Wildfire VLM/data/figlib_full/seq")
 
 
 def full_res(image_id, seq):

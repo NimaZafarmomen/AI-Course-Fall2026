@@ -1,0 +1,21 @@
+{
+ "train": {
+  "kept": 2411,
+  "of": 3068,
+  "breakdown": {
+   "human_original|kept=True": 1264,
+   "human_seed|kept=True": 24,
+   "negative_hard|kept=False": 657,
+   "negative_ordinary|kept=True": 1123
+  }
+ },
+ "val": {
+  "kept": 366,
+  "of": 383,
+  "breakdown": {
+   "human_original|kept=True": 200,
+   "negative_hard|kept=False": 17,
+   "negative_ordinary|kept=True": 166
+  }
+ }
+}

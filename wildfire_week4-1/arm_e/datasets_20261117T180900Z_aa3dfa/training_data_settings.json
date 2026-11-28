@@ -1,0 +1,13 @@
+{
+  "dataset_dir": "/scratch/mengelh/Wildfire VLM/week4_finish_results/final_nosam2/dataset_20261117T180900Z_aa3dfa",
+  "eval_single": "week4_val_single",
+  "eval_two_image": "week4_val_two_image",
+  "image_max_pixels": 1003520,
+  "image_min_pixels": 3136,
+  "media_dir": "/scratch/mengelh/Wildfire VLM/week4_finish_results/final_nosam2/dataset_20261117T180900Z_aa3dfa",
+  "note": "Use the explicit eval_dataset; do not resplit train. Dataset settings only, no training job launched. Retain image_max_pixels to preserve exported geometry.",
+  "template": "qwen2_vl",
+  "train_single": "week4_train_single",
+  "train_two_image": "week4_train_two_image",
+  "val_size": 0
+}

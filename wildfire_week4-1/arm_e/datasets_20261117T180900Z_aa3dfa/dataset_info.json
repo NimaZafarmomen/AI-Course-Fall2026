@@ -1,0 +1,66 @@
+{
+ "week4_train_single": {
+  "columns": {
+   "images": "images",
+   "messages": "conversations"
+  },
+  "file_name": "week4_train_single.json",
+  "formatting": "sharegpt"
+ },
+ "week4_train_two_image": {
+  "columns": {
+   "images": "images",
+   "messages": "conversations"
+  },
+  "file_name": "week4_train_two_image.json",
+  "formatting": "sharegpt"
+ },
+ "week4_val_single": {
+  "columns": {
+   "images": "images",
+   "messages": "conversations"
+  },
+  "file_name": "week4_val_single.json",
+  "formatting": "sharegpt"
+ },
+ "week4_val_two_image": {
+  "columns": {
+   "images": "images",
+   "messages": "conversations"
+  },
+  "file_name": "week4_val_two_image.json",
+  "formatting": "sharegpt"
+ },
+ "week4_train_A": {
+  "file_name": "week4_train_A.json",
+  "formatting": "sharegpt",
+  "columns": {
+   "messages": "conversations",
+   "images": "images"
+  }
+ },
+ "week4_val_A": {
+  "file_name": "week4_val_A.json",
+  "formatting": "sharegpt",
+  "columns": {
+   "messages": "conversations",
+   "images": "images"
+  }
+ },
+ "week4_train_single_hint": {
+  "file_name": "week4_train_single_hint.json",
+  "formatting": "sharegpt",
+  "columns": {
+   "messages": "conversations",
+   "images": "images"
+  }
+ },
+ "week4_val_single_hint": {
+  "file_name": "week4_val_single_hint.json",
+  "formatting": "sharegpt",
+  "columns": {
+   "messages": "conversations",
+   "images": "images"
+  }
+ }
+}

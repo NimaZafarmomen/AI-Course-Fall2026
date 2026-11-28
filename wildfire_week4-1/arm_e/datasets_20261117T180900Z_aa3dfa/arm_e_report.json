@@ -1,0 +1,42 @@
+{
+ "counts": {
+  "train": {
+   "samples": 3068,
+   "by_category": {
+    "new_smoke": 322,
+    "persistent_smoke": 966,
+    "change_without_smoke": 814,
+    "no_change_no_smoke": 966
+   },
+   "hard_negatives": 657
+  },
+  "val": {
+   "samples": 383,
+   "by_category": {
+    "new_smoke": 19,
+    "persistent_smoke": 181,
+    "change_without_smoke": 60,
+    "no_change_no_smoke": 123
+   },
+   "hard_negatives": 17
+  }
+ },
+ "hint_regions_hist": {
+  "train": {
+   "0": 175,
+   "1": 127,
+   "2": 79,
+   "3": 78,
+   "4": 74,
+   "5": 2535
+  },
+  "val": {
+   "0": 2,
+   "1": 25,
+   "2": 16,
+   "3": 17,
+   "4": 21,
+   "5": 302
+  }
+ }
+}
