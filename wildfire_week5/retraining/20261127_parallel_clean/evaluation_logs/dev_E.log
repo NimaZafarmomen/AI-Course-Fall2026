@@ -1,0 +1,11 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:03<00:03,  3.44s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:04<00:00,  1.92s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:04<00:00,  2.15s/it]
+Traceback (most recent call last):
+  File "/home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/eval_four.py", line 27, in <module>
+    boxes,hint=change_hint.make_hint(before,now,(iw,ih)); content[-1]['text']=base+'\n'+hint; inputs=prepare(content)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week4-1/arm_e/change_hint.py", line 73, in make_hint
+    boxes = change_regions(before, now, now_size)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week4-1/arm_e/change_hint.py", line 46, in change_regions
+    import cv2
+ModuleNotFoundError: No module named 'cv2'

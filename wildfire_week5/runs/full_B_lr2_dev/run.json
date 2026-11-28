@@ -1,0 +1,14 @@
+{
+  "arm": "B",
+  "adapter": "wildfire_week5/runs/full_B_lr2",
+  "manifest": "/home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week4-1/manifests/figlib_dev400.jsonl",
+  "manifest_sha256": "48475afa8c972695d19e8b2962519e1770a591350742930ef22e75697c7b9f44",
+  "reference_status": {
+    "missing_reference": 14,
+    "exact": 369,
+    "substitute": 17
+  },
+  "max_pixels": 2007040,
+  "reference_policy": "k=3 minutes, at most one minute earlier",
+  "cohort": "all targets with eligible k=3 reference"
+}

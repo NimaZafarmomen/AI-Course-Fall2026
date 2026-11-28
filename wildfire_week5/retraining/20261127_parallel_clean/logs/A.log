@@ -1,0 +1,1115 @@
+[INFO|2026-11-27 14:53:41] llamafactory.hparams.parser:406 >> Process rank: 0, world size: 1, device: cuda:0, distributed training: False, compute dtype: torch.bfloat16
+[INFO|hub.py:365] 2026-11-27 14:53:41,925 >> Offline mode: forcing local_files_only=True
+[INFO|tokenization_utils_base.py:1947] 2026-11-27 14:53:41,942 >> Offline mode: forcing local_files_only=True
+[INFO|tokenization_utils_base.py:2058] 2026-11-27 14:53:41,947 >> loading file vocab.json
+[INFO|tokenization_utils_base.py:2058] 2026-11-27 14:53:41,947 >> loading file merges.txt
+[INFO|tokenization_utils_base.py:2058] 2026-11-27 14:53:41,947 >> loading file tokenizer.json
+[INFO|tokenization_utils_base.py:2058] 2026-11-27 14:53:41,947 >> loading file added_tokens.json
+[INFO|tokenization_utils_base.py:2058] 2026-11-27 14:53:41,947 >> loading file special_tokens_map.json
+[INFO|tokenization_utils_base.py:2058] 2026-11-27 14:53:41,947 >> loading file tokenizer_config.json
+[INFO|tokenization_utils_base.py:2058] 2026-11-27 14:53:41,947 >> loading file chat_template.jinja
+[INFO|tokenization_utils_base.py:2323] 2026-11-27 14:53:42,335 >> Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+[INFO|hub.py:365] 2026-11-27 14:53:42,335 >> Offline mode: forcing local_files_only=True
+[INFO|hub.py:365] 2026-11-27 14:53:42,335 >> Offline mode: forcing local_files_only=True
+[INFO|image_processing_base.py:323] 2026-11-27 14:53:42,335 >> Offline mode: forcing local_files_only=True
+[INFO|image_processing_base.py:378] 2026-11-27 14:53:42,336 >> loading configuration file /scratch/csusant/wildfire/models/Qwen2.5-VL-3B-Instruct/preprocessor_config.json
+[INFO|image_processing_base.py:323] 2026-11-27 14:53:42,343 >> Offline mode: forcing local_files_only=True
+[INFO|image_processing_base.py:378] 2026-11-27 14:53:42,343 >> loading configuration file /scratch/csusant/wildfire/models/Qwen2.5-VL-3B-Instruct/preprocessor_config.json
+[INFO|image_processing_base.py:433] 2026-11-27 14:53:42,348 >> Image processor Qwen2VLImageProcessorFast {
+  "crop_size": null,
+  "data_format": "channels_first",
+  "default_to_square": true,
+  "device": null,
+  "do_center_crop": null,
+  "do_convert_rgb": true,
+  "do_normalize": true,
+  "do_rescale": true,
+  "do_resize": true,
+  "image_mean": [
+    0.48145466,
+    0.4578275,
+    0.40821073
+  ],
+  "image_processor_type": "Qwen2VLImageProcessorFast",
+  "image_std": [
+    0.26862954,
+    0.26130258,
+    0.27577711
+  ],
+  "input_data_format": null,
+  "max_pixels": 12845056,
+  "merge_size": 2,
+  "min_pixels": 3136,
+  "patch_size": 14,
+  "processor_class": "Qwen2_5_VLProcessor",
+  "resample": 3,
+  "rescale_factor": 0.00392156862745098,
+  "return_tensors": null,
+  "size": {
+    "longest_edge": 12845056,
+    "shortest_edge": 3136
+  },
+  "temporal_patch_size": 2
+}
+
+[INFO|tokenization_utils_base.py:1947] 2026-11-27 14:53:42,348 >> Offline mode: forcing local_files_only=True
+[INFO|tokenization_utils_base.py:2058] 2026-11-27 14:53:42,350 >> loading file vocab.json
+[INFO|tokenization_utils_base.py:2058] 2026-11-27 14:53:42,350 >> loading file merges.txt
+[INFO|tokenization_utils_base.py:2058] 2026-11-27 14:53:42,350 >> loading file tokenizer.json
+[INFO|tokenization_utils_base.py:2058] 2026-11-27 14:53:42,350 >> loading file added_tokens.json
+[INFO|tokenization_utils_base.py:2058] 2026-11-27 14:53:42,350 >> loading file special_tokens_map.json
+[INFO|tokenization_utils_base.py:2058] 2026-11-27 14:53:42,350 >> loading file tokenizer_config.json
+[INFO|tokenization_utils_base.py:2058] 2026-11-27 14:53:42,350 >> loading file chat_template.jinja
+[INFO|tokenization_utils_base.py:2323] 2026-11-27 14:53:42,689 >> Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+[INFO|processing_utils.py:704] 2026-11-27 14:53:42,689 >> Offline mode: forcing local_files_only=True
+[INFO|processing_utils.py:884] 2026-11-27 14:53:43,263 >> Processor Qwen2_5_VLProcessor:
+- image_processor: Qwen2VLImageProcessorFast {
+  "crop_size": null,
+  "data_format": "channels_first",
+  "default_to_square": true,
+  "device": null,
+  "do_center_crop": null,
+  "do_convert_rgb": true,
+  "do_normalize": true,
+  "do_rescale": true,
+  "do_resize": true,
+  "image_mean": [
+    0.48145466,
+    0.4578275,
+    0.40821073
+  ],
+  "image_processor_type": "Qwen2VLImageProcessorFast",
+  "image_std": [
+    0.26862954,
+    0.26130258,
+    0.27577711
+  ],
+  "input_data_format": null,
+  "max_pixels": 12845056,
+  "merge_size": 2,
+  "min_pixels": 3136,
+  "patch_size": 14,
+  "processor_class": "Qwen2_5_VLProcessor",
+  "resample": 3,
+  "rescale_factor": 0.00392156862745098,
+  "return_tensors": null,
+  "size": {
+    "longest_edge": 12845056,
+    "shortest_edge": 3136
+  },
+  "temporal_patch_size": 2
+}
+
+- tokenizer: Qwen2TokenizerFast(name_or_path='/scratch/csusant/wildfire/models/Qwen2.5-VL-3B-Instruct', vocab_size=151643, model_max_length=131072, is_fast=True, padding_side='right', truncation_side='right', special_tokens={'eos_token': '<|im_end|>', 'pad_token': '<|endoftext|>', 'additional_special_tokens': ['<|im_start|>', '<|im_end|>', '<|object_ref_start|>', '<|object_ref_end|>', '<|box_start|>', '<|box_end|>', '<|quad_start|>', '<|quad_end|>', '<|vision_start|>', '<|vision_end|>', '<|vision_pad|>', '<|image_pad|>', '<|video_pad|>']}, clean_up_tokenization_spaces=False, added_tokens_decoder={
+	151643: AddedToken("<|endoftext|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151644: AddedToken("<|im_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151645: AddedToken("<|im_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151646: AddedToken("<|object_ref_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151647: AddedToken("<|object_ref_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151648: AddedToken("<|box_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151649: AddedToken("<|box_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151650: AddedToken("<|quad_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151651: AddedToken("<|quad_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151652: AddedToken("<|vision_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151653: AddedToken("<|vision_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151654: AddedToken("<|vision_pad|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151655: AddedToken("<|image_pad|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151656: AddedToken("<|video_pad|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151657: AddedToken("<tool_call>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151658: AddedToken("</tool_call>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151659: AddedToken("<|fim_prefix|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151660: AddedToken("<|fim_middle|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151661: AddedToken("<|fim_suffix|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151662: AddedToken("<|fim_pad|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151663: AddedToken("<|repo_name|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151664: AddedToken("<|file_sep|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+}
+)
+
+{
+  "processor_class": "Qwen2_5_VLProcessor"
+}
+
+[INFO|2026-11-27 14:53:43] llamafactory.data.loader:143 >> Loading dataset week5_train_A.json...
+[INFO|hub.py:365] 2026-11-27 14:53:43,543 >> Offline mode: forcing local_files_only=True
+[INFO|configuration_utils.py:691] 2026-11-27 14:53:43,545 >> loading configuration file /scratch/csusant/wildfire/models/Qwen2.5-VL-3B-Instruct/config.json
+[INFO|configuration_utils.py:765] 2026-11-27 14:53:43,547 >> Model config Qwen2_5_VLConfig {
+  "architectures": [
+    "Qwen2_5_VLForConditionalGeneration"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 2048,
+  "image_token_id": 151655,
+  "initializer_range": 0.02,
+  "intermediate_size": 11008,
+  "max_position_embeddings": 128000,
+  "max_window_layers": 70,
+  "model_type": "qwen2_5_vl",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 36,
+  "num_key_value_heads": 2,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": {
+    "mrope_section": [
+      16,
+      24,
+      24
+    ],
+    "rope_type": "default",
+    "type": "default"
+  },
+  "rope_theta": 1000000.0,
+  "sliding_window": 32768,
+  "tie_word_embeddings": true,
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.51.3",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "video_token_id": 151656,
+  "vision_config": {
+    "depth": 32,
+    "fullatt_block_indexes": [
+      7,
+      15,
+      23,
+      31
+    ],
+    "hidden_act": "silu",
+    "hidden_size": 1280,
+    "in_channels": 3,
+    "in_chans": 3,
+    "intermediate_size": 3420,
+    "model_type": "qwen2_5_vl",
+    "num_heads": 16,
+    "out_hidden_size": 2048,
+    "patch_size": 14,
+    "spatial_merge_size": 2,
+    "spatial_patch_size": 14,
+    "temporal_patch_size": 2,
+    "tokens_per_second": 2,
+    "window_size": 112
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652,
+  "vision_token_id": 151654,
+  "vocab_size": 151936
+}
+
+training example:
+input_ids:
+[151644, 8948, 198, 2610, 525, 264, 10950, 17847, 13, 151645, 198, 151644, 872, 198, 151652, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151653, 198, 10380, 369, 16205, 304, 279, 22407, 2168, 13, 21806, 304, 2326, 7354, 11, 10282, 279, 4008, 9814, 13, 14822, 220, 16, 25, 60785, 9434, 16205, 12681, 13604, 476, 1977, 6857, 525, 9434, 13, 14822, 220, 17, 25, 98881, 3425, 1817, 374, 16205, 476, 264, 2335, 872, 13, 14822, 220, 18, 25, 3972, 448, 264, 4718, 1334, 315, 16205, 14697, 11, 1817, 448, 330, 58456, 62, 17, 67, 788, 508, 87, 16, 11, 379, 16, 11, 856, 17, 11, 379, 17, 60, 323, 330, 1502, 788, 330, 3563, 4740, 497, 304, 10740, 15751, 315, 279, 17221, 22407, 2168, 13, 1416, 1052, 374, 902, 16205, 11, 835, 448, 72375, 151645, 198, 151644, 77091, 198, 8304, 220, 16, 25, 2308, 16205, 12681, 5537, 374, 9434, 13, 14822, 220, 17, 25, 2619, 374, 902, 16205, 13, 14822, 220, 18, 25, 3056, 151645, 198]
+inputs:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+<|vision_start|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|vision_end|>
+Look for smoke in the NOW image. Answer in three steps, keeping the description brief. Step 1: Describe visible smoke-like regions or say none are visible. Step 2: Decide whether each is smoke or a confuser. Step 3: End with a JSON array of smoke boxes, each with "bbox_2d": [x1, y1, x2, y2] and "label": "smoke", in absolute pixels of the supplied NOW image. If there is no smoke, end with [].<|im_end|>
+<|im_start|>assistant
+Step 1: No smoke-like region is visible. Step 2: There is no smoke. Step 3: []<|im_end|>
+
+label_ids:
+[-100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, 8304, 220, 16, 25, 2308, 16205, 12681, 5537, 374, 9434, 13, 14822, 220, 17, 25, 2619, 374, 902, 16205, 13, 14822, 220, 18, 25, 3056, 151645, 198]
+labels:
+Step 1: No smoke-like region is visible. Step 2: There is no smoke. Step 3: []<|im_end|>
+
+[INFO|2026-11-27 14:53:43] llamafactory.model.model_utils.kv_cache:143 >> KV cache is disabled during training.
+[INFO|modeling_utils.py:4169] 2026-11-27 14:53:43,559 >> Offline mode: forcing local_files_only=True
+[INFO|modeling_utils.py:1121] 2026-11-27 14:53:43,560 >> loading weights file /scratch/csusant/wildfire/models/Qwen2.5-VL-3B-Instruct/model.safetensors.index.json
+[INFO|modeling_utils.py:2167] 2026-11-27 14:53:43,563 >> Instantiating Qwen2_5_VLForConditionalGeneration model under default dtype torch.bfloat16.
+[INFO|configuration_utils.py:1142] 2026-11-27 14:53:43,564 >> Generate config GenerationConfig {
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "use_cache": false
+}
+
+[INFO|modeling_utils.py:2167] 2026-11-27 14:53:43,565 >> Instantiating Qwen2_5_VisionTransformerPretrainedModel model under default dtype torch.bfloat16.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:09<00:09,  9.24s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:15<00:00,  7.74s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:15<00:00,  7.96s/it]
+[INFO|modeling_utils.py:4930] 2026-11-27 14:53:59,589 >> All model checkpoint weights were used when initializing Qwen2_5_VLForConditionalGeneration.
+
+[INFO|modeling_utils.py:4938] 2026-11-27 14:53:59,590 >> All the weights of Qwen2_5_VLForConditionalGeneration were initialized from the model checkpoint at /scratch/csusant/wildfire/models/Qwen2.5-VL-3B-Instruct.
+If your task is similar to the task the model of the checkpoint was trained on, you can already use Qwen2_5_VLForConditionalGeneration for predictions without further training.
+[INFO|configuration_utils.py:1095] 2026-11-27 14:53:59,595 >> loading configuration file /scratch/csusant/wildfire/models/Qwen2.5-VL-3B-Instruct/generation_config.json
+[INFO|configuration_utils.py:1142] 2026-11-27 14:53:59,596 >> Generate config GenerationConfig {
+  "bos_token_id": 151643,
+  "do_sample": true,
+  "eos_token_id": [
+    151645,
+    151643
+  ],
+  "pad_token_id": 151643,
+  "repetition_penalty": 1.05,
+  "temperature": 1e-06
+}
+
+[INFO|2026-11-27 14:53:59] llamafactory.model.model_utils.checkpointing:143 >> Gradient checkpointing enabled.
+[INFO|2026-11-27 14:53:59] llamafactory.model.model_utils.attention:143 >> Using torch SDPA for faster training and inference.
+[INFO|2026-11-27 14:53:59] llamafactory.model.adapter:143 >> Upcasting trainable params to float32.
+[INFO|2026-11-27 14:53:59] llamafactory.model.adapter:143 >> Fine-tuning method: LoRA
+[INFO|2026-11-27 14:53:59] llamafactory.model.model_utils.misc:143 >> Found linear modules: up_proj,v_proj,o_proj,k_proj,gate_proj,q_proj,down_proj
+[INFO|2026-11-27 14:53:59] llamafactory.model.model_utils.visual:143 >> Set vision model not trainable: ['visual.patch_embed', 'visual.blocks'].
+[INFO|2026-11-27 14:53:59] llamafactory.model.model_utils.visual:143 >> Set multi model projector not trainable: visual.merger.
+[INFO|2026-11-27 14:54:00] llamafactory.model.loader:143 >> trainable params: 29,933,568 || all params: 3,784,556,544 || trainable%: 0.7909
+Detected kernel version 4.18.0, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+[INFO|trainer.py:698] 2026-11-27 14:54:00,408 >> max_steps is given, it will override any value given in num_train_epochs
+[INFO|trainer.py:748] 2026-11-27 14:54:00,408 >> Using auto half precision backend
+[INFO|trainer.py:2414] 2026-11-27 14:54:00,687 >> ***** Running training *****
+[INFO|trainer.py:2415] 2026-11-27 14:54:00,688 >>   Num examples = 517
+[INFO|trainer.py:2416] 2026-11-27 14:54:00,688 >>   Num Epochs = 7
+[INFO|trainer.py:2417] 2026-11-27 14:54:00,688 >>   Instantaneous batch size per device = 1
+[INFO|trainer.py:2420] 2026-11-27 14:54:00,688 >>   Total train batch size (w. parallel, distributed & accumulation) = 16
+[INFO|trainer.py:2421] 2026-11-27 14:54:00,688 >>   Gradient Accumulation steps = 16
+[INFO|trainer.py:2422] 2026-11-27 14:54:00,689 >>   Total optimization steps = 200
+[INFO|trainer.py:2423] 2026-11-27 14:54:00,694 >>   Number of trainable parameters = 29,933,568
+  0%|          | 0/200 [00:00<?, ?it/s]  0%|          | 1/200 [00:34<1:53:05, 34.10s/it]  1%|          | 2/200 [01:04<1:44:23, 31.63s/it]  2%|▏         | 3/200 [01:34<1:41:43, 30.98s/it]  2%|▏         | 4/200 [02:03<1:38:32, 30.16s/it]  2%|▎         | 5/200 [02:32<1:37:36, 30.04s/it]  3%|▎         | 6/200 [03:01<1:35:57, 29.68s/it]  4%|▎         | 7/200 [03:30<1:34:16, 29.31s/it]  4%|▍         | 8/200 [04:00<1:34:06, 29.41s/it]  4%|▍         | 9/200 [04:29<1:33:45, 29.45s/it]  5%|▌         | 10/200 [04:59<1:33:33, 29.54s/it]                                                    5%|▌         | 10/200 [04:59<1:33:33, 29.54s/it]  6%|▌         | 11/200 [05:28<1:32:21, 29.32s/it]  6%|▌         | 12/200 [05:56<1:31:12, 29.11s/it]  6%|▋         | 13/200 [06:26<1:31:05, 29.23s/it]  7%|▋         | 14/200 [06:54<1:29:42, 28.94s/it]  8%|▊         | 15/200 [07:24<1:29:53, 29.15s/it]  8%|▊         | 16/200 [07:52<1:28:46, 28.95s/it]  8%|▊         | 17/200 [08:20<1:27:40, 28.75s/it]  9%|▉         | 18/200 [08:51<1:28:44, 29.26s/it] 10%|▉         | 19/200 [09:19<1:27:22, 28.97s/it] 10%|█         | 20/200 [09:48<1:27:00, 29.00s/it]                                                   10%|█         | 20/200 [09:48<1:27:00, 29.00s/it][INFO|trainer.py:3984] 2026-11-27 15:03:49,520 >> Saving model checkpoint to /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-20
+[INFO|hub.py:365] 2026-11-27 15:03:49,582 >> Offline mode: forcing local_files_only=True
+[INFO|configuration_utils.py:691] 2026-11-27 15:03:49,584 >> loading configuration file /scratch/csusant/wildfire/models/Qwen2.5-VL-3B-Instruct/config.json
+[INFO|configuration_utils.py:765] 2026-11-27 15:03:49,585 >> Model config Qwen2_5_VLConfig {
+  "architectures": [
+    "Qwen2_5_VLForConditionalGeneration"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 2048,
+  "image_token_id": 151655,
+  "initializer_range": 0.02,
+  "intermediate_size": 11008,
+  "max_position_embeddings": 128000,
+  "max_window_layers": 70,
+  "model_type": "qwen2_5_vl",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 36,
+  "num_key_value_heads": 2,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": {
+    "mrope_section": [
+      16,
+      24,
+      24
+    ],
+    "rope_type": "default",
+    "type": "default"
+  },
+  "rope_theta": 1000000.0,
+  "sliding_window": 32768,
+  "tie_word_embeddings": true,
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.51.3",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "video_token_id": 151656,
+  "vision_config": {
+    "depth": 32,
+    "fullatt_block_indexes": [
+      7,
+      15,
+      23,
+      31
+    ],
+    "hidden_act": "silu",
+    "hidden_size": 1280,
+    "in_channels": 3,
+    "in_chans": 3,
+    "intermediate_size": 3420,
+    "model_type": "qwen2_5_vl",
+    "num_heads": 16,
+    "out_hidden_size": 2048,
+    "patch_size": 14,
+    "spatial_merge_size": 2,
+    "spatial_patch_size": 14,
+    "temporal_patch_size": 2,
+    "tokens_per_second": 2,
+    "window_size": 112
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652,
+  "vision_token_id": 151654,
+  "vocab_size": 151936
+}
+
+[INFO|tokenization_utils_base.py:2510] 2026-11-27 15:03:49,854 >> tokenizer config file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-20/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2519] 2026-11-27 15:03:49,857 >> Special tokens file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-20/special_tokens_map.json
+[INFO|image_processing_base.py:260] 2026-11-27 15:03:50,524 >> Image processor saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-20/preprocessor_config.json
+[INFO|tokenization_utils_base.py:2510] 2026-11-27 15:03:50,528 >> tokenizer config file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-20/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2519] 2026-11-27 15:03:50,530 >> Special tokens file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-20/special_tokens_map.json
+[INFO|processing_utils.py:648] 2026-11-27 15:03:51,181 >> chat template saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-20/chat_template.json
+ 10%|█         | 21/200 [10:19<1:27:35, 29.36s/it] 11%|█         | 22/200 [10:48<1:27:25, 29.47s/it] 12%|█▏        | 23/200 [11:17<1:26:22, 29.28s/it] 12%|█▏        | 24/200 [11:45<1:25:07, 29.02s/it] 12%|█▎        | 25/200 [12:15<1:25:15, 29.23s/it] 13%|█▎        | 26/200 [12:44<1:24:49, 29.25s/it] 14%|█▎        | 27/200 [13:14<1:24:12, 29.20s/it] 14%|█▍        | 28/200 [13:42<1:23:12, 29.03s/it] 14%|█▍        | 29/200 [14:11<1:22:25, 28.92s/it] 15%|█▌        | 30/200 [14:40<1:21:53, 28.90s/it]                                                   15%|█▌        | 30/200 [14:40<1:21:53, 28.90s/it] 16%|█▌        | 31/200 [15:08<1:21:14, 28.84s/it] 16%|█▌        | 32/200 [15:38<1:21:16, 29.02s/it] 16%|█▋        | 33/200 [15:47<1:03:46, 22.91s/it]{'loss': 0.7341, 'grad_norm': 1.0714141130447388, 'learning_rate': 9e-05, 'epoch': 0.31}
+{'loss': 0.2752, 'grad_norm': 0.45197346806526184, 'learning_rate': 9.944739353007344e-05, 'epoch': 0.62}
+{'loss': 0.2447, 'grad_norm': 0.3059749901294708, 'learning_rate': 9.755282581475769e-05, 'epoch': 0.93}
+ 17%|█▋        | 34/200 [16:16<1:09:03, 24.96s/it] 18%|█▊        | 35/200 [16:46<1:12:42, 26.44s/it] 18%|█▊        | 36/200 [17:15<1:14:17, 27.18s/it] 18%|█▊        | 37/200 [17:44<1:14:58, 27.60s/it] 19%|█▉        | 38/200 [18:13<1:15:47, 28.07s/it] 20%|█▉        | 39/200 [18:42<1:15:53, 28.28s/it] 20%|██        | 40/200 [19:11<1:16:09, 28.56s/it]                                                   20%|██        | 40/200 [19:11<1:16:09, 28.56s/it][INFO|trainer.py:3984] 2026-11-27 15:13:12,034 >> Saving model checkpoint to /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-40
+[INFO|hub.py:365] 2026-11-27 15:13:12,093 >> Offline mode: forcing local_files_only=True
+[INFO|configuration_utils.py:691] 2026-11-27 15:13:12,094 >> loading configuration file /scratch/csusant/wildfire/models/Qwen2.5-VL-3B-Instruct/config.json
+[INFO|configuration_utils.py:765] 2026-11-27 15:13:12,096 >> Model config Qwen2_5_VLConfig {
+  "architectures": [
+    "Qwen2_5_VLForConditionalGeneration"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 2048,
+  "image_token_id": 151655,
+  "initializer_range": 0.02,
+  "intermediate_size": 11008,
+  "max_position_embeddings": 128000,
+  "max_window_layers": 70,
+  "model_type": "qwen2_5_vl",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 36,
+  "num_key_value_heads": 2,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": {
+    "mrope_section": [
+      16,
+      24,
+      24
+    ],
+    "rope_type": "default",
+    "type": "default"
+  },
+  "rope_theta": 1000000.0,
+  "sliding_window": 32768,
+  "tie_word_embeddings": true,
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.51.3",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "video_token_id": 151656,
+  "vision_config": {
+    "depth": 32,
+    "fullatt_block_indexes": [
+      7,
+      15,
+      23,
+      31
+    ],
+    "hidden_act": "silu",
+    "hidden_size": 1280,
+    "in_channels": 3,
+    "in_chans": 3,
+    "intermediate_size": 3420,
+    "model_type": "qwen2_5_vl",
+    "num_heads": 16,
+    "out_hidden_size": 2048,
+    "patch_size": 14,
+    "spatial_merge_size": 2,
+    "spatial_patch_size": 14,
+    "temporal_patch_size": 2,
+    "tokens_per_second": 2,
+    "window_size": 112
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652,
+  "vision_token_id": 151654,
+  "vocab_size": 151936
+}
+
+[INFO|tokenization_utils_base.py:2510] 2026-11-27 15:13:12,385 >> tokenizer config file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-40/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2519] 2026-11-27 15:13:12,392 >> Special tokens file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-40/special_tokens_map.json
+[INFO|image_processing_base.py:260] 2026-11-27 15:13:13,109 >> Image processor saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-40/preprocessor_config.json
+[INFO|tokenization_utils_base.py:2510] 2026-11-27 15:13:13,115 >> tokenizer config file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-40/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2519] 2026-11-27 15:13:13,118 >> Special tokens file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-40/special_tokens_map.json
+[INFO|processing_utils.py:648] 2026-11-27 15:13:13,772 >> chat template saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-40/chat_template.json
+ 20%|██        | 41/200 [19:42<1:17:24, 29.21s/it] 21%|██        | 42/200 [20:11<1:17:07, 29.29s/it] 22%|██▏       | 43/200 [20:40<1:16:16, 29.15s/it] 22%|██▏       | 44/200 [21:09<1:15:30, 29.04s/it] 22%|██▎       | 45/200 [21:38<1:15:37, 29.27s/it] 23%|██▎       | 46/200 [22:07<1:14:53, 29.18s/it] 24%|██▎       | 47/200 [22:37<1:14:44, 29.31s/it] 24%|██▍       | 48/200 [23:06<1:13:40, 29.08s/it] 24%|██▍       | 49/200 [23:35<1:13:14, 29.10s/it] 25%|██▌       | 50/200 [24:04<1:12:52, 29.15s/it]                                                   25%|██▌       | 50/200 [24:04<1:12:52, 29.15s/it] 26%|██▌       | 51/200 [24:34<1:12:40, 29.27s/it] 26%|██▌       | 52/200 [25:03<1:12:24, 29.35s/it] 26%|██▋       | 53/200 [25:33<1:12:02, 29.40s/it] 27%|██▋       | 54/200 [26:02<1:11:41, 29.46s/it] 28%|██▊       | 55/200 [26:32<1:11:16, 29.49s/it] 28%|██▊       | 56/200 [27:01<1:10:18, 29.29s/it] 28%|██▊       | 57/200 [27:30<1:10:01, 29.38s/it] 29%|██▉       | 58/200 [27:59<1:09:20, 29.30s/it] 30%|██▉       | 59/200 [28:29<1:09:10, 29.43s/it] 30%|███       | 60/200 [28:59<1:08:43, 29.45s/it]                                                   30%|███       | 60/200 [28:59<1:08:43, 29.45s/it][INFO|trainer.py:3984] 2026-11-27 15:22:59,750 >> Saving model checkpoint to /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-60
+[INFO|hub.py:365] 2026-11-27 15:22:59,782 >> Offline mode: forcing local_files_only=True
+[INFO|configuration_utils.py:691] 2026-11-27 15:22:59,783 >> loading configuration file /scratch/csusant/wildfire/models/Qwen2.5-VL-3B-Instruct/config.json
+[INFO|configuration_utils.py:765] 2026-11-27 15:22:59,784 >> Model config Qwen2_5_VLConfig {
+  "architectures": [
+    "Qwen2_5_VLForConditionalGeneration"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 2048,
+  "image_token_id": 151655,
+  "initializer_range": 0.02,
+  "intermediate_size": 11008,
+  "max_position_embeddings": 128000,
+  "max_window_layers": 70,
+  "model_type": "qwen2_5_vl",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 36,
+  "num_key_value_heads": 2,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": {
+    "mrope_section": [
+      16,
+      24,
+      24
+    ],
+    "rope_type": "default",
+    "type": "default"
+  },
+  "rope_theta": 1000000.0,
+  "sliding_window": 32768,
+  "tie_word_embeddings": true,
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.51.3",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "video_token_id": 151656,
+  "vision_config": {
+    "depth": 32,
+    "fullatt_block_indexes": [
+      7,
+      15,
+      23,
+      31
+    ],
+    "hidden_act": "silu",
+    "hidden_size": 1280,
+    "in_channels": 3,
+    "in_chans": 3,
+    "intermediate_size": 3420,
+    "model_type": "qwen2_5_vl",
+    "num_heads": 16,
+    "out_hidden_size": 2048,
+    "patch_size": 14,
+    "spatial_merge_size": 2,
+    "spatial_patch_size": 14,
+    "temporal_patch_size": 2,
+    "tokens_per_second": 2,
+    "window_size": 112
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652,
+  "vision_token_id": 151654,
+  "vocab_size": 151936
+}
+
+[INFO|tokenization_utils_base.py:2510] 2026-11-27 15:23:00,068 >> tokenizer config file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-60/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2519] 2026-11-27 15:23:00,071 >> Special tokens file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-60/special_tokens_map.json
+[INFO|image_processing_base.py:260] 2026-11-27 15:23:00,815 >> Image processor saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-60/preprocessor_config.json
+[INFO|tokenization_utils_base.py:2510] 2026-11-27 15:23:00,819 >> tokenizer config file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-60/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2519] 2026-11-27 15:23:00,823 >> Special tokens file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-60/special_tokens_map.json
+[INFO|processing_utils.py:648] 2026-11-27 15:23:01,524 >> chat template saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-60/chat_template.json
+ 30%|███       | 61/200 [29:29<1:09:12, 29.87s/it] 31%|███       | 62/200 [29:59<1:08:36, 29.83s/it] 32%|███▏      | 63/200 [30:29<1:08:00, 29.78s/it] 32%|███▏      | 64/200 [30:59<1:07:38, 29.84s/it] 32%|███▎      | 65/200 [31:28<1:06:33, 29.58s/it] 33%|███▎      | 66/200 [31:36<51:57, 23.27s/it]  {'loss': 0.224, 'grad_norm': 0.1903594583272934, 'learning_rate': 9.43611409721806e-05, 'epoch': 1.22}
+{'loss': 0.2416, 'grad_norm': 0.25853484869003296, 'learning_rate': 8.995939984474624e-05, 'epoch': 1.53}
+{'loss': 0.206, 'grad_norm': 0.15261046588420868, 'learning_rate': 8.44676704559283e-05, 'epoch': 1.84}
+ 34%|███▎      | 67/200 [32:07<56:42, 25.58s/it] 34%|███▍      | 68/200 [32:36<58:32, 26.61s/it] 34%|███▍      | 69/200 [33:06<59:51, 27.41s/it] 35%|███▌      | 70/200 [33:35<1:00:54, 28.11s/it]                                                   35%|███▌      | 70/200 [33:35<1:00:54, 28.11s/it] 36%|███▌      | 71/200 [34:05<1:01:25, 28.57s/it] 36%|███▌      | 72/200 [34:35<1:01:40, 28.91s/it] 36%|███▋      | 73/200 [35:03<1:01:09, 28.89s/it] 37%|███▋      | 74/200 [35:33<1:01:01, 29.06s/it] 38%|███▊      | 75/200 [36:02<1:00:21, 28.97s/it] 38%|███▊      | 76/200 [36:31<59:48, 28.94s/it]   38%|███▊      | 77/200 [37:00<59:54, 29.22s/it] 39%|███▉      | 78/200 [37:30<59:27, 29.24s/it] 40%|███▉      | 79/200 [38:00<59:28, 29.49s/it] 40%|████      | 80/200 [38:29<58:45, 29.38s/it]                                                 40%|████      | 80/200 [38:29<58:45, 29.38s/it][INFO|trainer.py:3984] 2026-11-27 15:32:30,140 >> Saving model checkpoint to /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-80
+[INFO|hub.py:365] 2026-11-27 15:32:30,195 >> Offline mode: forcing local_files_only=True
+[INFO|configuration_utils.py:691] 2026-11-27 15:32:30,196 >> loading configuration file /scratch/csusant/wildfire/models/Qwen2.5-VL-3B-Instruct/config.json
+[INFO|configuration_utils.py:765] 2026-11-27 15:32:30,198 >> Model config Qwen2_5_VLConfig {
+  "architectures": [
+    "Qwen2_5_VLForConditionalGeneration"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 2048,
+  "image_token_id": 151655,
+  "initializer_range": 0.02,
+  "intermediate_size": 11008,
+  "max_position_embeddings": 128000,
+  "max_window_layers": 70,
+  "model_type": "qwen2_5_vl",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 36,
+  "num_key_value_heads": 2,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": {
+    "mrope_section": [
+      16,
+      24,
+      24
+    ],
+    "rope_type": "default",
+    "type": "default"
+  },
+  "rope_theta": 1000000.0,
+  "sliding_window": 32768,
+  "tie_word_embeddings": true,
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.51.3",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "video_token_id": 151656,
+  "vision_config": {
+    "depth": 32,
+    "fullatt_block_indexes": [
+      7,
+      15,
+      23,
+      31
+    ],
+    "hidden_act": "silu",
+    "hidden_size": 1280,
+    "in_channels": 3,
+    "in_chans": 3,
+    "intermediate_size": 3420,
+    "model_type": "qwen2_5_vl",
+    "num_heads": 16,
+    "out_hidden_size": 2048,
+    "patch_size": 14,
+    "spatial_merge_size": 2,
+    "spatial_patch_size": 14,
+    "temporal_patch_size": 2,
+    "tokens_per_second": 2,
+    "window_size": 112
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652,
+  "vision_token_id": 151654,
+  "vocab_size": 151936
+}
+
+[INFO|tokenization_utils_base.py:2510] 2026-11-27 15:32:30,478 >> tokenizer config file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-80/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2519] 2026-11-27 15:32:30,480 >> Special tokens file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-80/special_tokens_map.json
+[INFO|image_processing_base.py:260] 2026-11-27 15:32:31,131 >> Image processor saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-80/preprocessor_config.json
+[INFO|tokenization_utils_base.py:2510] 2026-11-27 15:32:31,135 >> tokenizer config file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-80/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2519] 2026-11-27 15:32:31,137 >> Special tokens file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-80/special_tokens_map.json
+[INFO|processing_utils.py:648] 2026-11-27 15:32:31,790 >> chat template saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-80/chat_template.json
+ 40%|████      | 81/200 [39:00<59:22, 29.94s/it] 41%|████      | 82/200 [39:29<57:58, 29.48s/it] 42%|████▏     | 83/200 [39:57<57:09, 29.31s/it] 42%|████▏     | 84/200 [40:27<56:56, 29.45s/it] 42%|████▎     | 85/200 [40:56<55:53, 29.16s/it] 43%|████▎     | 86/200 [41:25<55:26, 29.18s/it] 44%|████▎     | 87/200 [41:54<54:39, 29.02s/it] 44%|████▍     | 88/200 [42:22<53:59, 28.92s/it] 44%|████▍     | 89/200 [42:53<54:22, 29.39s/it] 45%|████▌     | 90/200 [43:22<53:32, 29.21s/it]                                                 45%|████▌     | 90/200 [43:22<53:32, 29.21s/it] 46%|████▌     | 91/200 [43:51<53:08, 29.25s/it] 46%|████▌     | 92/200 [44:20<52:32, 29.19s/it] 46%|████▋     | 93/200 [44:49<52:07, 29.23s/it] 47%|████▋     | 94/200 [45:18<51:24, 29.10s/it] 48%|████▊     | 95/200 [45:47<50:56, 29.11s/it] 48%|████▊     | 96/200 [46:17<50:38, 29.22s/it] 48%|████▊     | 97/200 [46:45<49:38, 28.92s/it] 49%|████▉     | 98/200 [47:14<49:29, 29.11s/it] 50%|████▉     | 99/200 [47:23<38:39, 22.97s/it]{'loss': 0.1983, 'grad_norm': 0.15190429985523224, 'learning_rate': 7.803575286758364e-05, 'epoch': 2.12}
+{'loss': 0.21, 'grad_norm': 0.18521612882614136, 'learning_rate': 7.083909302476453e-05, 'epoch': 2.43}
+{'loss': 0.2254, 'grad_norm': 0.16449031233787537, 'learning_rate': 6.307399704769099e-05, 'epoch': 2.74}
+ 50%|█████     | 100/200 [47:53<41:54, 25.15s/it]                                                  50%|█████     | 100/200 [47:53<41:54, 25.15s/it][INFO|trainer.py:3984] 2026-11-27 15:41:54,558 >> Saving model checkpoint to /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-100
+[INFO|hub.py:365] 2026-11-27 15:41:54,592 >> Offline mode: forcing local_files_only=True
+[INFO|configuration_utils.py:691] 2026-11-27 15:41:54,600 >> loading configuration file /scratch/csusant/wildfire/models/Qwen2.5-VL-3B-Instruct/config.json
+[INFO|configuration_utils.py:765] 2026-11-27 15:41:54,601 >> Model config Qwen2_5_VLConfig {
+  "architectures": [
+    "Qwen2_5_VLForConditionalGeneration"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 2048,
+  "image_token_id": 151655,
+  "initializer_range": 0.02,
+  "intermediate_size": 11008,
+  "max_position_embeddings": 128000,
+  "max_window_layers": 70,
+  "model_type": "qwen2_5_vl",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 36,
+  "num_key_value_heads": 2,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": {
+    "mrope_section": [
+      16,
+      24,
+      24
+    ],
+    "rope_type": "default",
+    "type": "default"
+  },
+  "rope_theta": 1000000.0,
+  "sliding_window": 32768,
+  "tie_word_embeddings": true,
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.51.3",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "video_token_id": 151656,
+  "vision_config": {
+    "depth": 32,
+    "fullatt_block_indexes": [
+      7,
+      15,
+      23,
+      31
+    ],
+    "hidden_act": "silu",
+    "hidden_size": 1280,
+    "in_channels": 3,
+    "in_chans": 3,
+    "intermediate_size": 3420,
+    "model_type": "qwen2_5_vl",
+    "num_heads": 16,
+    "out_hidden_size": 2048,
+    "patch_size": 14,
+    "spatial_merge_size": 2,
+    "spatial_patch_size": 14,
+    "temporal_patch_size": 2,
+    "tokens_per_second": 2,
+    "window_size": 112
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652,
+  "vision_token_id": 151654,
+  "vocab_size": 151936
+}
+
+[INFO|tokenization_utils_base.py:2510] 2026-11-27 15:41:54,910 >> tokenizer config file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-100/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2519] 2026-11-27 15:41:54,913 >> Special tokens file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-100/special_tokens_map.json
+[INFO|image_processing_base.py:260] 2026-11-27 15:41:55,513 >> Image processor saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-100/preprocessor_config.json
+[INFO|tokenization_utils_base.py:2510] 2026-11-27 15:41:55,516 >> tokenizer config file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-100/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2519] 2026-11-27 15:41:55,519 >> Special tokens file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-100/special_tokens_map.json
+[INFO|processing_utils.py:648] 2026-11-27 15:41:56,160 >> chat template saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-100/chat_template.json
+ 50%|█████     | 101/200 [48:24<44:23, 26.90s/it] 51%|█████     | 102/200 [48:53<44:58, 27.54s/it] 52%|█████▏    | 103/200 [49:22<45:07, 27.92s/it] 52%|█████▏    | 104/200 [49:51<45:18, 28.32s/it] 52%|█████▎    | 105/200 [50:20<44:53, 28.35s/it] 53%|█████▎    | 106/200 [50:48<44:29, 28.40s/it] 54%|█████▎    | 107/200 [51:18<44:23, 28.64s/it] 54%|█████▍    | 108/200 [51:47<44:10, 28.80s/it] 55%|█████▍    | 109/200 [52:16<43:47, 28.87s/it] 55%|█████▌    | 110/200 [52:45<43:38, 29.10s/it]                                                  55%|█████▌    | 110/200 [52:45<43:38, 29.10s/it] 56%|█████▌    | 111/200 [53:14<42:56, 28.95s/it] 56%|█████▌    | 112/200 [53:43<42:32, 29.01s/it] 56%|█████▋    | 113/200 [54:12<42:08, 29.06s/it] 57%|█████▋    | 114/200 [54:41<41:35, 29.02s/it] 57%|█████▊    | 115/200 [55:12<41:39, 29.40s/it] 58%|█████▊    | 116/200 [55:41<41:11, 29.43s/it] 58%|█████▊    | 117/200 [56:11<40:49, 29.51s/it] 59%|█████▉    | 118/200 [56:39<39:51, 29.17s/it] 60%|█████▉    | 119/200 [57:08<39:13, 29.06s/it] 60%|██████    | 120/200 [57:37<38:34, 28.93s/it]                                                  60%|██████    | 120/200 [57:37<38:34, 28.93s/it][INFO|trainer.py:3984] 2026-11-27 15:51:37,756 >> Saving model checkpoint to /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-120
+[INFO|hub.py:365] 2026-11-27 15:51:37,786 >> Offline mode: forcing local_files_only=True
+[INFO|configuration_utils.py:691] 2026-11-27 15:51:37,787 >> loading configuration file /scratch/csusant/wildfire/models/Qwen2.5-VL-3B-Instruct/config.json
+[INFO|configuration_utils.py:765] 2026-11-27 15:51:37,793 >> Model config Qwen2_5_VLConfig {
+  "architectures": [
+    "Qwen2_5_VLForConditionalGeneration"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 2048,
+  "image_token_id": 151655,
+  "initializer_range": 0.02,
+  "intermediate_size": 11008,
+  "max_position_embeddings": 128000,
+  "max_window_layers": 70,
+  "model_type": "qwen2_5_vl",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 36,
+  "num_key_value_heads": 2,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": {
+    "mrope_section": [
+      16,
+      24,
+      24
+    ],
+    "rope_type": "default",
+    "type": "default"
+  },
+  "rope_theta": 1000000.0,
+  "sliding_window": 32768,
+  "tie_word_embeddings": true,
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.51.3",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "video_token_id": 151656,
+  "vision_config": {
+    "depth": 32,
+    "fullatt_block_indexes": [
+      7,
+      15,
+      23,
+      31
+    ],
+    "hidden_act": "silu",
+    "hidden_size": 1280,
+    "in_channels": 3,
+    "in_chans": 3,
+    "intermediate_size": 3420,
+    "model_type": "qwen2_5_vl",
+    "num_heads": 16,
+    "out_hidden_size": 2048,
+    "patch_size": 14,
+    "spatial_merge_size": 2,
+    "spatial_patch_size": 14,
+    "temporal_patch_size": 2,
+    "tokens_per_second": 2,
+    "window_size": 112
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652,
+  "vision_token_id": 151654,
+  "vocab_size": 151936
+}
+
+[INFO|tokenization_utils_base.py:2510] 2026-11-27 15:51:38,034 >> tokenizer config file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-120/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2519] 2026-11-27 15:51:38,037 >> Special tokens file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-120/special_tokens_map.json
+[INFO|image_processing_base.py:260] 2026-11-27 15:51:38,591 >> Image processor saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-120/preprocessor_config.json
+[INFO|tokenization_utils_base.py:2510] 2026-11-27 15:51:38,594 >> tokenizer config file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-120/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2519] 2026-11-27 15:51:38,597 >> Special tokens file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-120/special_tokens_map.json
+[INFO|processing_utils.py:648] 2026-11-27 15:51:39,421 >> chat template saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-120/chat_template.json
+ 60%|██████    | 121/200 [58:07<38:48, 29.48s/it] 61%|██████    | 122/200 [58:37<38:31, 29.63s/it] 62%|██████▏   | 123/200 [59:06<37:42, 29.38s/it] 62%|██████▏   | 124/200 [59:35<37:09, 29.33s/it] 62%|██████▎   | 125/200 [1:00:04<36:36, 29.29s/it] 63%|██████▎   | 126/200 [1:00:33<35:55, 29.13s/it] 64%|██████▎   | 127/200 [1:01:02<35:24, 29.10s/it] 64%|██████▍   | 128/200 [1:01:32<35:06, 29.26s/it] 64%|██████▍   | 129/200 [1:02:01<34:31, 29.18s/it] 65%|██████▌   | 130/200 [1:02:30<34:01, 29.16s/it]                                                    65%|██████▌   | 130/200 [1:02:30<34:01, 29.16s/it] 66%|██████▌   | 131/200 [1:02:59<33:34, 29.19s/it] 66%|██████▌   | 132/200 [1:03:08<26:17, 23.19s/it]{'loss': 0.1813, 'grad_norm': 0.21873298287391663, 'learning_rate': 5.495227651252315e-05, 'epoch': 3.03}
+{'loss': 0.1943, 'grad_norm': 0.18770697712898254, 'learning_rate': 4.669547078371504e-05, 'epoch': 3.34}
+{'loss': 0.2065, 'grad_norm': 0.2524346709251404, 'learning_rate': 3.852880399766243e-05, 'epoch': 3.65}
+{'loss': 0.1798, 'grad_norm': 0.18012110888957977, 'learning_rate': 3.0675041535377405e-05, 'epoch': 3.96}
+ 66%|██████▋   | 133/200 [1:03:38<28:05, 25.16s/it] 67%|██████▋   | 134/200 [1:04:07<28:47, 26.17s/it] 68%|██████▊   | 135/200 [1:04:37<29:37, 27.34s/it] 68%|██████▊   | 136/200 [1:05:06<29:43, 27.86s/it] 68%|██████▊   | 137/200 [1:05:35<29:44, 28.33s/it] 69%|██████▉   | 138/200 [1:06:04<29:27, 28.51s/it] 70%|██████▉   | 139/200 [1:06:33<29:07, 28.65s/it] 70%|███████   | 140/200 [1:07:02<28:46, 28.77s/it]                                                    70%|███████   | 140/200 [1:07:02<28:46, 28.77s/it][INFO|trainer.py:3984] 2026-11-27 16:01:03,493 >> Saving model checkpoint to /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-140
+[INFO|hub.py:365] 2026-11-27 16:01:03,536 >> Offline mode: forcing local_files_only=True
+[INFO|configuration_utils.py:691] 2026-11-27 16:01:03,539 >> loading configuration file /scratch/csusant/wildfire/models/Qwen2.5-VL-3B-Instruct/config.json
+[INFO|configuration_utils.py:765] 2026-11-27 16:01:03,540 >> Model config Qwen2_5_VLConfig {
+  "architectures": [
+    "Qwen2_5_VLForConditionalGeneration"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 2048,
+  "image_token_id": 151655,
+  "initializer_range": 0.02,
+  "intermediate_size": 11008,
+  "max_position_embeddings": 128000,
+  "max_window_layers": 70,
+  "model_type": "qwen2_5_vl",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 36,
+  "num_key_value_heads": 2,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": {
+    "mrope_section": [
+      16,
+      24,
+      24
+    ],
+    "rope_type": "default",
+    "type": "default"
+  },
+  "rope_theta": 1000000.0,
+  "sliding_window": 32768,
+  "tie_word_embeddings": true,
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.51.3",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "video_token_id": 151656,
+  "vision_config": {
+    "depth": 32,
+    "fullatt_block_indexes": [
+      7,
+      15,
+      23,
+      31
+    ],
+    "hidden_act": "silu",
+    "hidden_size": 1280,
+    "in_channels": 3,
+    "in_chans": 3,
+    "intermediate_size": 3420,
+    "model_type": "qwen2_5_vl",
+    "num_heads": 16,
+    "out_hidden_size": 2048,
+    "patch_size": 14,
+    "spatial_merge_size": 2,
+    "spatial_patch_size": 14,
+    "temporal_patch_size": 2,
+    "tokens_per_second": 2,
+    "window_size": 112
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652,
+  "vision_token_id": 151654,
+  "vocab_size": 151936
+}
+
+[INFO|tokenization_utils_base.py:2510] 2026-11-27 16:01:03,845 >> tokenizer config file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-140/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2519] 2026-11-27 16:01:03,847 >> Special tokens file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-140/special_tokens_map.json
+[INFO|image_processing_base.py:260] 2026-11-27 16:01:04,614 >> Image processor saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-140/preprocessor_config.json
+[INFO|tokenization_utils_base.py:2510] 2026-11-27 16:01:04,617 >> tokenizer config file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-140/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2519] 2026-11-27 16:01:04,621 >> Special tokens file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-140/special_tokens_map.json
+[INFO|processing_utils.py:648] 2026-11-27 16:01:05,333 >> chat template saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-140/chat_template.json
+ 70%|███████   | 141/200 [1:07:33<28:51, 29.35s/it] 71%|███████   | 142/200 [1:08:03<28:26, 29.43s/it] 72%|███████▏  | 143/200 [1:08:31<27:40, 29.13s/it] 72%|███████▏  | 144/200 [1:09:00<27:11, 29.14s/it] 72%|███████▎  | 145/200 [1:09:29<26:38, 29.06s/it] 73%|███████▎  | 146/200 [1:09:58<26:07, 29.03s/it] 74%|███████▎  | 147/200 [1:10:28<25:55, 29.35s/it] 74%|███████▍  | 148/200 [1:10:58<25:31, 29.46s/it] 74%|███████▍  | 149/200 [1:11:27<25:01, 29.43s/it] 75%|███████▌  | 150/200 [1:11:56<24:26, 29.33s/it]                                                    75%|███████▌  | 150/200 [1:11:56<24:26, 29.33s/it] 76%|███████▌  | 151/200 [1:12:25<23:52, 29.23s/it] 76%|███████▌  | 152/200 [1:12:55<23:27, 29.32s/it] 76%|███████▋  | 153/200 [1:13:23<22:48, 29.12s/it] 77%|███████▋  | 154/200 [1:13:53<22:29, 29.35s/it] 78%|███████▊  | 155/200 [1:14:22<21:50, 29.13s/it] 78%|███████▊  | 156/200 [1:14:51<21:23, 29.17s/it] 78%|███████▊  | 157/200 [1:15:21<20:55, 29.20s/it] 79%|███████▉  | 158/200 [1:15:49<20:18, 29.01s/it] 80%|███████▉  | 159/200 [1:16:18<19:54, 29.13s/it] 80%|████████  | 160/200 [1:16:47<19:21, 29.03s/it]                                                    80%|████████  | 160/200 [1:16:47<19:21, 29.03s/it][INFO|trainer.py:3984] 2026-11-27 16:10:48,499 >> Saving model checkpoint to /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-160
+[INFO|hub.py:365] 2026-11-27 16:10:48,538 >> Offline mode: forcing local_files_only=True
+[INFO|configuration_utils.py:691] 2026-11-27 16:10:48,539 >> loading configuration file /scratch/csusant/wildfire/models/Qwen2.5-VL-3B-Instruct/config.json
+[INFO|configuration_utils.py:765] 2026-11-27 16:10:48,541 >> Model config Qwen2_5_VLConfig {
+  "architectures": [
+    "Qwen2_5_VLForConditionalGeneration"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 2048,
+  "image_token_id": 151655,
+  "initializer_range": 0.02,
+  "intermediate_size": 11008,
+  "max_position_embeddings": 128000,
+  "max_window_layers": 70,
+  "model_type": "qwen2_5_vl",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 36,
+  "num_key_value_heads": 2,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": {
+    "mrope_section": [
+      16,
+      24,
+      24
+    ],
+    "rope_type": "default",
+    "type": "default"
+  },
+  "rope_theta": 1000000.0,
+  "sliding_window": 32768,
+  "tie_word_embeddings": true,
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.51.3",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "video_token_id": 151656,
+  "vision_config": {
+    "depth": 32,
+    "fullatt_block_indexes": [
+      7,
+      15,
+      23,
+      31
+    ],
+    "hidden_act": "silu",
+    "hidden_size": 1280,
+    "in_channels": 3,
+    "in_chans": 3,
+    "intermediate_size": 3420,
+    "model_type": "qwen2_5_vl",
+    "num_heads": 16,
+    "out_hidden_size": 2048,
+    "patch_size": 14,
+    "spatial_merge_size": 2,
+    "spatial_patch_size": 14,
+    "temporal_patch_size": 2,
+    "tokens_per_second": 2,
+    "window_size": 112
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652,
+  "vision_token_id": 151654,
+  "vocab_size": 151936
+}
+
+[INFO|tokenization_utils_base.py:2510] 2026-11-27 16:10:48,791 >> tokenizer config file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-160/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2519] 2026-11-27 16:10:48,794 >> Special tokens file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-160/special_tokens_map.json
+[INFO|image_processing_base.py:260] 2026-11-27 16:10:49,507 >> Image processor saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-160/preprocessor_config.json
+[INFO|tokenization_utils_base.py:2510] 2026-11-27 16:10:49,510 >> tokenizer config file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-160/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2519] 2026-11-27 16:10:49,513 >> Special tokens file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-160/special_tokens_map.json
+[INFO|processing_utils.py:648] 2026-11-27 16:10:50,166 >> chat template saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-160/chat_template.json
+ 80%|████████  | 161/200 [1:17:18<19:15, 29.63s/it] 81%|████████  | 162/200 [1:17:47<18:36, 29.38s/it] 82%|████████▏ | 163/200 [1:18:16<18:02, 29.27s/it] 82%|████████▏ | 164/200 [1:18:46<17:38, 29.39s/it] 82%|████████▎ | 165/200 [1:18:54<13:30, 23.17s/it]{'loss': 0.1834, 'grad_norm': 0.2340327352285385, 'learning_rate': 2.3348413563600325e-05, 'epoch': 4.25}
+{'loss': 0.1627, 'grad_norm': 0.24411453306674957, 'learning_rate': 1.6748771394307585e-05, 'epoch': 4.56}
+{'loss': 0.1816, 'grad_norm': 0.2710717022418976, 'learning_rate': 1.1056136061894384e-05, 'epoch': 4.87}
+ 83%|████████▎ | 166/200 [1:19:25<14:18, 25.25s/it] 84%|████████▎ | 167/200 [1:19:53<14:28, 26.32s/it] 84%|████████▍ | 168/200 [1:20:23<14:29, 27.17s/it] 84%|████████▍ | 169/200 [1:20:52<14:21, 27.80s/it] 85%|████████▌ | 170/200 [1:21:20<14:01, 28.07s/it]                                                    85%|████████▌ | 170/200 [1:21:20<14:01, 28.07s/it] 86%|████████▌ | 171/200 [1:21:49<13:35, 28.14s/it] 86%|████████▌ | 172/200 [1:22:18<13:18, 28.53s/it] 86%|████████▋ | 173/200 [1:22:47<12:51, 28.56s/it] 87%|████████▋ | 174/200 [1:23:16<12:28, 28.79s/it] 88%|████████▊ | 175/200 [1:23:46<12:03, 28.95s/it] 88%|████████▊ | 176/200 [1:24:14<11:35, 28.96s/it] 88%|████████▊ | 177/200 [1:24:44<11:09, 29.13s/it] 89%|████████▉ | 178/200 [1:25:13<10:41, 29.18s/it] 90%|████████▉ | 179/200 [1:25:43<10:16, 29.36s/it] 90%|█████████ | 180/200 [1:26:12<09:44, 29.20s/it]                                                    90%|█████████ | 180/200 [1:26:12<09:44, 29.20s/it][INFO|trainer.py:3984] 2026-11-27 16:20:13,141 >> Saving model checkpoint to /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-180
+[INFO|hub.py:365] 2026-11-27 16:20:13,188 >> Offline mode: forcing local_files_only=True
+[INFO|configuration_utils.py:691] 2026-11-27 16:20:13,188 >> loading configuration file /scratch/csusant/wildfire/models/Qwen2.5-VL-3B-Instruct/config.json
+[INFO|configuration_utils.py:765] 2026-11-27 16:20:13,191 >> Model config Qwen2_5_VLConfig {
+  "architectures": [
+    "Qwen2_5_VLForConditionalGeneration"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 2048,
+  "image_token_id": 151655,
+  "initializer_range": 0.02,
+  "intermediate_size": 11008,
+  "max_position_embeddings": 128000,
+  "max_window_layers": 70,
+  "model_type": "qwen2_5_vl",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 36,
+  "num_key_value_heads": 2,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": {
+    "mrope_section": [
+      16,
+      24,
+      24
+    ],
+    "rope_type": "default",
+    "type": "default"
+  },
+  "rope_theta": 1000000.0,
+  "sliding_window": 32768,
+  "tie_word_embeddings": true,
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.51.3",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "video_token_id": 151656,
+  "vision_config": {
+    "depth": 32,
+    "fullatt_block_indexes": [
+      7,
+      15,
+      23,
+      31
+    ],
+    "hidden_act": "silu",
+    "hidden_size": 1280,
+    "in_channels": 3,
+    "in_chans": 3,
+    "intermediate_size": 3420,
+    "model_type": "qwen2_5_vl",
+    "num_heads": 16,
+    "out_hidden_size": 2048,
+    "patch_size": 14,
+    "spatial_merge_size": 2,
+    "spatial_patch_size": 14,
+    "temporal_patch_size": 2,
+    "tokens_per_second": 2,
+    "window_size": 112
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652,
+  "vision_token_id": 151654,
+  "vocab_size": 151936
+}
+
+[INFO|tokenization_utils_base.py:2510] 2026-11-27 16:20:13,483 >> tokenizer config file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-180/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2519] 2026-11-27 16:20:13,486 >> Special tokens file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-180/special_tokens_map.json
+[INFO|image_processing_base.py:260] 2026-11-27 16:20:14,155 >> Image processor saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-180/preprocessor_config.json
+[INFO|tokenization_utils_base.py:2510] 2026-11-27 16:20:14,159 >> tokenizer config file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-180/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2519] 2026-11-27 16:20:14,161 >> Special tokens file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-180/special_tokens_map.json
+[INFO|processing_utils.py:648] 2026-11-27 16:20:14,797 >> chat template saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-180/chat_template.json
+ 90%|█████████ | 181/200 [1:26:43<09:27, 29.88s/it] 91%|█████████ | 182/200 [1:27:12<08:51, 29.54s/it] 92%|█████████▏| 183/200 [1:27:41<08:17, 29.25s/it] 92%|█████████▏| 184/200 [1:28:11<07:51, 29.46s/it] 92%|█████████▎| 185/200 [1:28:40<07:19, 29.28s/it] 93%|█████████▎| 186/200 [1:29:09<06:50, 29.33s/it] 94%|█████████▎| 187/200 [1:29:38<06:19, 29.21s/it] 94%|█████████▍| 188/200 [1:30:07<05:50, 29.23s/it] 94%|█████████▍| 189/200 [1:30:36<05:21, 29.24s/it] 95%|█████████▌| 190/200 [1:31:06<04:52, 29.21s/it]                                                    95%|█████████▌| 190/200 [1:31:06<04:52, 29.21s/it] 96%|█████████▌| 191/200 [1:31:35<04:23, 29.32s/it] 96%|█████████▌| 192/200 [1:32:03<03:51, 28.99s/it] 96%|█████████▋| 193/200 [1:32:33<03:23, 29.07s/it] 97%|█████████▋| 194/200 [1:33:02<02:54, 29.14s/it] 98%|█████████▊| 195/200 [1:33:31<02:25, 29.11s/it] 98%|█████████▊| 196/200 [1:34:01<01:57, 29.29s/it] 98%|█████████▊| 197/200 [1:34:29<01:27, 29.12s/it] 99%|█████████▉| 198/200 [1:34:38<00:45, 22.98s/it]{'loss': 0.1924, 'grad_norm': 0.3418785035610199, 'learning_rate': 6.425787818636131e-06, 'epoch': 5.15}
+{'loss': 0.1646, 'grad_norm': 0.3031812608242035, 'learning_rate': 2.9840304941919415e-06, 'epoch': 5.46}
+{'loss': 0.1835, 'grad_norm': 0.31130391359329224, 'learning_rate': 8.247462563808817e-07, 'epoch': 5.77}
+100%|█████████▉| 199/200 [1:35:08<00:25, 25.12s/it]100%|██████████| 200/200 [1:35:37<00:00, 26.22s/it]                                                   100%|██████████| 200/200 [1:35:37<00:00, 26.22s/it][INFO|trainer.py:3984] 2026-11-27 16:29:38,152 >> Saving model checkpoint to /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-200
+[INFO|hub.py:365] 2026-11-27 16:29:38,202 >> Offline mode: forcing local_files_only=True
+[INFO|configuration_utils.py:691] 2026-11-27 16:29:38,203 >> loading configuration file /scratch/csusant/wildfire/models/Qwen2.5-VL-3B-Instruct/config.json
+[INFO|configuration_utils.py:765] 2026-11-27 16:29:38,231 >> Model config Qwen2_5_VLConfig {
+  "architectures": [
+    "Qwen2_5_VLForConditionalGeneration"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 2048,
+  "image_token_id": 151655,
+  "initializer_range": 0.02,
+  "intermediate_size": 11008,
+  "max_position_embeddings": 128000,
+  "max_window_layers": 70,
+  "model_type": "qwen2_5_vl",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 36,
+  "num_key_value_heads": 2,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": {
+    "mrope_section": [
+      16,
+      24,
+      24
+    ],
+    "rope_type": "default",
+    "type": "default"
+  },
+  "rope_theta": 1000000.0,
+  "sliding_window": 32768,
+  "tie_word_embeddings": true,
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.51.3",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "video_token_id": 151656,
+  "vision_config": {
+    "depth": 32,
+    "fullatt_block_indexes": [
+      7,
+      15,
+      23,
+      31
+    ],
+    "hidden_act": "silu",
+    "hidden_size": 1280,
+    "in_channels": 3,
+    "in_chans": 3,
+    "intermediate_size": 3420,
+    "model_type": "qwen2_5_vl",
+    "num_heads": 16,
+    "out_hidden_size": 2048,
+    "patch_size": 14,
+    "spatial_merge_size": 2,
+    "spatial_patch_size": 14,
+    "temporal_patch_size": 2,
+    "tokens_per_second": 2,
+    "window_size": 112
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652,
+  "vision_token_id": 151654,
+  "vocab_size": 151936
+}
+
+[INFO|tokenization_utils_base.py:2510] 2026-11-27 16:29:38,632 >> tokenizer config file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-200/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2519] 2026-11-27 16:29:38,638 >> Special tokens file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-200/special_tokens_map.json
+[INFO|image_processing_base.py:260] 2026-11-27 16:29:39,525 >> Image processor saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-200/preprocessor_config.json
+[INFO|tokenization_utils_base.py:2510] 2026-11-27 16:29:39,531 >> tokenizer config file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-200/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2519] 2026-11-27 16:29:39,537 >> Special tokens file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-200/special_tokens_map.json
+[INFO|processing_utils.py:648] 2026-11-27 16:29:40,253 >> chat template saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/checkpoint-200/chat_template.json
+[INFO|trainer.py:2681] 2026-11-27 16:29:40,254 >> 
+
+Training completed. Do not forget to share your model on huggingface.co/models =)
+
+
+                                                   100%|██████████| 200/200 [1:35:39<00:00, 26.22s/it]100%|██████████| 200/200 [1:35:39<00:00, 28.70s/it]
+[INFO|image_processing_base.py:260] 2026-11-27 16:29:40,285 >> Image processor saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/preprocessor_config.json
+[INFO|tokenization_utils_base.py:2510] 2026-11-27 16:29:40,291 >> tokenizer config file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2519] 2026-11-27 16:29:40,302 >> Special tokens file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/special_tokens_map.json
+[INFO|processing_utils.py:648] 2026-11-27 16:29:40,949 >> chat template saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/chat_template.json
+[INFO|trainer.py:3984] 2026-11-27 16:29:41,046 >> Saving model checkpoint to /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A
+[INFO|hub.py:365] 2026-11-27 16:29:41,113 >> Offline mode: forcing local_files_only=True
+[INFO|configuration_utils.py:691] 2026-11-27 16:29:41,114 >> loading configuration file /scratch/csusant/wildfire/models/Qwen2.5-VL-3B-Instruct/config.json
+[INFO|configuration_utils.py:765] 2026-11-27 16:29:41,120 >> Model config Qwen2_5_VLConfig {
+  "architectures": [
+    "Qwen2_5_VLForConditionalGeneration"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 2048,
+  "image_token_id": 151655,
+  "initializer_range": 0.02,
+  "intermediate_size": 11008,
+  "max_position_embeddings": 128000,
+  "max_window_layers": 70,
+  "model_type": "qwen2_5_vl",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 36,
+  "num_key_value_heads": 2,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": {
+    "mrope_section": [
+      16,
+      24,
+      24
+    ],
+    "rope_type": "default",
+    "type": "default"
+  },
+  "rope_theta": 1000000.0,
+  "sliding_window": 32768,
+  "tie_word_embeddings": true,
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.51.3",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "video_token_id": 151656,
+  "vision_config": {
+    "depth": 32,
+    "fullatt_block_indexes": [
+      7,
+      15,
+      23,
+      31
+    ],
+    "hidden_act": "silu",
+    "hidden_size": 1280,
+    "in_channels": 3,
+    "in_chans": 3,
+    "intermediate_size": 3420,
+    "model_type": "qwen2_5_vl",
+    "num_heads": 16,
+    "out_hidden_size": 2048,
+    "patch_size": 14,
+    "spatial_merge_size": 2,
+    "spatial_patch_size": 14,
+    "temporal_patch_size": 2,
+    "tokens_per_second": 2,
+    "window_size": 112
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652,
+  "vision_token_id": 151654,
+  "vocab_size": 151936
+}
+
+[INFO|tokenization_utils_base.py:2510] 2026-11-27 16:29:41,488 >> tokenizer config file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2519] 2026-11-27 16:29:41,492 >> Special tokens file saved in /home/csusant/WildfireVLM/AI-Course-Fall2026/wildfire_week5/retraining/20261127_parallel_clean2/runs/A/special_tokens_map.json
+[INFO|modelcard.py:450] 2026-11-27 16:29:41,740 >> Dropping the following result as it does not have all the necessary fields:
+{'task': {'name': 'Causal Language Modeling', 'type': 'text-generation'}}
+{'loss': 0.1642, 'grad_norm': 0.2719916105270386, 'learning_rate': 6.834750376549792e-09, 'epoch': 6.06}
+{'train_runtime': 5739.5593, 'train_samples_per_second': 0.558, 'train_steps_per_second': 0.035, 'train_loss': 0.22768411934375762, 'epoch': 6.06}
+***** train metrics *****
+  epoch                    =      6.0619
+  total_flos               = 165774885GF
+  train_loss               =      0.2277
+  train_runtime            =  1:35:39.55
+  train_samples_per_second =       0.558
+  train_steps_per_second   =       0.035

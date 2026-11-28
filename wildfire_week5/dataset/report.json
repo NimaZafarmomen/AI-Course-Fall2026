@@ -1,0 +1,25 @@
+{
+  "counts": {
+    "A": 517,
+    "B": 694,
+    "D": 694,
+    "E": 694
+  },
+  "sources": {
+    "ordinary_negative": 192,
+    "human": 325,
+    "change_hard_negative": 112,
+    "reviewed_hindsight": 65
+  },
+  "max_pixels": 2007040,
+  "reviewed_sam_joined": 73,
+  "hard_negative_definition": "change-selected negative from prior export; not single-image model-mined",
+  "sha256": {
+    "dataset_info.json": "a2fdf8a410ce799590cc0d46fec51d0be4b7b327d96f242fd7fc074cdcc7e608",
+    "metadata.jsonl": "d6742498a5d0f00b10d37a819dbdbafb2117d585d64a61d32a9a4a3f7bdbec9b",
+    "week5_train_A.json": "401c031575a60975ea8766e69284da8e6ebfc0ccaa9f32934886c6c2af98bce0",
+    "week5_train_B.json": "1bd9c8cf2fba1de0137b853907b7c0f6c373ce77967e7a992b98f4c57c1fc4ad",
+    "week5_train_D.json": "2a8a5e424893cb85d8523c905caa3476715e76752eae7ffcd670ae552f1ec4e9",
+    "week5_train_E.json": "e54c223ddd54326e3078df975e4720b45e24876b377eeaa230142c8d10eb5100"
+  }
+}
